@@ -1,0 +1,775 @@
+﻿id,category,question,expected,reply,auto_pass,seconds
+1,warrant_expiry,What is the exercise price of the AAGB-C31 call warrants over AIRASIA GROUP BERHAD?,RM2.0080.,"The exercise price of the AAGB-C31 call warrants over AIRASIA GROUP BERHAD is **MYR 2.0080**. 
+
+This information is found in the Bursa Malaysia announcement for AIRASIA GROUP BERHAD (file: `3694315.html`).",True,5.9
+2,warrant_expiry,What is the exercise price of the GREATEC-C33 call warrants over GREATECH TECHNOLOGY BERHAD?,RM2.0000.,The exercise price of the GREATEC-C33 call warrants over GREATECH TECHNOLOGY BERHAD is **RM2.0000**. This information is found in the Bursa Malaysia announcement for GREATECH TECHNOLOGY BERHAD (file: 3719467.html).,True,4.3
+3,warrant_expiry,What is the exercise price of the HENGYUANC61 call warrants over HENGYUAN REFINING COMPANY BERHAD?,RM2.8800.,"The exercise price of the **HENGYUANC61** call warrants over **HENGYUAN REFINING COMPANY BERHAD** is **RM2.8800**. 
+
+This is stated in the document titled **""Expiry Notice - Expiry 271025.pdf""**, under the section **""2. EXERCISE PRICE AND EXERCISE RATIO""**, in the row for **HENGYUANC61**. 
+
+You can find this information in the following passage:
+
+> **Exercise Price**: RM2.8800  
+> **Exercise Ratio**: 3.5 Call Warrants : 1 HENGYUAN Share  
+
+Citation: **Expiry Notice - Expiry 271025.pdf, page 4**.",True,5.9
+4,warrant_expiry,What is the exercise price of the MALAKOFC52 call warrants over MALAKOFF CORPORATION BERHAD?,RM0.6600.,"The exercise price of the MALAKOFC52 call warrants over MALAKOFF CORPORATION BERHAD is **MYR 0.6600**. 
+
+This information is found in the first passage from the web announcement (3468714.html), where it explicitly states the ""Exercise/Strike/Conversion Price"" under the details of the warrants.",True,3.9
+5,warrant_expiry,What is the exercise price of the MALAKOFC58 call warrants over MALAKOFF CORPORATION BERHAD?,RM0.8800.,The exercise price of the MALAKOFC58 call warrants over MALAKOFF CORPORATION BERHAD is **MYR 0.8800**. This information is found in the Bursa Malaysia announcement (3530478.html).,True,3.6
+6,warrant_expiry,What is the exercise price of the MALAKOFC61 call warrants over MALAKOFF CORPORATION BERHAD?,RM1.0000.,"The exercise price of the **MALAKOFC61 call warrants** over **MALAKOFF CORPORATION BERHAD** is **MYR 1.0000** (Malaysian Ringgit). This information is found in the Bursa Malaysia announcement (file: **3582408.html**). 
+
+You can refer to the following link for more details:  
+[MALAKOFC61 - Expiry Notice.pdf](https://disclosure.bursamalaysia.com/FileAccess/apbursaweb/download?id=15602&name=EA_EMTS_ATTACHMENTS).",True,4.9
+7,warrant_expiry,What is the exercise price of the MALAKOFC71 call warrants over MALAKOFF CORPORATION BERHAD?,RM1.2000.,"The exercise price of the **MALAKOFC71** call warrants over **MALAKOFF CORPORATION BERHAD** is **RM1.2000**. This is specified in the announcement under the ""Exercise/Strike/Conversion Price"" section (file: 3678131.html).",True,3.6
+8,warrant_expiry,What is the exercise price of the MALAKOFC77 call warrants over MALAKOFF CORPORATION BERHAD?,RM0.8000.,"The exercise price of the MALAKOFC77 call warrants over MALAKOFF CORPORATION BERHAD is **MYR 0.8000**. 
+
+This information is sourced from the Bursa Malaysia announcement in the file **3699418.html** under the section detailing the terms of the warrants.",True,4.0
+9,warrant_expiry,What is the exercise price of the PCHEM-C2F call warrants over PETRONAS CHEMICALS GROUP BERHAD?,RM3.6800.,"The exercise price of the PCHEM-C2F call warrants over PETRONAS CHEMICALS GROUP BERHAD is **RM3.6800**. 
+
+This information is found in the Bursa Malaysia announcement (3719463.html) under the relevant details for the PCHEM-C2F call warrants.",True,4.6
+10,warrant_expiry,What is the exercise price of the RHBBANKC68 call warrants over RHB BANK BERHAD?,RM6.5000.,"The exercise price of the **RHBBANKC68 call warrants** over **RHB BANK BERHAD** is **RM6.5000**, as stated in the Bursa Malaysia disclosure document titled ""Notice of Expiry RHBBANKC68.pdf"" (Document Source: 3653967.html). 
+
+Citation:  
+- File: **3653967.html**, Page: **1**.",True,4.1
+11,warrant_expiry,What is the exercise price of the RHBBANKC71 call warrants over RHB BANK BERHAD?,RM6.8000.,"The exercise price of the **RHBBANKC71 call warrants** over **RHB BANK BERHAD** is **MYR 6.8000** per share. This is mentioned in the first passage under the section ""Exercise/Strike/Conversion Price."" 
+
+For more details, you can refer to the file [NTW - LEO 361.pdf](https://disclosure.bursamalaysia.com/FileAccess/apbursaweb/download?id=16972&name=EA_EMTS_ATTACHMENTS) attached in the announcement.",True,4.7
+12,warrant_expiry,What is the exercise price of the TM-C2H call warrants over TELEKOM MALAYSIA BERHAD?,RM8.3000.,"The exercise price of the TM-C2H call warrants over TELEKOM MALAYSIA BERHAD is **Malaysian Ringgit (MYR) 8.3000**. 
+
+This information is cited from the file **3719469.html**, a web announcement by TELEKOM MALAYSIA BERHAD.",True,4.4
+13,warrant_expiry,What is the exercise price of the UEMS-C2H call warrants over UEM SUNRISE BERHAD?,RM0.7500.,The exercise price of the UEMS-C2H call warrants over UEM SUNRISE BERHAD is **RM0.7500**. This information is found in the Bursa Malaysia web announcement (file: 3719461.html).,True,4.1
+14,warrant_expiry,When do the DAYANG-C62 call warrants over DAYANG ENTERPRISE HOLDINGS BHD expire?,30 Oct 2026 at 05:00 PM.,"The DAYANG-C62 call warrants over DAYANG ENTERPRISE HOLDINGS BHD expired on **30 April 2014 at 5.00 p.m.** This is stated in the document ""NTW-DAYANG-CE.pdf"" on page 1 and page 4.",False,4.2
+15,warrant_expiry,When do the GENTINGC45 call warrants over GENTING BERHAD expire?,24 Nov 2017 at 09:00 AM.,The GENTINGC45 call warrants over GENTING BERHAD expired on **24 November 2017 at 9:00 AM**. This information is found in the Bursa Malaysia announcement and expiry notice for these warrants.,True,4.0
+16,warrant_expiry,When do the HENGYUANC53 call warrants over HENGYUAN REFINING COMPANY BERHAD expire?,13 Jan 2025 at 09:00 AM.,"The HENGYUANC53 call warrants over HENGYUAN REFINING COMPANY BERHAD expired on **13 January 2025**, as noted in the expiry notice dated 12 December 2024 (file: 3508583.html).",True,4.0
+17,warrant_expiry,When do the HENGYUANC54 call warrants over HENGYUAN REFINING COMPANY BERHAD expire?,30 Sep 2024 at 05:00 PM.,"The **HENGYUANC54 call warrants** over **HENGYUAN REFINING COMPANY BERHAD** expire on **30 September 2024 at 5:00 PM**. 
+
+The last trading date for these call warrants was **26 September 2024 at 5:00 PM**, and trading was suspended from **27 September 2024 at 9:00 AM** until the expiry date. The warrants will be removed from the Official List of Bursa Securities with effect from **1 October 2024 at 9:00 AM**.
+
+Source: **NTW - LEO314.pdf**, page 4.",True,5.5
+18,warrant_expiry,When do the HENGYUANC55 call warrants over HENGYUAN REFINING COMPANY BERHAD expire?,29 Nov 2024 at 09:00 AM.,"The HENGYUANC55 call warrants over HENGYUAN REFINING COMPANY BERHAD expire on **29 November 2024 at 9:00 AM**. 
+
+This information is sourced from the file **3495764.html**, which is a Bursa Malaysia announcement related to HENGYUAN REFINING COMPANY BERHAD.",True,4.0
+19,warrant_expiry,When do the MALAKOFC54 call warrants over MALAKOFF CORPORATION BERHAD expire?,25 Sep 2024 at 09:00 AM.,The MALAKOFC54 call warrants over MALAKOFF CORPORATION BERHAD expired on **25 September 2024 at 09:00 AM**. This information is from the Bursa Malaysia announcement (3475147.html).,True,3.6
+20,warrant_expiry,When do the MALAKOFC56 call warrants over MALAKOFF CORPORATION BERHAD expire?,27 Jan 2025 at 05:00 PM.,"The MALAKOFC56 call warrants over MALAKOFF CORPORATION BERHAD expired on **27 January 2025 at 5:00 p.m.** 
+
+This is stated in the expiry notice, which also specifies related dates such as the last date for trading (23 January 2025) and the delisting date (28 January 2025). 
+
+For more details, you can refer to the attachment: [MALAKOFC56 - Expiry Notice.pdf](https://disclosure.bursamalaysia.com/FileAccess/apbursaweb/download?id=14270&name=EA_EMTS_ATTACHMENTS).",True,4.9
+21,warrant_expiry,When do the MALAKOFC70 call warrants over MALAKOFF CORPORATION BERHAD expire?,29 May 2026 at 05:00 PM.,"The MALAKOFC70 call warrants over MALAKOFF CORPORATION BERHAD expire on **29 May 2026 at 05:00 PM**. 
+
+This information is sourced from the Bursa Malaysia announcement (3655062.html).",True,3.4
+22,warrant_expiry,When do the MALAKOFC75 call warrants over MALAKOFF CORPORATION BERHAD expire?,29 Sep 2026 at 05:00 PM.,"The MALAKOFC75 call warrants over MALAKOFF CORPORATION BERHAD expire on **29 September 2026 at 05:00 PM**. 
+
+This information is cited from the document **3695551.html — web announcement**.",True,3.6
+23,warrant_expiry,When do the RHBBANKC72 call warrants over RHB BANK BERHAD expire?,16 Jun 2026 at 05:00 PM.,"The RHBBANKC72 call warrants over RHB BANK BERHAD expire on **16 June 2026 at 05:00 PM**. 
+
+This information is found in the Bursa Malaysia announcement titled ""3664900.html.""",True,3.5
+24,warrant_expiry,When do the RHBBANKC74 call warrants over RHB BANK BERHAD expire?,30 Sep 2026 at 09:00 AM.,The RHBBANKC74 call warrants over RHB BANK BERHAD expire on **30 September 2026 at 09:00 AM**. This information is from the Bursa Malaysia announcement (file: 3699465.html).,True,3.3
+25,warrant_expiry,When do the SENERGYC43 call warrants over SAPURA ENERGY BERHAD expire?,24 Nov 2017 at 09:00 AM.,"The SENERGYC43 call warrants over SAPURA ENERGY BERHAD expired on **24 November 2017 at 9:00 AM**, as stated in the Bursa Malaysia announcement. 
+
+This information is sourced from the file **2799303.html**.",True,5.1
+26,general_meeting,On what date and at what time will the annual general meeting in the notice of meeting ASTRAMINA GROUP BERHAD announced on Bursa Malaysia on 27 Jul 2026 be held?,26 Aug 2026 at 03:00 PM.,"The annual general meeting (7th AGM) of ASTRAMINA GROUP BERHAD, as announced on Bursa Malaysia on 27 Jul 2026, will be held on **26 August 2026 at 03:00 PM**. The details are provided in the notice of the meeting attached in the file ""Astra-Notice of 7th AGM to be held on 26.08.2026.pdf"".",True,3.9
+27,general_meeting,On what date and at what time will the annual general meeting in the notice of meeting FM GLOBAL LOGISTICS HOLDINGS BERHAD announced on Bursa Malaysia on 23 Oct 2026 be held?,24 Nov 2026 at 10:00 AM.,"The 30th Annual General Meeting (AGM) of FM GLOBAL LOGISTICS HOLDINGS BERHAD, as announced on Bursa Malaysia on 23 Oct 2026, will be held on **24 Nov 2026 at 10:00 AM**. 
+
+This information is extracted from the notice of meeting (3718246.html).",True,3.6
+28,general_meeting,On what date and at what time will the annual general meeting in the notice of meeting ICAPITAL.BIZ BERHAD announced on Bursa Malaysia on 29 Oct 2026 be held?,28 Nov 2026 at 09:00 AM.,"The annual general meeting (AGM) of ICAPITAL.BIZ BERHAD, as announced on Bursa Malaysia on 29 Oct 2026, will be held on **28 Nov 2026 at 09:00 AM**. 
+
+This information is detailed in the **Notice of 22nd AGM** in the first passage (3720433.html).",True,4.7
+29,general_meeting,On what date and at what time will the annual general meeting in the notice of meeting PING EDGE TECHNOLOGY BERHAD announced on Bursa Malaysia on 07 Jul 2026 be held?,30 Jul 2026 at 10:00 AM.,"The annual general meeting (AGM) for Ping Edge Technology Berhad, as announced on Bursa Malaysia on 07 Jul 2026, is scheduled to be held on **30 Jul 2026 at 10:00 AM**. The venue is **Kitchen Arena HQ, D1-2, 2, Jalan Dutamas 1, Taman Dutamas, 43200 Cheras, Selangor Darul Ehsan, Malaysia**. 
+
+This information is sourced from the file **3683485.html**, which is part of the Bursa Malaysia announcement for the Second Annual General Meeting of Ping Edge Technology Berhad.",True,7.6
+30,general_meeting,On what date and at what time will the annual general meeting in the notice of meeting PTT SYNERGY GROUP BERHAD announced on Bursa Malaysia on 26 Oct 2026 be held?,25 Nov 2026 at 10:00 AM.,"The annual general meeting (AGM) for PTT Synergy Group Berhad, as announced on Bursa Malaysia on 26 Oct 2026, will be held on **25 Nov 2026 at 10:00 AM**. The venue for the meeting is:
+
+**2A-1-1(B), Space U8, No. 6, Persiaran Pasak Bumi, Taman Bukit Jelutong, Seksyen U8, 40150 Shah Alam, Selangor Darul Ehsan, Malaysia.**
+
+This information is provided in the notice of the Fifty-Fifth Annual General Meeting in the announcement file **3718703.html**.",True,5.5
+31,general_meeting,On what date and at what time will the annual general meeting in the notice of meeting SANCY BERHAD announced on Bursa Malaysia on 28 Aug 2026 be held?,23 Sep 2026 at 10:00 AM.,"The annual general meeting (4th AGM) of SANCY BERHAD, as announced on Bursa Malaysia on 28 August 2026, will be held on **23 September 2026 at 10:00 AM**. The meeting will be conducted virtually via the Online Meeting Platform at https://sshsb.net.my/.",True,3.3
+32,general_meeting,On what date and at what time will the extraordinary general meeting in the notice of meeting SUNWAY BERHAD announced on Bursa Malaysia on 21 Oct 2026 be held?,06 Nov 2026 at 03:30 PM.,"The extraordinary general meeting (EGM) for Sunway Berhad, as announced on Bursa Malaysia on 21 Oct 2026, is scheduled to be held on **6 November 2026 at 3:30 PM**. The venue is the Grand Forum, Level 10, Sunway Resort Hotel, Persiaran Lagoon, Bandar Sunway, 47500 Subang Jaya, Selangor Darul Ehsan, Malaysia.",True,4.9
+33,general_meeting,On what date and at what time will the general meeting in the notice of meeting CAPITAL A BERHAD announced on Bursa Malaysia on 21 Oct 2026 be held?,13 Nov 2026 at 10:00 AM.,"The general meeting for CAPITAL A BERHAD, as announced on Bursa Malaysia on 21 Oct 2026, will be held on **13 Nov 2026 at 10:00 AM**. 
+
+This information is detailed in the notice of meeting in the file **3717295.html**.",True,3.4
+34,general_meeting,On what date and at what time will the general meeting in the notice of meeting ECA INTEGRATED SOLUTION BERHAD announced on Bursa Malaysia on 14 Aug 2026 be held?,20 Aug 2026 at 10:00 AM.,"None of the provided documents mention the general meeting of ECA INTEGRATED SOLUTION BERHAD announced on Bursa Malaysia on 14 Aug 2026, nor do they provide the date and time of such a meeting. I could not find this information in the available documents.",False,4.7
+35,general_meeting,On what date and at what time will the general meeting in the notice of meeting MTAG GROUP BERHAD announced on Bursa Malaysia on 28 Oct 2026 be held?,26 Nov 2026 at 10:00 AM.,"The general meeting (9th Annual General Meeting) for MTAG GROUP BERHAD, as announced on Bursa Malaysia on 28 Oct 2026, will be held on **26 Nov 2026 at 10:00 AM**. The venue is the **Renaissance Hotel, Johor Bahru**. 
+
+This information is sourced from the notice of meeting in the document **3719521.html**.",True,5.3
+36,general_meeting,On what date and at what time will the general meeting in the notice of meeting P.A. RESOURCES BERHAD announced on Bursa Malaysia on 03 Nov 2026 be held?,10 Dec 2026 at 10:00 AM.,"The general meeting (21st Annual General Meeting) for P.A. Resources Berhad will be held on **10 December 2026** at **10:00 AM**. 
+
+This information is from the Bursa Malaysia announcement dated 03 Nov 2026 (reference number: GMA-02112026-00007).",True,4.8
+37,general_meeting,On what date and at what time will the general meeting in the notice of meeting SAMAIDEN GROUP BERHAD announced on Bursa Malaysia on 27 Oct 2026 be held?,26 Nov 2026 at 10:00 AM.,"The general meeting (Seventh Annual General Meeting or 7th AGM) of SAMAIDEN GROUP BERHAD, as announced on Bursa Malaysia on 27 Oct 2026, will be held on **26 Nov 2026 at 10:00 AM**. This information is provided in the notice of meeting under the relevant announcement on Bursa Malaysia.",True,4.7
+38,general_meeting,On what date and at what time will the general meeting in the notice of meeting SERSOL BERHAD announced on Bursa Malaysia on 29 Oct 2026 be held?,27 Nov 2026 at 10:00 AM.,"The general meeting (23rd Annual General Meeting) of SERSOL BERHAD, as announced on Bursa Malaysia on 29 October 2026, will be held on **27 November 2026 at 10:00 AM**. 
+
+This information is sourced from the **web announcement** titled ""SERSOL BERHAD — General Meetings: Notice of Meeting"" (file: 3720381.html).",True,4.4
+39,general_meeting,On what date and at what time will the general meeting in the notice of meeting SL INNOVATION CAPITAL BERHAD announced on Bursa Malaysia on 20 Oct 2026 be held?,12 Nov 2026 at 11:30 AM.,"The general meeting (14th Annual General Meeting, AGM) for SL INNOVATION CAPITAL BERHAD, as announced on Bursa Malaysia on 20 Oct 2026, will be held on **12 Nov 2026 at 11:30 AM**. This information is provided in the notice of the meeting (file: 3716624.html).",True,4.1
+40,general_meeting,On what date and at what time will the general meeting in the notice of meeting VARIA BERHAD announced on Bursa Malaysia on 27 Oct 2026 be held?,26 Nov 2026 at 10:00 AM.,"The general meeting in the notice of meeting for **VARIA BERHAD** announced on Bursa Malaysia on **27 Oct 2026** will be held on **26 Nov 2026 at 10:00 AM**. 
+
+This information is from the file **3719249.html — web announcement**, which provides the details of the meeting.",True,5.0
+41,general_meeting,On what date and at what time will the general meeting in the notice of meeting YB VENTURES BERHAD announced on Bursa Malaysia on 29 Oct 2026 be held?,30 Dec 2026 at 10:00 AM.,"The general meeting (26th Annual General Meeting) for YB VENTURES BERHAD, as announced on Bursa Malaysia on 29 October 2026, is scheduled to be held on **30 December 2026 at 10:00 AM**. 
+
+This information is provided in the notice of the meeting found in the file ""YB Ventures - Notice of AGM 2026.pdf"" (File: 3720132.html).",True,4.8
+42,general_meeting,What is the record of depositors date for the annual general meeting in the notice of meeting ASM AUTOMATION GROUP BERHAD announced on Bursa Malaysia on 28 Jul 2026?,21 Aug 2026.,I could not find this in the documents.,False,4.9
+43,general_meeting,What is the record of depositors date for the annual general meeting in the notice of meeting DYNAFRONT HOLDINGS BERHAD announced on Bursa Malaysia on 23 Oct 2026?,10 Nov 2026.,"The record of depositors date for the annual general meeting in the notice of meeting for DYNAFRONT HOLDINGS BERHAD, as announced on Bursa Malaysia on 23 Oct 2026, is **10 Nov 2026**. This is found in the passage from the file **3717981.html — web announcement**.",True,5.5
+44,general_meeting,What is the record of depositors date for the annual general meeting in the notice of meeting ICT ZONE ASIA BERHAD announced on Bursa Malaysia on 27 May 2025?,07 Jul 2025.,"The record of depositors date for the annual general meeting in the notice of meeting for ICT ZONE ASIA BERHAD, as announced on Bursa Malaysia on 27 May 2025, is **07 Jul 2025**. 
+
+This information is found in the announcement titled ""Notice of the Sixth Annual General Meeting"" (file: 3557041.html).",True,4.9
+45,general_meeting,What is the record of depositors date for the annual general meeting in the notice of meeting INSAS BERHAD announced on Bursa Malaysia on 27 Oct 2026?,16 Nov 2026.,"The record of depositors date for the annual general meeting in the notice of meeting for INSAS BERHAD, as announced on Bursa Malaysia on 27 Oct 2026, is **16 Nov 2026**. 
+
+This information is found in the passage from the file ""3719002.html — web announcement.""",True,4.3
+46,general_meeting,What is the record of depositors date for the annual general meeting in the notice of meeting MICROLINK SOLUTIONS BERHAD announced on Bursa Malaysia on 29 Oct 2026?,23 Nov 2026.,"The record of depositors date for the annual general meeting in the notice of meeting for MICROLINK SOLUTIONS BERHAD, as announced on Bursa Malaysia on 29 Oct 2026, is **23 Nov 2026**. 
+
+This date is specified in the announcement for the Twenty-Third Annual General Meeting (23rd AGM) of MICROLINK SOLUTIONS BERHAD. 
+
+Source: File **3720429.html**, page 1.",True,4.9
+47,general_meeting,What is the record of depositors date for the annual general meeting in the notice of meeting SAFETYWARE GROUP BERHAD announced on Bursa Malaysia on 22 May 2026?,18 Jun 2026.,"The record of depositors' date for the annual general meeting in the notice of meeting for SAFETYWARE GROUP BERHAD, as announced on Bursa Malaysia on 22 May 2026, is **22 May 2026**. This is found in the document titled ""3668889.html — web announcement"" under the ""Notice of Meeting"" section.",False,3.9
+48,general_meeting,What is the record of depositors date for the annual general meeting in the notice of meeting WHITMAN HOLDINGS BERHAD announced on Bursa Malaysia on 29 May 2026?,16 Jun 2026.,"The search results only show documents related to DIVFEX Berhad and do not include information about WHITMAN HOLDINGS BERHAD. Since no documents for WHITMAN HOLDINGS BERHAD were found in the query, I cannot provide the requested information about the depositors' date for the annual general meeting.",False,3.3
+49,general_meeting,What is the record of depositors date for the extraordinary general meeting in the notice of meeting MAGNA PRIMA BERHAD announced on Bursa Malaysia on 30 Oct 2026?,16 Nov 2026.,"The record of depositors date for the extraordinary general meeting in the notice of meeting for MAGNA PRIMA BERHAD, announced on Bursa Malaysia on 30 Oct 2026, is **16 Nov 2026**.
+
+This information is sourced from the web announcement **3720989.html**.",True,4.6
+50,general_meeting,What is the record of depositors date for the general meeting in the notice of meeting FIBROMAT (M) BERHAD announced on Bursa Malaysia on 20 Mar 2025?,09 Apr 2025.,"The record of depositors date for the general meeting in the notice of meeting for FIBROMAT (M) BERHAD, as announced on Bursa Malaysia on 20 Mar 2025, is **9 April 2025**. This information is stated in the notice of the 10th Annual General Meeting (AGM), as shown in the passage from the file ""Fibromat - Notice of the 10th AGM.pdf.""",True,5.8
+51,general_meeting,What is the record of depositors date for the general meeting in the notice of meeting KOBAY TECHNOLOGY BERHAD announced on Bursa Malaysia on 29 Oct 2026?,20 Nov 2026.,"The record of depositors date for the general meeting in the notice of meeting for KOBAY TECHNOLOGY BERHAD, announced on Bursa Malaysia on 29 Oct 2026, is **20 Nov 2026**. 
+
+This information is found in the first passage from the file **3720218.html** — web announcement.",True,4.5
+52,general_meeting,What is the record of depositors date for the general meeting in the notice of meeting KUMPULAN JETSON BERHAD announced on Bursa Malaysia on 29 Oct 2026?,01 Dec 2026.,"The record of depositors date for the general meeting in the notice of meeting for KUMPULAN JETSON BERHAD, announced on Bursa Malaysia on 29 Oct 2026, is **01 Dec 2026**. 
+
+This information is cited from the document: **3720134.html** — web announcement (KUMPULAN JETSON BERHAD; bursa_announcement, 2013).",True,4.8
+53,general_meeting,What is the record of depositors date for the general meeting in the notice of meeting OB HOLDINGS BERHAD announced on Bursa Malaysia on 29 Sep 2026?,12 Nov 2026.,"None of the provided passages directly mention **OB HOLDINGS BERHAD** or its **record of depositor's date** for the general meeting in the notice of meeting announced on Bursa Malaysia on **29 September 2026**. 
+
+If you need further assistance, consider refining the search query or checking the official Bursa Malaysia website for more details.",False,4.5
+54,general_meeting,What is the record of depositors date for the general meeting in the notice of meeting SERN KOU RESOURCES BERHAD announced on Bursa Malaysia on 21 Oct 2026?,12 Nov 2026.,"The record of depositors' date for the general meeting in the notice of meeting for SERN KOU RESOURCES BERHAD, as announced on Bursa Malaysia on 21 Oct 2026, is **12 Nov 2026**. This is found in the first passage under the file **3717224.html**, which is a web announcement for the notice of the 26th Annual General Meeting.",True,5.8
+55,general_meeting,What is the record of depositors date for the general meeting in the notice of meeting TURIYA BERHAD announced on Bursa Malaysia on 29 Oct 2026?,20 Nov 2026.,"The record of depositors date for the general meeting in the notice of meeting for TURIYA BERHAD, as announced on Bursa Malaysia on 29 Oct 2026, is **20 Nov 2026**. This is mentioned in the notice of the 46th Annual General Meeting (AGM) in the document titled `3720444.html`. 
+
+Here is the relevant excerpt from the document:
+> **Date of General Meeting Record of Depositors**:  
+> **20 Nov 2026**  
+> **To receive the Audited Financial Statements for the financial year ended 30 June 2026, together with the Reports of the Board of Directors and the Auditors thereon.**",True,6.7
+56,etf_nav,What NAV per unit did ABF Malaysia Bond Index Fund announce on Bursa Malaysia on 08 Sep 2026?,RM 1.1732 per unit.,"The ABF Malaysia Bond Index Fund announced a **Net Asset Value (NAV) per unit of RM1.1732** on **08 Sep 2026**, as stated in the Bursa Malaysia announcement titled ""ABF Malaysia Bond Index Fund- Valuation Point as at 07.09.2026"" (file: 3703312.html).",True,4.2
+57,etf_nav,What NAV per unit did ABF Malaysia Bond Index Fund announce on Bursa Malaysia on 10 Sep 2026?,RM 1.1658 per unit.,"The ABF Malaysia Bond Index Fund announced a NAV (Net Asset Value) per unit of **RM1.1630** on Bursa Malaysia on **10 Sep 2026**.
+
+Source: [3704874.html — Bursa Announcement](https://disclosure.bursamalaysia.com/FileAccess/apbursaweb/download?id=173039&name=EA_GA_ATTACHMENTS).",False,4.5
+58,etf_nav,What NAV per unit did ABF Malaysia Bond Index Fund announce on Bursa Malaysia on 13 May 2026?,RM 1.2117 per unit.,"The ABF Malaysia Bond Index Fund announced a Net Asset Value (NAV) per unit of **RM1.2113** on Bursa Malaysia on **13 May 2026**.
+
+Source: 
+- File: `3665664.html` (Bursa announcement)
+- Page: NET ASSET VALUE / INDICATIVE OPTIMUM PORTFOLIO VALUE
+- Date Announced: 14 May 2026",False,4.8
+59,etf_nav,What NAV per unit did ABF Malaysia Bond Index Fund announce on Bursa Malaysia on 27 Feb 2026?,RM 1.2310 per unit.,"On 27 February 2026, the ABF Malaysia Bond Index Fund announced a NAV (Net Asset Value) per unit of **RM1.2310** in its general announcement. 
+
+This is stated in the Bursa Malaysia announcement titled ""ABF Malaysia Bond Index Fund- Valuation Point as at 26.02.2026,"" which was published on the same date. 
+
+Citation: **3639852.html**, page 1.",True,4.7
+60,etf_nav,What NAV per unit did Kenanga KLCI Daily (-1x) Inverse ETF announce on Bursa Malaysia on 23 Jan 2026?,RM 1.5638 per unit.,"The Kenanga KLCI Daily (-1x) Inverse ETF announced a NAV per unit of **RM1.5638** on **23 Jan 2026**, as stated in the Bursa Malaysia web announcement (file: 3629003.html). 
+
+For more details, you can refer to the attached document here:  
+[2026-01-23 Daily Basket - KLCI1XI.pdf](https://disclosure.bursamalaysia.com/FileAccess/apbursaweb/download?id=165627&name=EA_GA_ATTACHMENTS).",True,4.9
+61,etf_nav,What NAV per unit did Kenanga KLCI Daily (-1x) Inverse ETF announce on Bursa Malaysia on 25 Sep 2026?,RM 1.5757 per unit.,"The Kenanga KLCI Daily (-1x) Inverse ETF announced a Net Asset Value (NAV) per unit of **RM1.5757** on Bursa Malaysia on **25 Sep 2026**. 
+
+Source: [3709138.html — web announcement](https://disclosure.bursamalaysia.com/FileAccess/apbursaweb/download?id=173451&name=EA_GA_ATTACHMENTS).",True,4.4
+62,etf_nav,What NAV per unit did Kenanga KLCI Daily 2x Leveraged ETF announce on Bursa Malaysia on 01 Apr 2026?,RM 2.6101 per unit.,"The Kenanga KLCI Daily 2x Leveraged ETF announced a NAV (Net Asset Value) per unit of **RM2.6101** on **01 Apr 2026** on Bursa Malaysia. 
+
+This information is found in the announcement titled ""NET ASSET VALUE / INDICATIVE OPTIMUM PORTFOLIO VALUE"" on the file **3651482.html**.",True,3.9
+63,etf_nav,What NAV per unit did Kenanga KLCI Daily 2x Leveraged ETF announce on Bursa Malaysia on 03 Apr 2026?,RM 2.5840 per unit.,"The Kenanga KLCI Daily 2x Leveraged ETF announced a NAV (Net Asset Value) per unit of **RM2.5840** on **03 Apr 2026** on Bursa Malaysia. 
+
+This information is from the Bursa announcement file **3652277.html**.",True,3.6
+64,etf_nav,What NAV per unit did Kenanga KLCI Daily 2x Leveraged ETF announce on Bursa Malaysia on 16 Feb 2026?,RM 2.6547 per unit.,I could not find the specific NAV per unit of Kenanga KLCI Daily 2x Leveraged ETF announced on Bursa Malaysia on 16 Feb 2026 in the retrieved documents.,False,4.2
+65,etf_nav,What NAV per unit did Kenanga KLCI Daily 2x Leveraged ETF announce on Bursa Malaysia on 24 Jun 2026?,RM 2.5487 per unit.,"The Kenanga KLCI Daily 2x Leveraged ETF announced a NAV (Net Asset Value) per unit of **RM2.5487** on Bursa Malaysia on **24 Jun 2026**.
+
+Source: 
+- File: `3679142.html` 
+- Announcement Info: 
+  - Company Name: KENANGA KLCI DAILY 2X LEVERAGED ETF
+  - Stock Name: KLCI2XL
+  - Date Announced: 24 Jun 2026",True,4.7
+66,etf_nav,What NAV per unit did Kenanga KLCI Daily 2x Leveraged ETF announce on Bursa Malaysia on 27 Oct 2026?,RM 2.3906 per unit.,"The Kenanga KLCI Daily 2x Leveraged ETF announced a **Net Asset Value (NAV) per unit of RM2.3906** on **27 October 2026**, as found in the Bursa Malaysia announcement.
+
+Source: [3719248.html — web announcement](https://disclosure.bursamalaysia.com/FileAccess/apbursaweb/download?id=174464&name=EA_GA_ATTACHMENTS).",True,4.3
+67,etf_nav,What NAV per unit did Kenanga KLCI Daily 2x Leveraged ETF announce on Bursa Malaysia on 30 Oct 2026?,RM 2.4238 per unit.,"The Kenanga KLCI Daily 2x Leveraged ETF announced a Net Asset Value (NAV) per unit of **RM2.4238** on **30 Oct 2026**. This information is found in the Bursa Malaysia announcement titled ""NET ASSET VALUE / INDICATIVE OPTIMUM PORTFOLIO VALUE"" for the fund. 
+
+Source: [3721109.html — web announcement](https://disclosure.bursamalaysia.com/FileAccess/apbursaweb/download?id=174586&name=EA_GA_ATTACHMENTS).",True,5.0
+68,etf_nav,What NAV per unit did TRADEPLUS S&P NEW CHINA TRACKER-MYR announce on Bursa Malaysia on 06 Mar 2026?,RM 4.7794 per unit.,"The NAV per unit for TRADEPLUS S&P NEW CHINA TRACKER-MYR announced on Bursa Malaysia on 06 Mar 2026 was **RM4.7794**. 
+
+This information is sourced from the announcement titled ""TradePlus S&P NEW CHINA TRACKER-MYR - Valuation Point as at 05 Mar 2026"" (file: 3643044.html, page: 06 Mar 2026).",True,4.7
+69,etf_nav,What NAV per unit did TRADEPLUS S&P NEW CHINA TRACKER-MYR announce on Bursa Malaysia on 13 Apr 2026?,RM 4.9190 per unit.,"The NAV per unit for TRADEPLUS S&P NEW CHINA TRACKER-MYR announced on Bursa Malaysia on 13 Apr 2026 is **RM4.8886**. 
+
+This information is found in the file **3654651.html**.",False,3.9
+70,etf_nav,What NAV per unit did TRADEPLUS S&P NEW CHINA TRACKER-MYR announce on Bursa Malaysia on 15 Jan 2026?,RM 5.7048 per unit.,"The announcement on **15 Jan 2026** corresponds to the NAV per unit for **TRADEPLUS S&P NEW CHINA TRACKER-MYR**. According to the relevant passage in the announcement (3626190.html):
+
+- **NAV per unit (RM): 5.7048**
+
+This information is sourced from the Bursa Malaysia disclosure on 15 Jan 2026.",True,4.4
+71,etf_nav,What NAV per unit did TRADEPLUS S&P NEW CHINA TRACKER-MYR announce on Bursa Malaysia on 17 Jul 2026?,RM 4.6784 per unit.,"The announcement on **17 Jul 2026** for **TRADEPLUS S&P NEW CHINA TRACKER-MYR** is found in the file **3686141.html**, and it states the **Net Asset Value (NAV) per unit** as **RM 4.6784**.
+
+Citation:  
+- **File:** 3686141.html  
+- **Date Announced:** 17 Jul 2026  
+- **NAV per unit (RM):** 4.6784  
+
+For more details, you can refer to the [Daily Basket File 16072026.pdf](https://disclosure.bursamalaysia.com/FileAccess/apbursaweb/download?id=171261&name=EA_GA_ATTACHMENTS).",True,6.0
+72,etf_nav,What NAV per unit did TRADEPLUS S&P NEW CHINA TRACKER-MYR announce on Bursa Malaysia on 25 Mar 2026?,RM 4.8085 per unit.,"The announcement on **25 March 2026** states that the **Net Asset Value (NAV) per unit** of **TRADEPLUS S&P NEW CHINA TRACKER-MYR** was **RM4.8965**. 
+
+Source: 
+- File: 3648637.html (Bursa Announcement)
+- Date Announced: 26 Mar 2026
+- Description: ""TradePlus S&P NEW CHINA TRACKER-MYR - Valuation Point as at 25 March 2026""",False,6.2
+73,etf_nav,What NAV per unit did TRADEPLUS S&P NEW CHINA TRACKER-MYR announce on Bursa Malaysia on 30 Mar 2026?,RM 4.8358 per unit.,The NAV per unit for TRADEPLUS S&P NEW CHINA TRACKER-MYR on 30 Mar 2026 was **RM4.7907**. This information is from the Bursa Malaysia announcement dated 31 Mar 2026 (file: 3650366.html).,False,6.4
+74,etf_nav,What NAV per unit did TRADEPLUS S&P NEW CHINA TRACKER-USD announce on Bursa Malaysia on 06 Oct 2026?,USD 1.0499 per unit.,"The NAV per unit for TRADEPLUS S&P NEW CHINA TRACKER-USD on 06 Oct 2026 was **1.0499 USD** per unit, as announced in the Bursa Malaysia disclosure on that date.
+
+Source: [3712249.html — Bursa Announcement](https://disclosure.bursamalaysia.com/FileAccess/apbursaweb/download?id=173708&name=EA_GA_ATTACHMENTS).",True,8.7
+75,etf_nav,What NAV per unit did TRADEPLUS S&P NEW CHINA TRACKER-USD announce on Bursa Malaysia on 08 Oct 2026?,USD 1.0547 per unit.,The NAV per unit for TRADEPLUS S&P NEW CHINA TRACKER-USD on 08 Oct 2026 was **1.0547 USD** as stated in the Bursa Malaysia announcement (File: 3713032.html).,True,5.9
+76,etf_nav,What NAV per unit did TRADEPLUS S&P NEW CHINA TRACKER-USD announce on Bursa Malaysia on 22 May 2026?,USD 1.1745 per unit.,"The NAV per unit for TRADEPLUS S&P NEW CHINA TRACKER-USD announced on Bursa Malaysia on 22 May 2026 was **1.1745 USD**.
+
+Source: 3668517.html — Bursa announcement dated 22 May 2026.",True,7.4
+77,etf_nav,What NAV per unit did TRADEPLUS S&P NEW CHINA TRACKER-USD announce on Bursa Malaysia on 22 Oct 2026?,USD 1.0332 per unit.,"The NAV per unit for TRADEPLUS S&P NEW CHINA TRACKER-USD announced on Bursa Malaysia on 22 Oct 2026 is **1.0000 USD per unit**, as stated in the valuation point for 22 October 2026.
+
+**Source:** 
+- File: 3717838.html (Bursa Malaysia web announcement)
+- Announcement Date: 23 Oct 2026
+- Reference Number: GA1-23102026-00002",False,6.6
+78,etf_nav,What NAV per unit did TRADEPLUS S&P NEW CHINA TRACKER-USD announce on Bursa Malaysia on 24 Jul 2026?,USD 1.1366 per unit.,"The NAV per unit for TRADEPLUS S&P NEW CHINA TRACKER-USD announced on Bursa Malaysia on 24 Jul 2026 was **1.1366 USD**. This information is found in the file ""3688078.html"" under the section detailing the valuation point for that date.",True,6.9
+79,etf_nav,What NAV per unit did TRADEPLUS S&P NEW CHINA TRACKER-USD announce on Bursa Malaysia on 24 Mar 2026?,USD 1.2306 per unit.,The NAV per unit for TRADEPLUS S&P NEW CHINA TRACKER-USD on Bursa Malaysia on 24 Mar 2026 was **1.2164 USD** as stated in the announcement on 25 Mar 2026 (file: 3648167.html).,False,4.2
+80,etf_nav,What NAV per unit did Tradeplus Shariah Gold Tracker announce on Bursa Malaysia on 03 Apr 2026?,RM 5.6953 per unit.,"The Tradeplus Shariah Gold Tracker announced a NAV (Net Asset Value) per unit of **RM5.6953** on **03 April 2026**. 
+
+Source: 
+- File: `3652274.html` — Bursa Malaysia General Announcement for Tradeplus Shariah Gold Tracker.
+- Page: The NAV per unit is explicitly stated in the announcement.",True,5.2
+81,etf_nav,What NAV per unit did Tradeplus Shariah Gold Tracker announce on Bursa Malaysia on 05 Mar 2026?,RM 6.2079 per unit.,"The NAV per unit announced by Tradeplus Shariah Gold Tracker on Bursa Malaysia on 05 March 2026 was **RM6.2079**.
+
+Source: Announcement in file **3643027.html**, page details indicate the valuation point for 05 March 2026.",True,5.5
+82,etf_nav,What NAV per unit did Tradeplus Shariah Gold Tracker announce on Bursa Malaysia on 06 Nov 2026?,RM 5.0219 per unit.,"The NAV per unit for Tradeplus Shariah Gold Tracker announced on Bursa Malaysia on 06 November 2026 was **RM5.0219**.
+
+Source: 
+- File: `3722991.html` (web announcement)
+- Announcement Info: 
+  - Company Name: TRADEPLUS SHARIAH GOLD TRACKER
+  - Stock Name: GOLDETF
+  - Date Announced: 06 Nov 2026
+  - Reference Number: GA1-06112026-00060",True,10.2
+83,etf_nav,What NAV per unit did Tradeplus Shariah Gold Tracker announce on Bursa Malaysia on 06 Oct 2026?,RM 5.1673 per unit.,"The NAV per unit announced by Tradeplus Shariah Gold Tracker on Bursa Malaysia on 06 October 2026 was **RM5.1673**. 
+
+This information is sourced from the announcement file **3712588.html**.",True,6.0
+84,etf_nav,What NAV per unit did Tradeplus Shariah Gold Tracker announce on Bursa Malaysia on 09 Jul 2026?,RM 5.1048 per unit.,"The NAV per unit announced by Tradeplus Shariah Gold Tracker on Bursa Malaysia on **09 Jul 2026** was **RM5.1048**. 
+
+This is from the announcement titled ""NET ASSET VALUE / INDICATIVE OPTIMUM PORTFOLIO VALUE"" in the file **3684344.html**.",True,3.8
+85,etf_nav,What NAV per unit did Tradeplus Shariah Gold Tracker announce on Bursa Malaysia on 21 Jul 2026?,RM 5.0658 per unit.,"The **Tradeplus Shariah Gold Tracker** announced a **Net Asset Value (NAV) per unit of RM5.0658** on **21 July 2026**, as stated in the Bursa Malaysia announcement (file name: 3687204.html). 
+
+You can find more details and the attachment in the following link: [Daily Basket File - ETFGOLD 21072026.pdf](https://disclosure.bursamalaysia.com/FileAccess/apbursaweb/download?id=171361&name=EA_GA_ATTACHMENTS).",True,9.0
+86,stock_code,What is the Bursa Malaysia stock code of ASTEEL GROUP BERHAD?,7020.,The Bursa Malaysia stock code for ASTEEL GROUP BERHAD is **ASTEEL**.,False,3.3
+87,stock_code,What is the Bursa Malaysia stock code of AXTERIA GROUP BERHAD?,7120.,The Bursa Malaysia stock code for **AXTERIA GROUP BERHAD** is **AXTERIA**. This is consistently mentioned in multiple Bursa announcements for the company.,False,6.9
+88,stock_code,What is the Bursa Malaysia stock code of BWYS GROUP BERHAD?,0313.,I could not find the Bursa Malaysia stock code of BWYS GROUP BERHAD in the provided documents.,False,5.1
+89,stock_code,What is the Bursa Malaysia stock code of GLOBETRONICS TECHNOLOGY BERHAD?,7022.,"The Bursa Malaysia stock code for GLOBETRONICS TECHNOLOGY BERHAD is **GTRONIC**, as indicated in the documents provided.",False,3.2
+90,stock_code,What is the Bursa Malaysia stock code of HIL INDUSTRIES BERHAD?,8443.,"The Bursa Malaysia stock code of HIL INDUSTRIES BERHAD is **8812-M**. This is mentioned in several documents, including the introductory circular and annual reports.",False,3.2
+91,stock_code,What is the Bursa Malaysia stock code of HUBLINE BERHAD?,7013.,The Bursa Malaysia stock code of HUBLINE BERHAD is **HUBLINE**.,False,6.6
+92,stock_code,What is the Bursa Malaysia stock code of KESM INDUSTRIES BERHAD?,9334.,"The Bursa Malaysia stock code for **KESM INDUSTRIES BERHAD** is **KESM**. This can be inferred from the document titled ""KESM-1HFY2007PressRelease.doc"" where it is referred to as ""KESM Industries Berhad (Bursa Securities: KESM)."" 
+
+**Source:**
+- File: **KESM-1HFY2007PressRelease.doc**",False,12.5
+93,stock_code,What is the Bursa Malaysia stock code of KEYFIELD INTERNATIONAL BERHAD?,5321.,The Bursa Malaysia stock code for KEYFIELD INTERNATIONAL BERHAD is **KEYFIELD**.,False,6.3
+94,stock_code,What is the Bursa Malaysia stock code of KIMLUN CORPORATION BERHAD?,5171.,I could not find the Bursa Malaysia stock code for KIMLUN CORPORATION BERHAD in the provided documents.,False,6.0
+95,stock_code,What is the Bursa Malaysia stock code of LION INDUSTRIES CORPORATION BERHAD?,4235.,The stock code for LION INDUSTRIES CORPORATION BERHAD on Bursa Malaysia is **415-D**.,False,3.7
+96,stock_code,What is the Bursa Malaysia stock code of LTKM BERHAD?,7085.,"The Bursa Malaysia stock code for LTKM BERHAD is not explicitly mentioned in the provided documents. However, based on the context and naming conventions for Malaysian stock codes, it is likely that LTKM BERHAD is listed under the stock code ""LTKM"" on Bursa Malaysia. For precise confirmation, you may need to consult the official Bursa Malaysia listing directory or the company's official website.",False,11.7
+97,stock_code,What is the Bursa Malaysia stock code of MIKRO MSC BERHAD?,0112.,The Bursa Malaysia stock code of MIKRO MSC BERHAD is **MIKROMB**.,False,3.4
+98,stock_code,What is the Bursa Malaysia stock code of NICHE CAPITAL EMAS HOLDINGS BERHAD?,7139.,The Bursa Malaysia stock code for NICHE CAPITAL EMAS HOLDINGS BERHAD is **7018**. This information is found in the document **CME-AnnualRreport2004 (184KB).pdf** on page 8.,False,7.2
+99,stock_code,What is the Bursa Malaysia stock code of PETRA ENERGY BERHAD?,5133.,The Bursa Malaysia stock code of PETRA ENERGY BERHAD is **5133**.,True,4.0
+100,stock_code,What is the Bursa Malaysia stock code of REACH ENERGY BERHAD?,5256.,I could not find the Bursa Malaysia stock code of REACH ENERGY BERHAD in the documents.,False,3.1
+101,stock_code,What is the Bursa Malaysia stock code of RHONG KHEN INTERNATIONAL BERHAD?,7006.,I could not find the Bursa Malaysia stock code of RHONG KHEN INTERNATIONAL BERHAD in the provided documents.,False,7.4
+102,stock_code,What is the Bursa Malaysia stock code of S & F CAPITAL BERHAD?,8745.,"The Bursa Malaysia stock code for **S & F CAPITAL BERHAD** is **S&FCAP**. This is mentioned in several of the documents, including announcements and annual reports.",False,6.0
+103,stock_code,What is the Bursa Malaysia stock code of SEREMBAN ENGINEERING BERHAD?,5163.,"None of the provided passages explicitly mention the Bursa Malaysia stock code for **SEREMBAN ENGINEERING BERHAD**. To find the correct stock code, you may need to consult the official Bursa Malaysia website or other financial databases.",False,6.3
+104,stock_code,What is the Bursa Malaysia stock code of TECHNODEX BHD?,0132.,The Bursa Malaysia stock code of TECHNODEX BHD is **TDEX**.,False,6.2
+105,stock_code,What is the Bursa Malaysia stock code of UNISEM (M) BERHAD?,5005.,The Bursa Malaysia stock code for UNISEM (M) BERHAD is **5005CW**. This information is sourced from the document **notice_Part9_UNISEM-CW.pdf** on page 1.,True,4.6
+106,stock_name,What is the Bursa Malaysia stock short name of BANK ISLAM MALAYSIA BERHAD?,BIMB.,"The Bursa Malaysia stock short name of BANK ISLAM MALAYSIA BERHAD is **BIMB**. 
+
+This is stated in the document titled ""3669643.html — web announcement"" under the section ""Announcement Info"".",True,7.5
+107,stock_name,What is the Bursa Malaysia stock short name of BERJAYA PROPERTY BERHAD?,BPROP.,The Bursa Malaysia stock short name of **BERJAYA PROPERTY BERHAD** is **BPROP**.,True,10.5
+108,stock_name,What is the Bursa Malaysia stock short name of CELCOMDIGI BERHAD?,CDB.,The Bursa Malaysia stock short name of CELCOMDIGI BERHAD is **CDB**.,True,3.3
+109,stock_name,What is the Bursa Malaysia stock short name of CREST BUILDER HOLDINGS BERHAD?,CRESBLD.,"The Bursa Malaysia stock short name of CREST BUILDER HOLDINGS BERHAD is **CRESBLD**. 
+
+This information is found in several documents, such as the quarterly reports and announcements. For example, in the quarterly report for the financial period ended 31 December 2025 (File: 3638159.html), the stock name is listed as **CRESBLD**.",True,7.7
+110,stock_name,What is the Bursa Malaysia stock short name of FARMIERA BERHAD?,FAMIERA.,The Bursa Malaysia stock short name of FARMIERA BERHAD is **FAMIERA**.,True,9.0
+111,stock_name,What is the Bursa Malaysia stock short name of FRONTKEN CORPORATION BERHAD?,FRONTKN.,The Bursa Malaysia stock short name of FRONTKEN CORPORATION BERHAD is **FRONTKN**.,True,6.7
+112,stock_name,What is the Bursa Malaysia stock short name of GREENYIELD BERHAD?,GREENYB.,"The Bursa Malaysia stock short name of GREENYIELD BERHAD is **GREENYB**. This is mentioned in several documents, including the quarterly reports and announcements.",True,7.4
+113,stock_name,What is the Bursa Malaysia stock short name of HEXTAR CAPITAL BERHAD?,HEXCAP.,The Bursa Malaysia stock short name of HEXTAR CAPITAL BERHAD is **HEXCAP**.,True,3.6
+114,stock_name,What is the Bursa Malaysia stock short name of HSS ENGINEERS BERHAD?,HSSEB.,"The Bursa Malaysia stock short name of HSS ENGINEERS BERHAD is **HSSEB**. This is stated in multiple documents, including the quarterly reports and announcements listed in the search results.",True,6.6
+115,stock_name,What is the Bursa Malaysia stock short name of I-BERHAD?,IBHD.,"The Bursa Malaysia stock short name of I-BERHAD is **IBHD**. This is mentioned in multiple documents, including quarterly reports and announcements.",True,5.6
+116,stock_name,What is the Bursa Malaysia stock short name of JATI TINGGI GROUP BERHAD?,JTGROUP.,The Bursa Malaysia stock short name of JATI TINGGI GROUP BERHAD is **JTGROUP**.,True,3.8
+117,stock_name,What is the Bursa Malaysia stock short name of K.SENG SENG CORPORATION BERHAD?,KSSC.,The Bursa Malaysia stock short name of K. SENG SENG CORPORATION BERHAD is **KSSC**.,True,6.2
+118,stock_name,What is the Bursa Malaysia stock short name of MAJUPERAK HOLDINGS BERHAD?,MJPERAK.,"The Bursa Malaysia stock short name of MAJUPERAK HOLDINGS BERHAD is **not directly mentioned** in the retrieved passages. However, it is common for the stock short name to be derived from the company name. For MAJUPERAK HOLDINGS BERHAD, the stock short name is likely **MAJUPERAK** or an abbreviation derived from the name. For the exact stock short name, you may need to refer directly to the Bursa Malaysia listing or the company's official announcements.",False,8.8
+119,stock_name,What is the Bursa Malaysia stock short name of MALAYAN FLOUR MILLS BERHAD?,MFLOUR.,"The Bursa Malaysia stock short name of **MALAYAN FLOUR MILLS BERHAD** is **MFLOUR**, as noted in the document titled **3639638.html**.",True,7.2
+120,stock_name,What is the Bursa Malaysia stock short name of META BRIGHT GROUP BERHAD?,MBRIGHT.,The Bursa Malaysia stock short name of **META BRIGHT GROUP BERHAD** is **MBRIGHT**. This was confirmed in multiple Bursa Malaysia announcements for the company.,True,6.4
+121,stock_name,What is the Bursa Malaysia stock short name of NUENERGY HOLDINGS BERHAD?,NHB.,I could not find the Bursa Malaysia stock short name for NUENERGY HOLDINGS BERHAD in the documents.,False,4.2
+122,stock_name,What is the Bursa Malaysia stock short name of ONETECH SOLUTIONS HOLDINGS BERHAD?,1TECH.,The Bursa Malaysia stock short name of ONETECH SOLUTIONS HOLDINGS BERHAD is **1TECH**.,True,3.9
+123,stock_name,What is the Bursa Malaysia stock short name of PANASONIC MANUFACTURING MALAYSIA BERHAD?,PANAMY.,The Bursa Malaysia stock short name of PANASONIC MANUFACTURING MALAYSIA BERHAD is **PANAMY**.,True,6.8
+124,stock_name,What is the Bursa Malaysia stock short name of PEGASUS HEIGHTS BERHAD?,PHB.,I could not find the Bursa Malaysia stock short name of PEGASUS HEIGHTS BERHAD in the provided documents.,False,7.1
+125,stock_name,What is the Bursa Malaysia stock short name of PETERLABS HOLDINGS BERHAD?,PLABS.,The Bursa Malaysia stock short name of PETERLABS HOLDINGS BERHAD is **PLABS**.,True,4.9
+126,stock_name,What is the Bursa Malaysia stock short name of PINEHILL PACIFIC BERHAD?,PINEPAC.,I could not find the Bursa Malaysia stock short name of PINEHILL PACIFIC BERHAD in the provided documents.,False,7.4
+127,stock_name,What is the Bursa Malaysia stock short name of PLASTRADE TECHNOLOGY BERHAD?,PTB.,"None of the retrieved passages directly mention the Bursa Malaysia stock short name of **PLASTRADE TECHNOLOGY BERHAD**. 
+
+If you have additional details or specific document names, I can search again with refined queries. Otherwise, I recommend checking Bursa Malaysia's official listing directory for the stock short name.",False,7.0
+128,stock_name,What is the Bursa Malaysia stock short name of PROLEXUS BERHAD?,PRLEXUS.,It seems I cannot directly search for PROLEXUS BERHAD in the current database. You might want to use the stock code for PROLEXUS BERHAD or refer to Bursa Malaysia's official website for the short name. Let me know if you have additional details or the stock code!,False,3.6
+129,stock_name,What is the Bursa Malaysia stock short name of RAY GO SOLAR HOLDINGS BERHAD?,RGS.,The Bursa Malaysia stock short name of RAY GO SOLAR HOLDINGS BERHAD is **RGS**.,True,2.9
+130,stock_name,What is the Bursa Malaysia stock short name of SAND NISKO CAPITAL BERHAD?,SNC.,I could not find the Bursa Malaysia stock short name of SAND NISKO CAPITAL BERHAD in the provided documents.,False,7.3
+131,stock_name,What is the Bursa Malaysia stock short name of SCIENTEX PACKAGING (AYER KEROH) BERHAD?,SCIPACK.,The Bursa Malaysia stock short name of **SCIENTEX PACKAGING (AYER KEROH) BERHAD** is **SCIPACK**. This is consistently mentioned across multiple announcements and reports related to the company.,True,5.0
+132,stock_name,What is the Bursa Malaysia stock short name of SUNWAY CONSTRUCTION GROUP BERHAD?,SUNCON.,"The Bursa Malaysia stock short name of SUNWAY CONSTRUCTION GROUP BERHAD is **SUNCON**. 
+
+This information is found in the file **3637117.html**.",True,4.8
+133,stock_name,What is the Bursa Malaysia stock short name of SYMPHONY LIFE BERHAD?,SYMLIFE.,The Bursa Malaysia stock short name of **SYMPHONY LIFE BERHAD** is **SYMLIFE**.,True,6.8
+134,stock_name,What is the Bursa Malaysia stock short name of TUJU SETIA BERHAD?,TJSETIA.,The passages retrieved pertain to S P SETIA BERHAD (Company No.: 19698-X) and do not mention TUJU SETIA BERHAD or its stock short name. I could not find the Bursa Malaysia stock short name of TUJU SETIA BERHAD in the provided documents.,False,8.0
+135,stock_name,What is the Bursa Malaysia stock short name of UNITED MALACCA BERHAD?,UMCCA.,The Bursa Malaysia stock short name of UNITED MALACCA BERHAD is **UMCCA**.,True,8.2
+136,annual_report_date,On what date did AMWAY (MALAYSIA) HOLDINGS BERHAD announce the submission of its annual report for the financial year ended 31 Dec 2018 to Bursa Malaysia?,29 Apr 2019 (Bursa reference DCS-23042019-00037).,"The annual report for the financial year ended 31 December 2018 was submitted by AMWAY (MALAYSIA) HOLDINGS BERHAD to Bursa Malaysia on **29 April 2019**. 
+
+This information is from the announcement titled ""Annual Report & CG Report - 2018"" in the file **2949043.html**.",True,4.1
+137,annual_report_date,On what date did ASTRAL ASIA BERHAD announce the submission of its annual report for the financial year ended 31 Dec 2014 to Bursa Malaysia?,25 May 2015 (Bursa reference DCS-22052015-00029).,"The ASTRAL ASIA BERHAD submitted its annual report for the financial year ended 31 Dec 2014 on **25 May 2015**. 
+
+This information is from the document titled ""2582694.html — web announcement"" (Bursa announcement).",True,5.1
+138,annual_report_date,On what date did AWC BERHAD announce the submission of its annual report for the financial year ended 30 Jun 2024 to Bursa Malaysia?,30 Oct 2024 (Bursa reference DCS-29102024-00034).,"The annual report for the financial year ended 30 Jun 2024 was submitted by AWC BERHAD to Bursa Malaysia on **30 Oct 2024**. 
+
+Source: **3495841.html**, page of the announcement.",True,6.0
+139,annual_report_date,On what date did BERMAZ AUTO BERHAD announce the submission of its annual report for the financial year ended 30 Apr 2022 to Bursa Malaysia?,30 Aug 2022 (Bursa reference DCS-26082022-00018).,"The annual report for the financial year ended 30 April 2022 by BERMAZ AUTO BERHAD was submitted to Bursa Malaysia on **30 August 2022**. This is cited in the announcement titled ""Annual Report & CG Report - 2022"" (File: 3288103.html).",True,6.5
+140,annual_report_date,On what date did CAREPLUS GROUP BERHAD announce the submission of its annual report for the financial year ended 30 Jun 2024 to Bursa Malaysia?,30 Oct 2024 (Bursa reference DCS-30102024-00132).,"The announcement for the submission of CAREPLUS GROUP BERHAD's annual report for the financial year ended 30 Jun 2024 to Bursa Malaysia was made on **30 October 2024**. 
+
+This is cited from the document ""3496378.html"" under the category ""Document Submission.""",True,5.9
+141,annual_report_date,On what date did CB INDUSTRIAL PRODUCT HOLDING BERHAD announce the submission of its annual report for the financial year ended 31 Dec 2022 to Bursa Malaysia?,28 Apr 2023 (Bursa reference DCS-26042023-00138).,"The annual report for the financial year ended 31 December 2022 by **CB INDUSTRIAL PRODUCT HOLDING BERHAD** was submitted to Bursa Malaysia on **28 April 2023**.
+
+**Source**: 3349154.html — Bursa announcement (Page 1).",True,9.3
+142,annual_report_date,On what date did CJ CENTURY LOGISTICS HOLDINGS BERHAD announce the submission of its annual report for the financial year ended 31 Dec 2019 to Bursa Malaysia?,31 Mar 2020 (Bursa reference DCS-16032020-00009).,CJ CENTURY LOGISTICS HOLDINGS BERHAD announced the submission of its annual report for the financial year ended 31 Dec 2019 on **31 Mar 2020**. This is documented in the file **3040724.html**.,True,7.4
+143,annual_report_date,On what date did DUOPHARMA BIOTECH BERHAD announce the submission of its annual report for the financial year ended 31 Dec 2023 to Bursa Malaysia?,26 Apr 2024 (Bursa reference DCS-17042024-00031).,"The annual report for the financial year ended 31 December 2023 was announced to be submitted to Bursa Malaysia on **26 April 2024**. 
+
+This information is from the announcement file **3441507.html**.",True,4.1
+144,annual_report_date,On what date did EA HOLDINGS BERHAD announce the submission of its annual report for the financial year ended 30 Sep 2021 to Bursa Malaysia?,28 Jan 2022 (Bursa reference DCS-28012022-00006).,"The annual report for the financial year ended 30 Sep 2021 for **EA HOLDINGS BERHAD** was announced to be submitted to Bursa Malaysia on **28 Jan 2022**.
+
+Source: 
+- File: **3230040.html**
+- Page: Announcement Info
+- Date Announced: **28 Jan 2022**",True,5.8
+145,annual_report_date,On what date did EUROSPAN HOLDINGS BERHAD announce the submission of its annual report for the financial year ended 31 May 2024 to Bursa Malaysia?,30 Sep 2024 (Bursa reference DCS-04092024-00010).,"The submission of the annual report for the financial year ended **31 May 2024** by **EUROSPAN HOLDINGS BERHAD** to Bursa Malaysia was announced on **30 September 2024**. 
+
+You can find the details in the following file:  
+**File**: `3487360.html`  
+**Page**: Announcement Info  
+**Date Announced**: 30 Sep 2024.",True,7.8
+146,annual_report_date,On what date did GAGASAN NADI CERGAS BERHAD announce the submission of its annual report for the financial year ended 31 Dec 2020 to Bursa Malaysia?,31 May 2021 (Bursa reference DCS-24052021-00055).,The annual report for the financial year ended 31 Dec 2020 by GAGASAN NADI CERGAS BERHAD was submitted to Bursa Malaysia on **31 May 2021**.,True,5.7
+147,annual_report_date,On what date did HAP SENG CONSOLIDATED BERHAD announce the submission of its annual report for the financial year ended 31 Dec 2023 to Bursa Malaysia?,30 Apr 2024 (Bursa reference DCS-30042024-00128).,The date on which HAP SENG CONSOLIDATED BERHAD announced the submission of its annual report for the financial year ended 31 December 2023 to Bursa Malaysia is **30 April 2024**. This is found in the first passage of the Bursa Malaysia announcement (3443266.html).,True,5.3
+148,annual_report_date,On what date did HEINEKEN MALAYSIA BERHAD announce the submission of its annual report for the financial year ended 31 Dec 2023 to Bursa Malaysia?,16 Apr 2024 (Bursa reference DCS-04042024-00028).,"The annual report for the financial year ended 31 December 2023 by HEINEKEN MALAYSIA BERHAD was announced to be submitted on **16 April 2024**. 
+
+This information is found in the announcement titled ""Annual Report & CG Report - 2023"" in the file **3438236.html**.",True,6.8
+149,annual_report_date,On what date did HONG LEONG INDUSTRIES BERHAD announce the submission of its annual report for the financial year ended 30 Jun 2026 to Bursa Malaysia?,05 Oct 2026 (Bursa reference DCS-05102026-00014).,"The annual report for the financial year ended 30 Jun 2026 for HONG LEONG INDUSTRIES BERHAD was submitted to Bursa Malaysia on **05 Oct 2026**. This is detailed in the first passage under the announcement titled ""Annual Report & CG Report - 2026"" in the file **3711960.html**.",True,8.3
+150,annual_report_date,On what date did HUA YANG BERHAD announce the submission of its annual report for the financial year ended 31 Mar 2025 to Bursa Malaysia?,29 Jul 2025 (Bursa reference DCS-25072025-00018).,"The submission of the annual report for the financial year ended **31 Mar 2025** by **HUA YANG BERHAD** was announced on **29 Jul 2025**. 
+
+This information is found in the file **3575187.html** under the category ""Document Submission"".",True,7.9
+151,annual_report_date,On what date did ICON OFFSHORE BERHAD announce the submission of its annual report for the financial year ended 31 Dec 2023 to Bursa Malaysia?,30 Apr 2024 (Bursa reference DCS-30042024-00301).,"The annual report for the financial year ended 31 December 2023 for ICON OFFSHORE BERHAD was submitted to Bursa Malaysia on **30 April 2024**. 
+
+This is stated in the announcement under the file **3444154.html**.",True,6.2
+152,annual_report_date,On what date did KECK SENG (MALAYSIA) BERHAD announce the submission of its annual report for the financial year ended 31 Dec 2025 to Bursa Malaysia?,30 Apr 2026 (Bursa reference DCS-28042026-00203).,"The first passage indicates that KECK SENG (MALAYSIA) BERHAD submitted its annual report for the financial year ended 31 Dec 2025 to Bursa Malaysia on **30 April 2026**. 
+
+You can find the report attached in the announcement on Bursa Malaysia's disclosure portal. 
+
+For further details, you may refer to the announcement file: **3661287.html**.",True,8.7
+153,annual_report_date,On what date did KPS CONSORTIUM BERHAD announce the submission of its annual report for the financial year ended 31 Dec 2021 to Bursa Malaysia?,29 Apr 2022 (Bursa reference DCS-27042022-00066).,The annual report for the financial year ended 31 Dec 2021 for KPS CONSORTIUM BERHAD was submitted to Bursa Malaysia on **29 April 2022**. This information is found in the file **3256154.html** under the category of Document Submission.,True,4.8
+154,annual_report_date,On what date did MAG HOLDINGS BERHAD announce the submission of its annual report for the financial year ended 30 Jun 2023 to Bursa Malaysia?,31 Oct 2023 (Bursa reference DCS-31102023-00058).,"The announcement by MAG HOLDINGS BERHAD regarding the submission of its annual report for the financial year ended 30 Jun 2023 to Bursa Malaysia was made on **31 Oct 2023**. This is documented in the file ""3397169.html"" under the category of ""Document Submission.""",True,4.2
+155,annual_report_date,On what date did MINETECH RESOURCES BERHAD announce the submission of its annual report for the financial year ended 31 Mar 2021 to Bursa Malaysia?,30 Aug 2021 (Bursa reference DCS-30082021-00008).,"The announcement for the submission of MINETECH RESOURCES BERHAD's annual report for the financial year ended 31 March 2021 was made on **30 August 2021**. 
+
+You can find the annual report in the attachment titled ""Minetech - Annual Report 2021.pdf"" under the announcement details.",True,3.4
+156,annual_report_date,On what date did MULPHA INTERNATIONAL BERHAD announce the submission of its annual report for the financial year ended 31 Dec 2024 to Bursa Malaysia?,30 Apr 2025 (Bursa reference DCS-30042025-00195).,"The first passage shows that **MULPHA INTERNATIONAL BERHAD** announced the submission of its annual report for the financial year ended **31 December 2024** to Bursa Malaysia on **30 April 2025**.
+
+**File name:** 3549587.html  
+**Page content:**  
+- **Announcement Info:**  
+  - **Date Announced:** 30 Apr 2025  
+  - **Category:** Document Submission  
+  - **Reference Number:** DCS-30042025-00195",True,4.9
+157,annual_report_date,On what date did MY E.G. SERVICES BERHAD announce the submission of its annual report for the financial year ended 31 Dec 2022 to Bursa Malaysia?,28 Apr 2023 (Bursa reference DCS-26042023-00158).,The submission of the annual report for the financial year ended 31 December 2022 by MY E.G. SERVICES BERHAD to Bursa Malaysia was announced on **28 April 2023**.,True,3.5
+158,annual_report_date,On what date did OLYMPIA INDUSTRIES BERHAD announce the submission of its annual report for the financial year ended 31 Dec 2018 to Bursa Malaysia?,30 Apr 2019 (Bursa reference DCS-30042019-00130).,The annual report for the financial year ended 31 Dec 2018 by OLYMPIA INDUSTRIES BERHAD was submitted to Bursa Malaysia on **30 April 2019**. This is cited from the file **2950306.html**.,True,3.5
+159,annual_report_date,On what date did PANPAGES BERHAD announce the submission of its annual report for the financial year ended 31 Dec 2016 to Bursa Malaysia?,28 Apr 2017 (Bursa reference DCS-27042017-00174).,The submission of the annual report for the financial year ended 31 December 2016 by AEON CO. (M) BHD to Bursa Malaysia was announced on **28 April 2017**. You can find the annual report at the provided link in the passage.,True,5.0
+160,annual_report_date,On what date did PARAGON UNION BERHAD announce the submission of its annual report for the financial year ended 31 Dec 2022 to Bursa Malaysia?,28 Apr 2023 (Bursa reference DCS-28042023-00039).,"The relevant passage is:
+
+**3348810.html — web announcement**
+- **Company:** PARAGON UNION BERHAD
+- **Date Announced:** 28 Apr 2023
+- **Reference Number:** DCS-28042023-00039
+
+The annual report for the financial year ended 31 Dec 2022 was submitted to Bursa Malaysia on **28 April 2023**.",True,3.9
+161,annual_report_date,On what date did PECCA GROUP BERHAD announce the submission of its annual report for the financial year ended 30 Jun 2025 to Bursa Malaysia?,22 Oct 2025 (Bursa reference DCS-22102025-00020).,"The annual report for the financial year ended 30 Jun 2025 was submitted by PECCA GROUP BERHAD to Bursa Malaysia on **22 Oct 2025**. 
+
+This is documented in the Bursa announcement titled ""Annual Report & CG Report - 2025"" (File: 3600852.html).",True,4.3
+162,annual_report_date,On what date did PERAK CORPORATION BERHAD announce the submission of its annual report for the financial year ended 31 Dec 2023 to Bursa Malaysia?,30 Apr 2024 (Bursa reference DCS-29042024-00168).,"The date on which PERAK CORPORATION BERHAD announced the submission of its annual report for the financial year ended 31 December 2023 to Bursa Malaysia is **30 April 2024**. 
+
+This information is found in the document titled **3444216.html**, under the category of ""Document Submission"". 
+
+For more details, you can access the full document using the links provided.",True,3.7
+163,annual_report_date,On what date did PMB TECHNOLOGY BERHAD announce the submission of its annual report for the financial year ended 31 Dec 2025 to Bursa Malaysia?,29 Apr 2026 (Bursa reference DCS-27042026-00079).,"The first passage indicates that PMB TECHNOLOGY BERHAD submitted its annual report for the financial year ended 31 December 2025 to Bursa Malaysia on **29 April 2026**. 
+
+Source: **3660457.html — web announcement**.",True,4.6
+164,annual_report_date,On what date did RANHILL UTILITIES BERHAD announce the submission of its annual report for the financial year ended 30 Jun 2026 to Bursa Malaysia?,29 Oct 2026 (Bursa reference DCS-23102026-00067).,"The annual report for the financial year ended 30 Jun 2026 for RANHILL UTILITIES BERHAD was submitted to Bursa Malaysia on **29 October 2026**. 
+
+This is shown in the announcement titled ""Annual Report & CG Report - 2026"" in the file **3719856.html**.",True,4.7
+165,annual_report_date,On what date did REXIT BERHAD announce the submission of its annual report for the financial year ended 30 Jun 2018 to Bursa Malaysia?,29 Oct 2018 (Bursa reference DCS-26102018-00005).,"REXIT BERHAD announced the submission of its annual report for the financial year ended 30 Jun 2018 on **29 October 2018**. 
+
+This information is found in the document **2900341.html — web announcement**.",True,3.6
+166,annual_report_date,On what date did RIVERTREE STF SYNERGIES BERHAD announce the submission of its annual report for the financial year ended 30 Jun 2026 to Bursa Malaysia?,30 Oct 2026 (Bursa reference DCS-19102026-00014).,"None of the provided passages mention ""RIVERTREE STF SYNERGIES BERHAD"" or its submission of the annual report for the financial year ended 30 Jun 2026 to Bursa Malaysia. Therefore, based on the available data, I could not find the requested information.",False,5.2
+167,annual_report_date,On what date did SANICHI TECHNOLOGY BERHAD announce the submission of its annual report for the financial year ended 31 Mar 2024 to Bursa Malaysia?,31 Jul 2024 (Bursa reference DCS-31072024-00105).,"The annual report for the financial year ended 31 Mar 2024 was submitted by SANICHI TECHNOLOGY BERHAD to Bursa Malaysia on **31 Jul 2024**. 
+
+Source: Announcement file **3469840.html**.",True,4.2
+168,annual_report_date,On what date did SILVER RIDGE HOLDINGS BHD announce the submission of its annual report for the financial year ended 30 Jun 2025 to Bursa Malaysia?,31 Oct 2025 (Bursa reference DCS-27102025-00009).,"The annual report for the financial year ended 30 Jun 2025 for SILVER RIDGE HOLDINGS BHD was submitted to Bursa Malaysia on **31 Oct 2025**. 
+
+This is stated in the document titled ""Annual Report & CG Report - 2025"" (file: 3604910.html).",True,4.2
+169,annual_report_date,On what date did SIME DARBY PROPERTY BERHAD announce the submission of its annual report for the financial year ended 31 Dec 2021 to Bursa Malaysia?,25 Apr 2022 (Bursa reference DCS-25042022-00001).,"The date on which SIME DARBY PROPERTY BERHAD announced the submission of its annual report for the financial year ended 31 December 2021 to Bursa Malaysia is **25 April 2022**. 
+
+This information is found in the file **3253235.html** under the section ""Announcement Info.""",True,4.0
+170,annual_report_date,On what date did STELLA HOLDINGS BERHAD announce the submission of its annual report for the financial year ended 31 Mar 2020 to Bursa Malaysia?,26 Aug 2020 (Bursa reference DCS-21082020-00023).,"The first result corresponds to **STELLA HOLDINGS BERHAD**. According to the announcement:
+
+- **Date Announced**: 26 August 2020
+- **File**: 3081218.html (Bursa Malaysia announcement)
+- **Details**: The annual report for the financial year ended 31 March 2020 was submitted on 26 August 2020. 
+
+For more details, you can download the full report from the provided link.",True,5.1
+171,annual_report_date,On what date did SUNSURIA BERHAD announce the submission of its annual report for the financial year ended 30 Sep 2025 to Bursa Malaysia?,26 Jan 2026 (Bursa reference DCS-26012026-00007).,"The date on which SUNSURIA BERHAD announced the submission of its annual report for the financial year ended 30 Sep 2025 to Bursa Malaysia is **26 Jan 2026**. 
+
+This information is found in the file **3629421.html**, under the announcement titled ""Annual Report & CG Report - 2025"".",True,4.4
+172,annual_report_date,On what date did SUPREME CONSOLIDATED RESOURCES BHD announce the submission of its annual report for the financial year ended 30 Sep 2025 to Bursa Malaysia?,16 Jan 2026 (Bursa reference DCS-16012026-00010).,"None of the search results specifically mention ""SUPREME CONSOLIDATED RESOURCES BHD."" Therefore, I could not find the announcement related to the submission of its annual report for the financial year ended 30 Sep 2025 to Bursa Malaysia.",False,3.8
+173,annual_report_date,On what date did SYCAL VENTURES BERHAD announce the submission of its annual report for the financial year ended 30 Jun 2026 to Bursa Malaysia?,31 Oct 2026 (Bursa reference DCS-31102026-00002).,"SYCAL VENTURES BERHAD announced the submission of its annual report for the financial year ended 30 June 2026 to Bursa Malaysia on **31 October 2026**. 
+
+This is cited from the document titled **""Annual Report & CG Report - 2026""** in the file **3721142.html**.",True,4.6
+174,annual_report_date,On what date did TECHBOND GROUP BERHAD announce the submission of its annual report for the financial year ended 30 Jun 2019 to Bursa Malaysia?,30 Oct 2019 (Bursa reference DCS-29102019-00019).,"The annual report for the financial year ended 30 Jun 2019 by TECHBOND GROUP BERHAD was submitted to Bursa Malaysia on **30 Oct 2019**. 
+
+This information is found in the announcement titled ""Annual Report & CG Report - 2019"" in the file ""2998113.html.""",True,3.4
+175,annual_report_date,On what date did TELADAN SETIA GROUP BERHAD announce the submission of its annual report for the financial year ended 31 Dec 2021 to Bursa Malaysia?,21 Apr 2022 (Bursa reference DCS-20042022-00071).,I could not find the specific date when TELADAN SETIA GROUP BERHAD announced the submission of its annual report for the financial year ended 31 December 2021 to Bursa Malaysia in the provided information.,False,4.4
+176,annual_report_date,On what date did TFP SOLUTIONS BERHAD announce the submission of its annual report for the financial year ended 30 Jun 2025 to Bursa Malaysia?,31 Oct 2025 (Bursa reference DCS-31102025-00105).,"The first passage shows that TFP SOLUTIONS BERHAD announced the submission of its annual report for the financial year ended 30 Jun 2025 to Bursa Malaysia on **31 October 2025**. 
+
+Source: **3604908.html — web announcement, page 1**.",True,4.9
+177,annual_report_date,On what date did UCHI TECHNOLOGIES BERHAD announce the submission of its annual report for the financial year ended 31 Dec 2020 to Bursa Malaysia?,21 Apr 2021 (Bursa reference DCS-13042021-00007).,"The annual report for the financial year ended 31 Dec 2020 by UCHI TECHNOLOGIES BERHAD was announced to Bursa Malaysia on **21 Apr 2021**. 
+
+This is found in the announcement titled ""Annual Report & CG Report - 2020"" under the file **3149822.html**.",True,3.6
+178,annual_report_date,On what date did UEM EDGENTA BERHAD announce the submission of its annual report for the financial year ended 31 Dec 2023 to Bursa Malaysia?,30 Apr 2024 (Bursa reference DCS-26042024-00106).,"The annual report for the financial year ended 31 December 2023 was submitted by UEM EDGENTA BERHAD on **30 April 2024**. This is stated in the announcement titled ""Annual Report & CG Report - 2023."" 
+
+Reference: 3443269.html — Bursa announcement.",True,3.9
+179,annual_report_date,On what date did VIZIONE HOLDINGS BERHAD announce the submission of its annual report for the financial year ended 30 Nov 2021 to Bursa Malaysia?,31 Mar 2022 (Bursa reference DCS-31032022-00024).,"The first passage indicates that VIZIONE HOLDINGS BERHAD announced the submission of its annual report for the financial year ended 30 Nov 2021 on **31 Mar 2022**.
+
+**File name**: 3247680.html  
+**Page**: 1  
+
+You can refer to the Bursa Malaysia disclosure system for the full details and attachments.",True,5.0
+180,annual_report_date,On what date did XIDELANG HOLDINGS LTD announce the submission of its annual report for the financial year ended 31 Dec 2018 to Bursa Malaysia?,30 Apr 2019 (Bursa reference DCS-30042019-00119).,I could not find the specific date when XIDELANG HOLDINGS LTD announced the submission of its annual report for the financial year ended 31 Dec 2018 to Bursa Malaysia in the provided documents.,False,4.9
+181,financial_results,"In 5E RESOURCES HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (2nd quarter of the financial year ending 31 Dec 2026), what was the basic earnings/(loss) per share for the current year to date?","0.25 sen, the current year to date to 30 Jun 2026 (unaudited).","The basic earnings per share for the current year to date (year-to-date for the financial period ended 30 Jun 2026) for **5E RESOURCES HOLDINGS BERHAD** is not found in the provided information. The query was directed to the relevant documents for the financial year 2026, but no specific details for **5E RESOURCES HOLDINGS BERHAD** were found.",False,8.4
+182,financial_results,"In A-RANK BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Jul 2026 (4th quarter of the financial year ending 31 Jul 2026), what was the basic earnings/(loss) per share for the current year to date?","6.11 sen, the current year to date to 31 Jul 2026 (unaudited).","The basic earnings per share for A-RANK BERHAD for the current year to date (year ended 31 Jul 2026) is **6.11 sen**. This is stated in the quarterly report attached to the announcement on 24 Sep 2026.
+
+Source: **3708655.html — web announcement**, page 1.",True,6.0
+183,financial_results,"In ABM FUJIYA BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (4th quarter of the financial year ending 31 Dec 2025), what was the profit/(loss) for the period for the current year to date?","-RM5,400 thousand (a loss of RM5,400,000), the current year to date to 31 Dec 2025 (unaudited).","The **profit/(loss) for the period for the current year to date** (for the financial period ended **31 Dec 2025**) is **-RM5,400,000** (RM5.4 million loss). This figure is stated in the quarterly report for ABM Fujiya Berhad in the passage from the file **3640270.html**.
+
+Source: **3640270.html — web announcement**, page details from the **Quarterly rpt on consolidated results for the financial period ended 31 Dec 2025**.",True,5.5
+184,financial_results,"In ACME HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (1st quarter of the financial year ending 31 Mar 2027), what was the net assets per share attributable to ordinary equity holders of the parent at the end of the quarter?",RM0.3900 per share as at 30 Jun 2026 (unaudited).,"The net assets per share attributable to ordinary equity holders of the parent at the end of the first quarter of the financial period ended 30 Jun 2026 for ACME HOLDINGS BERHAD is **0.3900**. This information is found in the quarterly report for the financial period ended 30 Jun 2026, in the file ""3697040.html"" under the section labeled ""AS AT END OF CURRENT QUARTER.""",True,6.2
+185,financial_results,"In ADVANCE INFORMATION MARKETING BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (2nd quarter of the financial year ending 30 Jun 2026), what was the basic earnings/(loss) per share for the current year to date?","-0.55 sen, the current year to date to 31 Dec 2025 (unaudited).","The basic earnings/(loss) per share for the current year to date for ADVANCE INFORMATION MARKETING BERHAD for the financial period ended 31 Dec 2025 is -0.55 sen. This information is found in the file ""3638404.html"" under the section labeled ""SUMMARY OF KEY FINANCIAL INFORMATION.""",True,6.5
+186,financial_results,"In AIZO GROUP BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (3rd quarter of the financial year ending 30 Jun 2026), what was the profit/(loss) attributable to ordinary equity holders of the parent for the current quarter?","-RM719 thousand (a loss of RM719,000), the current quarter to 31 Mar 2026 (unaudited).",I could not find any documents related to AIZO GROUP BERHAD's quarterly financial results for the period ended 31 Mar 2026. Please provide further details or check the company name and financial period.,False,4.0
+187,financial_results,"In AJINOMOTO (MALAYSIA) BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (1st quarter of the financial year ending 31 Mar 2027), what was the net assets per share attributable to ordinary equity holders of the parent at the end of the quarter?",RM14.6500 per share as at 30 Jun 2026 (unaudited).,"The net assets per share attributable to ordinary equity holders of the parent at the end of the first quarter (Q1) for AJINOMOTO (MALAYSIA) BERHAD, as reported in the quarterly financial results for the financial period ended 30 June 2026, is **RM2.51**.
+
+This value is extracted from the document **AJI1STQTR06.pdf**, specifically on page 2.",False,7.4
+188,financial_results,"In AMBEST GROUP BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (4th quarter of the financial year ending 31 Dec 2025), what was the basic earnings/(loss) per share for the current year to date?","1.54 sen, the current year to date to 31 Dec 2025 (unaudited).","It appears that there are no documents found for AMBEST GROUP BERHAD's quarterly financial results for the financial period ended 31 December 2025 in the database. If you have additional details or a stock code, please provide them so I can assist further.",False,4.9
+189,financial_results,"In AME REAL ESTATE INVESTMENT TRUST's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (1st quarter of the financial year ending 31 Mar 2027), what was the profit/(loss) for the period for the current quarter?","RM10,228 thousand (RM10,228,000), the current quarter to 30 Jun 2026 (unaudited).","The profit for the period for AME REAL ESTATE INVESTMENT TRUST's first quarter of the financial period ended 30 Jun 2026 (Jul 2025 - Sep 2025) was **RM2,332,000** (RM2.332 million). This figure is sourced from the quarterly financial results for Q1 FY2026 (Bursa announcement 3638263).",False,2.5
+190,financial_results,"In AMMB HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (3rd quarter of the financial year ending 31 Mar 2026), what was the profit/(loss) for the period for the current quarter?","RM529,635 thousand (RM529,635,000), the current quarter to 31 Dec 2025 (unaudited).","The profit for the period for AMMB HOLDINGS BERHAD for the current quarter ended 31 December 2025 is **RM529,635 thousand (RM529.64 million)**. This figure is from the quarterly report for the financial period, as stated in the file **3637929.html**.",True,5.1
+191,financial_results,"In APOLLO FOOD HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Jul 2026 (1st quarter of the financial year ending 30 Apr 2027), what was the profit/(loss) attributable to ordinary equity holders of the parent for the current quarter?","RM6,956 thousand (RM6,956,000), the current quarter to 31 Jul 2026 (unaudited).","The **profit/(loss) attributable to ordinary equity holders of the parent** for the current quarter (1st quarter of the financial year ending 30 April 2027) was **RM6,956 thousand (RM6.96 million)**.
+
+This information is extracted from the file **3709885.html — web announcement**.",True,5.9
+192,financial_results,"In ASIA BRANDS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (4th quarter of the financial year ending 31 Mar 2026), what was the revenue for the current year to date?","RM154,913 thousand (RM154,913,000), the current year to date to 31 Mar 2026 (unaudited).","The revenue for ASIA BRANDS BERHAD for the current year to date (financial period ended 31 Mar 2026) is **RM154,913 thousand (RM154.91 million)**.
+
+This is taken from the quarterly report for the financial period ended 31 Mar 2026 (4th Quarter) in the file **ABB - 4th Quarter Results 31.03.2026 - attachment.pdf**, as referenced in the announcement on **29 May 2026**.",True,5.6
+193,financial_results,"In ASIAN PAC HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (1st quarter of the financial year ending 31 Mar 2027), what was the revenue for the current year to date?","RM89,596 thousand (RM89,596,000), the current year to date to 30 Jun 2026 (unaudited).","The revenue for ASIAN PAC HOLDINGS BERHAD for the first quarter (Q1) of the financial year ending 31 March 2027, for the period ended 30 June 2026, was **RM29,837 thousand** (RM29.84 million). This figure is sourced from the quarterly financial results announcement (Bursa Malaysia reference: 3638263, Q2 FY2026).",False,2.5
+194,financial_results,"In ASTINO BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Jul 2026 (4th quarter of the financial year ending 31 Jul 2026), what was the profit/(loss) before tax for the current quarter?","RM15,816 thousand (RM15,816,000), the current quarter to 31 Jul 2026 (unaudited).","The profit before tax for ASTINO BERHAD's current quarter (4th quarter of the financial year ending 31 Jul 2026) was **RM15,816 thousand (RM15.82 million)** as stated in the quarterly report for the financial period ended 31 Jul 2026. 
+
+This information is sourced from the document titled **""3708798.html"" — web announcement**, on page 1.",True,6.5
+195,financial_results,"In BENALEC HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (4th quarter of the financial year ending 31 Dec 2025), what was the profit/(loss) for the period for the current quarter?","RM1,845 thousand (RM1,845,000), the current quarter to 31 Dec 2025 (unaudited).","The profit for the period for the current quarter (4th quarter of the financial year ending 31 Dec 2025) for BENALEC HOLDINGS BERHAD is **RM1,845 thousand** (RM1.85 million). 
+
+This figure is taken from the quarterly report for the financial period ended 31 Dec 2025, found in the file **3639238.html** — web announcement.",True,4.9
+196,financial_results,"In BERJAYA CORPORATION BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (3rd quarter of the financial year ending 30 Jun 2026), what was the revenue for the current year to date?","RM6,707,775 thousand (RM6,707,775,000), the current year to date to 31 Mar 2026 (unaudited).","The revenue for BERJAYA CORPORATION BERHAD's current year to date (Jul 2025 - Mar 2026) in the quarterly financial results for the financial period ended 31 Mar 2026 is **RM70,338 thousand (RM70.34 million)**. This figure is sourced from the Bursa quarterly announcement 3668070, Q3 FY2026 (unaudited).",False,2.8
+197,financial_results,"In BORNEO OIL BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (2nd quarter of the financial year ending 30 Jun 2026), what was the profit/(loss) for the period for the current quarter?","-RM34,750 thousand (a loss of RM34,750,000), the current quarter to 31 Dec 2025 (unaudited).","The profit for the period for BORNEO OIL BERHAD's second quarter of the financial year ending 30 June 2026 (October to December 2025) was **RM2,445,000** (RM2.45 million). This is based on the unaudited quarterly financial results from Bursa Malaysia quarterly announcement 3638263.",False,2.5
+198,financial_results,"In BOUSTEAD HEAVY INDUSTRIES CORPORATION BHD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (1st quarter of the financial year ending 31 Dec 2026), what was the profit/(loss) before tax for the current quarter?","RM454 thousand (RM454,000), the current quarter to 31 Mar 2026 (unaudited).","The profit/(loss) before tax for the first quarter ended 31 March 2026 for BOUSTEAD HEAVY INDUSTRIES CORPORATION BHD is **RM454,000** (RM0.454 million). This is found in the quarterly report for the period, specifically in the file ""BHIC Q1 FY2026 FINAL 21052026.pdf"" on page 1.
+
+- **Source File**: 3668194.html
+- **Page**: 1
+- **Type**: Financial Results
+- **Date Announced**: 21 May 2026",True,7.4
+199,financial_results,"In BUMI ARMADA BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (1st quarter of the financial year ending 31 Dec 2026), what was the net assets per share attributable to ordinary equity holders of the parent at the end of the quarter?",RM0.9900 per share as at 31 Mar 2026 (unaudited).,"The net assets per share attributable to ordinary equity holders of the parent at the end of the first quarter for BUMI ARMADA BERHAD, as reported in the quarterly financial results for the period ended 31 Mar 2026, is **0.9900**.
+
+Source: File **3667925.html**, page of the Bursa Malaysia announcement.",True,5.5
+200,financial_results,"In CBH ENGINEERING HOLDING BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (4th quarter of the financial year ending 31 Dec 2025), what was the revenue for the current year to date?","RM218,804 thousand (RM218,804,000), the current year to date to 31 Dec 2025 (unaudited).","It appears that there are no quarterly reports for ""CBH ENGINEERING HOLDING BERHAD"" in the database for the year 2025. The only entries listed pertain to DIVFEX BERHAD. If you have additional details or a stock code for ""CBH ENGINEERING HOLDING BERHAD,"" I can attempt to locate the information.",False,4.3
+201,financial_results,"In CEKD BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Nov 2025 (1st quarter of the financial year ending 31 Aug 2026), what was the profit/(loss) for the period for the current quarter?","RM2,076 thousand (RM2,076,000), the current quarter to 30 Nov 2025 (unaudited).","The profit for the period for CEKD BERHAD for the first quarter ended 30 Nov 2025 is **RM2,076 thousand** (RM2.08 million). This information is found in the quarterly report for the financial period ended 30 Nov 2025, as detailed in the file **3627938.html**.",True,5.5
+202,financial_results,"In CENSOF HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (1st quarter of the financial year ending 31 Mar 2027), what was the profit/(loss) attributable to ordinary equity holders of the parent for the current year to date?","RM2,759 thousand (RM2,759,000), the current year to date to 30 Jun 2026 (unaudited).","The profit attributable to ordinary equity holders of the parent for CENSOF HOLDINGS BERHAD for the financial period ended 30 Jun 2026 (1st quarter of the financial year ending 31 Mar 2027) is **RM2,759 thousand** (RM2.76 million).
+
+This information is sourced from the quarterly report for the financial period ended 30 Jun 2026, as detailed in the file **3696310.html**, under the section ""SUMMARY OF KEY FINANCIAL INFORMATION.""",True,5.7
+203,financial_results,"In CHEETAH HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (3rd quarter of the financial year ending 30 Jun 2026), what was the net assets per share attributable to ordinary equity holders of the parent at the end of the quarter?",RM0.2100 per share as at 31 Mar 2026 (unaudited).,"The net assets per share attributable to ordinary equity holders of the parent at the end of the third quarter for CHEETAH HOLDINGS BERHAD, as of 31 Mar 2026, was **0.21**. This information is sourced from the web announcement titled ""3671964.html"" and is presented in the ""SUMMARY OF KEY FINANCIAL INFORMATION"" section.",True,5.5
+204,financial_results,"In CHIN HIN GROUP BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (2nd quarter of the financial year ending 31 Dec 2026), what was the revenue for the current year to date?","RM1,984,581 thousand (RM1,984,581,000), the current year to date to 30 Jun 2026 (unaudited).","The revenue for CHIN HIN GROUP BERHAD for the current year to date (up to 30 Jun 2026) is **RM1,984,581 thousand (RM1.98 billion)**. This figure is from the second passage in the file **3699169.html**.",True,5.7
+205,financial_results,"In CHUAN HUAT RESOURCES BHD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (4th quarter of the financial year ending 30 Jun 2026), what was the profit/(loss) before tax for the current quarter?","RM30,881 thousand (RM30,881,000), the current quarter to 30 Jun 2026 (unaudited).","In CHUAN HUAT RESOURCES BHD's quarterly financial results for the period ended 30 June 2026 (Q4 of FY2026), the profit before tax for the current quarter was **RM3,002 thousand** (RM3.002 million). This figure is sourced from the Bursa quarterly announcement (file 3700712, amended) for Q4 FY2026 (unaudited).",False,2.6
+206,financial_results,"In CIMB GROUP HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (2nd quarter of the financial year ending 31 Dec 2026), what was the basic earnings/(loss) per share for the current quarter?","17.94 sen, the current quarter to 30 Jun 2026 (unaudited).","The basic earnings per share for CIMB GROUP HOLDINGS BERHAD for the second quarter of the financial period ended 30 Jun 2026 is **17.94** Sen.
+
+Source:
+- **File:** 3699837.html
+- **Page:** Summary of Key Financial Information for the financial period ended 30 Jun 2026.",True,5.5
+207,financial_results,"In CLOUDPOINT TECHNOLOGY BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (2nd quarter of the financial year ending 31 Dec 2026), what was the profit/(loss) before tax for the current quarter?","RM6,047 thousand (RM6,047,000), the current quarter to 30 Jun 2026 (unaudited).","The profit before tax for the second quarter (Q2) of CLOUDPOINT TECHNOLOGY BERHAD for the financial period ended 30 Jun 2026 is **RM6,047 thousand**.
+
+This is stated in the **Quarterly Report** for the period, as found in the file **3696206.html**.",True,4.9
+208,financial_results,"In COLFORM GROUP BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (1st quarter of the financial year ending 31 Dec 2026), what was the profit/(loss) before tax for the current quarter?","RM5,851 thousand (RM5,851,000), the current quarter to 31 Mar 2026 (unaudited).",I could not find the specific financial results for COLFORM GROUP BERHAD in the documents listed. You might need to look directly at COLFORM GROUP BERHAD's quarterly financial reports for the period ended 31 March 2026 on Bursa Malaysia for this information.,False,5.9
+209,financial_results,"In COMFORT GLOVES BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (2nd quarter of the financial year ending 31 Dec 2026), what was the profit/(loss) attributable to ordinary equity holders of the parent for the current year to date?","-RM5,056 thousand (a loss of RM5,056,000), the current year to date to 30 Jun 2026 (unaudited).","The profit/(loss) attributable to ordinary equity holders of the parent for the current year to date (up to 30 Jun 2026) is **RM-5,056 thousand (RM-5.06 million)**. This information is found in the quarterly report for the financial period ended 30 Jun 2026, titled ""CGB Announcement YTD December 2026 2nd Qtr FY2026-final.pdf"" (page 1).
+
+Source: **3694872.html — web announcement**",True,5.4
+210,financial_results,"In CSC STEEL HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (1st quarter of the financial year ending 31 Dec 2026), what was the profit/(loss) attributable to ordinary equity holders of the parent for the current year to date?","RM13,560 thousand (RM13,560,000), the current year to date to 31 Mar 2026 (unaudited).","The profit attributable to ordinary equity holders of the parent for the current year to date (up to 31 Mar 2026) is **RM13,560 thousand (RM13.56 million)**. This figure is stated in the **quarterly report** for the financial period ended 31 Mar 2026 (CSC STEEL HOLDINGS BERHAD), as found in the file **3668641.html**.",True,5.5
+211,financial_results,"In CYL CORPORATION BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Apr 2026 (1st quarter of the financial year ending 31 Jan 2027), what was the profit/(loss) for the period for the current year to date?","RM1,307 thousand (RM1,307,000), the current year to date to 30 Apr 2026 (unaudited).","The **profit/(loss) for the period** for CYL CORPORATION BERHAD's current year to date (for the financial period ended 30 Apr 2026) is **RM1,307 thousand** (RM1.31 million).
+
+This information is sourced from the quarterly report for the financial period ended 30 Apr 2026 (file: **3678100.html**).",True,4.9
+212,financial_results,"In ECONFRAME BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 May 2026 (3rd quarter of the financial year ending 31 Aug 2026), what was the revenue for the current year to date?","RM110,710 thousand (RM110,710,000), the current year to date to 31 May 2026 (unaudited).","The revenue for ECONFRAME BERHAD's current year to date (for the financial period ended 31 May 2026) is **RM110,710 thousand (RM110.71 million)**. This information is found in the quarterly report under the ""SUMMARY OF KEY FINANCIAL INFORMATION"" section of the announcement file **3690194.html**.",True,4.5
+213,financial_results,"In ECONPILE HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (4th quarter of the financial year ending 30 Jun 2026), what was the profit/(loss) for the period for the current year to date?","RM7,962 thousand (RM7,962,000), the current year to date to 30 Jun 2026 (unaudited).","In ECONPILE HOLDINGS BERHAD's quarterly financial results for the period ended 30 Jun 2026 (4th quarter of FY2026), the profit for the period for the current year to date (Jul 2025 - Jun 2026) was **RM7,097 thousand (RM7.097 million)**. This is compared to **RM6,806 thousand (RM6.806 million)** in the same period of the previous year, representing a **+4.3% increase**. 
+
+Source: Bursa quarterly announcement 3700712 (amended), Q4 FY2026 (unaudited).",False,3.4
+214,financial_results,"In EDUSPEC HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 28 Feb 2026 (4th quarter of the financial year ending 28 Feb 2026), what was the profit/(loss) before tax for the current year to date?","-RM4,337 thousand (a loss of RM4,337,000), the current year to date to 28 Feb 2026 (unaudited).","The profit/(loss) before tax for the current year to date (CYTD) for EDUSPEC HOLDINGS BERHAD for the financial period ended 28 Feb 2026 is **-RM4,337 thousand** (RM-4.34 million). 
+
+This information is sourced from the quarterly announcement titled **""EHB - 4th quarter financials FEB 2026_announcement.pdf""** on page 1.",True,5.3
+215,financial_results,"In EMICO HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (1st quarter of the financial year ending 31 Mar 2027), what was the net assets per share attributable to ordinary equity holders of the parent at the end of the quarter?",RM0.3700 per share as at 30 Jun 2026 (unaudited).,"The net assets per share attributable to ordinary equity holders of the parent at the end of the quarter for EMICO HOLDINGS BERHAD for the financial period ended 30 Jun 2026 is **0.3700**. 
+
+Source: 
+- File: **3698508.html** (Bursa announcement)
+- Page: **AS AT END OF CURRENT QUARTER**",True,5.0
+216,financial_results,"In ENCORP BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (4th quarter of the financial year ending 31 Dec 2025), what was the profit/(loss) attributable to ordinary equity holders of the parent for the current year to date?","-RM11,627 thousand (a loss of RM11,627,000), the current year to date to 31 Dec 2025 (unaudited).","The profit/(loss) attributable to ordinary equity holders of the parent for the current year to date (year ended 31 Dec 2025) is **-RM11,627 thousand (RM11.63 million loss)**.
+
+Source: ""31 Dec 2025 — Quarterly report on consolidated results for the financial period ended 31 Dec 2025"", page 1.",True,5.9
+217,financial_results,"In EVERGREEN FIBREBOARD BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (4th quarter of the financial year ending 31 Dec 2025), what was the basic earnings/(loss) per share for the current year to date?","-3.33 sen, the current year to date to 31 Dec 2025 (unaudited).","The basic earnings per share for Evergreen Fibreboard Berhad for the current year to date (Jul 2025 - Dec 2025) is **0.48 sen**, as stated in the Bursa quarterly announcement (3638263).",False,1.9
+218,financial_results,"In FAR EAST HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (1st quarter of the financial year ending 31 Dec 2026), what was the net assets per share attributable to ordinary equity holders of the parent at the end of the quarter?",RM2.8000 per share as at 31 Mar 2026 (unaudited).,"The net assets per share attributable to ordinary equity holders of the parent at the end of the quarter (31 Mar 2026) for FAR EAST HOLDINGS BERHAD is **2.8000**. This is stated in the web announcement titled ""3667994.html"".",True,5.7
+219,financial_results,"In FBG HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (4th quarter of the financial year ending 30 Jun 2026), what was the net assets per share attributable to ordinary equity holders of the parent at the end of the quarter?",RM0.4038 per share as at 30 Jun 2026 (unaudited).,"In FBG HOLDINGS BERHAD's quarterly financial results for the period ended 30 Jun 2026 (4th quarter of FY2026), the net assets per share attributable to ordinary equity holders of the parent at the end of the quarter were **RM0.0603 (6.03 sen)**, as stated in the Bursa quarterly announcement (file 3700712, amended).",False,2.5
+220,financial_results,"In FIBON BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Nov 2025 (2nd quarter of the financial year ending 31 May 2026), what was the revenue for the current quarter?","RM7,168 thousand (RM7,168,000), the current quarter to 30 Nov 2025 (unaudited).","The revenue for the current quarter (2nd quarter ended 30 Nov 2025) for FIBON BERHAD is **RM7,168,000** (RM7,168 thousand). 
+
+This figure is cited from the file **3631654.html — web announcement**, which provides the quarterly financial results for the period.",True,4.9
+221,financial_results,"In FOCUS DYNAMICS GROUP BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (3rd quarter of the financial year ending 31 Mar 2026), what was the profit/(loss) for the period for the current quarter?","-RM4,600 thousand (a loss of RM4,600,000), the current quarter to 31 Dec 2025 (unaudited).","The profit/(loss) for the period for the current quarter (3rd quarter ended 31 Dec 2025) is **-RM4,600 thousand** (a loss of RM4.6 million). This is stated in the file ""3641116.html"" under the section ""SUMMARY OF KEY FINANCIAL INFORMATION.""",True,4.7
+222,financial_results,"In GADANG HOLDINGS BHD's quarterly financial results announced on Bursa Malaysia for the financial period ended 28 Feb 2026 (3rd quarter of the financial year ending 31 May 2026), what was the revenue for the current quarter?","RM170,417 thousand (RM170,417,000), the current quarter to 28 Feb 2026 (unaudited).","The revenue for the current quarter (3rd quarter of the financial period ended 28 Feb 2026) for GADANG HOLDINGS BHD is **RM170,417 thousand (RM170.42 million)**.
+
+Source: ""3655680.html — web announcement"" (Quarterly report for the financial period ended 28 Feb 2026).",True,5.7
+223,financial_results,"In GEOHAN CORPORATION BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (4th quarter of the financial year ending 31 Dec 2025), what was the profit/(loss) for the period for the current quarter?","RM1,856 thousand (RM1,856,000), the current quarter to 31 Dec 2025 (unaudited).","The company ""GEOHAN CORPORATION BERHAD"" does not appear in the database or is not recognized. If you have a stock code or additional information for clarification, please provide it so I can assist further.",False,4.3
+224,financial_results,"In GLOSTREXT BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (4th quarter of the financial year ending 31 Mar 2026), what was the revenue for the current year to date?","RM55,160 thousand (RM55,160,000), the current year to date to 31 Mar 2026 (unaudited).","The revenue for the current year to date (31 Mar 2026) for GLOSTREXT BERHAD is **RM55,160 thousand (RM55.16 million)**. This figure is extracted from the quarterly financial report for the financial period ended 31 Mar 2026. 
+
+Source: ""Glostrext Berhad- Unaudited Interim Financial Report For The Fourth Quarter Ended 31.03.2026.pdf"" — [Download file](https://disclosure.bursamalaysia.com/FileAccess/apbursaweb/download?id=238402&name=EA_FR_ATTACHMENTS) (Page 1).",True,6.4
+225,financial_results,"In GO HUB CAPITAL BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (4th quarter of the financial year ending 31 Dec 2025), what was the revenue for the current year to date?","RM44,522 thousand (RM44,522,000), the current year to date to 31 Dec 2025 (unaudited).","The revenue for the current year to date (up to 31 December 2025) is **RM44,522 thousand (RM44.522 million)**. This figure is sourced from the quarterly report for the financial period ended 31 December 2025.
+
+**Source:** 
+- File: `3641205.html` — Bursa announcement
+- Page: Summary of key financial information for the period ended 31 December 2025.",True,6.2
+226,financial_results,"In GREATECH TECHNOLOGY BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (2nd quarter of the financial year ending 31 Dec 2026), what was the revenue for the current year to date?","RM388,595 thousand (RM388,595,000), the current year to date to 30 Jun 2026 (unaudited).","The revenue for GREATECH TECHNOLOGY BERHAD for the current year to date (year-to-date for the financial period ending 31 December 2026) is **RM388,595 thousand (RM388.6 million)**. This information is found in the quarterly report for the financial period ended 30 June 2026 (2nd quarter of the financial year ending 31 December 2026), as detailed in the file **3698207.html**. 
+
+For reference:
+- File: **3698207.html**
+- Page: **Quarterly rpt on consolidated results for the financial period ended 30 Jun 2026**.",True,5.9
+227,financial_results,"In GROMUTUAL BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (2nd quarter of the financial year ending 31 Dec 2026), what was the basic earnings/(loss) per share for the current quarter?","0.28 sen, the current quarter to 30 Jun 2026 (unaudited).","The basic earnings per share for GROMUTUAL BERHAD's current quarter (Q2) for the financial period ended 30 Jun 2026 is **0.34 sen**, as reported in the Bursa quarterly announcement.",False,1.8
+228,financial_results,"In IREKA CORPORATION BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (2nd quarter of the financial year ending 30 Jun 2026), what was the profit/(loss) before tax for the current year to date?","RM224 thousand (RM224,000), the current year to date to 31 Dec 2025 (unaudited).","The profit before tax for IREKA CORPORATION BERHAD for the current year to date (up to 31 December 2025) is **RM224,000**. This information is found in the quarterly report for the financial period ended 31 December 2025 in the file **3640435.html**.
+
+Source: 
+- **File**: 3640435.html
+- **Page**: Profit/(loss) before tax for the current year to date is listed as RM224,000.",True,5.6
+229,financial_results,"In JAG CAPITAL BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (3rd quarter of the financial year ending 30 Jun 2026), what was the profit/(loss) for the period for the current year to date?","RM23,236 thousand (RM23,236,000), the current year to date to 31 Mar 2026 (unaudited).","For JAG CAPITAL BERHAD's quarterly financial results for the financial period ended 31 March 2026, the profit/(loss) for the period is not explicitly listed in the provided documents. However, if you need further assistance, you can refer to the provided links to the full reports for additional details.",False,8.7
+230,financial_results,"In KAREX BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (4th quarter of the financial year ending 30 Jun 2026), what was the profit/(loss) before tax for the current quarter?","RM8,171 thousand (RM8,171,000), the current quarter to 30 Jun 2026 (unaudited).","The profit before tax for KAREX BERHAD in the 4th quarter of the financial period ended 30 Jun 2026 was **RM8,171 thousand** (or RM8.171 million).
+
+Source: 3699187.html, page 1",True,5.4
+231,financial_results,"In KEIN HING INTERNATIONAL BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Jul 2026 (1st quarter of the financial year ending 30 Apr 2027), what was the profit/(loss) attributable to ordinary equity holders of the parent for the current quarter?","RM7,459 thousand (RM7,459,000), the current quarter to 31 Jul 2026 (unaudited).","The profit attributable to ordinary equity holders of the parent for KEIN HING INTERNATIONAL BERHAD in the current quarter (ended 31 Jul 2026) is **RM7,459 thousand**.
+
+Source: 3707159.html, page not specified.",True,4.9
+232,financial_results,"In KIM HIN INDUSTRY BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (1st quarter of the financial year ending 31 Dec 2026), what was the profit/(loss) before tax for the current quarter?","-RM9,921 thousand (a loss of RM9,921,000), the current quarter to 31 Mar 2026 (unaudited).","The profit/(loss) before tax for KIM HIN INDUSTRY BERHAD for the current quarter ended 31 March 2026 is **-RM9,921 thousand**.
+
+Source: 3671773.html, page 1.",True,5.0
+233,financial_results,"In KIM TECK CHEONG CONSOLIDATED BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (2nd quarter of the financial year ending 30 Jun 2026), what was the revenue for the current quarter?","RM295,568 thousand (RM295,568,000), the current quarter to 31 Dec 2025 (unaudited).","ERROR: HTTPConnectionPool(host='192.168.100.130', port=9853): Max retries exceeded with url: /api/agents/v1/chat/completions (Caused by NewConnectionError(""HTTPConnection(host='192.168.100.130', port=9853): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it""))",False,2.1
+234,financial_results,"In KLCC REAL ESTATE INVESTMENT TRUST's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (2nd quarter of the financial year ending 31 Dec 2026), what was the profit/(loss) attributable to ordinary equity holders of the parent for the current year to date?","RM408,625 thousand (RM408,625,000), the current year to date to 30 Jun 2026 (unaudited).","The profit attributable to ordinary equity holders of the parent for KLCC REAL ESTATE INVESTMENT TRUST for the current year to date (as of 30 Jun 2026) is **RM408,625 thousand** (or **RM408.625 million**). 
+
+Source: 3698189.html, page not explicitly specified.",True,5.8
+235,financial_results,"In KUMPULAN H & L HIGH-TECH BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Jan 2026 (1st quarter of the financial year ending 31 Oct 2026), what was the profit/(loss) for the period for the current quarter?","RM1,095 thousand (RM1,095,000), the current quarter to 31 Jan 2026 (unaudited).","The profit for the period for KUMPULAN H & L HIGH-TECH BERHAD for the current quarter (ended 31 Jan 2026) is **RM1,095 thousand**.
+
+Source: 3646362.html, page 1",True,5.9
+236,financial_results,"In LAND & GENERAL BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (3rd quarter of the financial year ending 31 Mar 2026), what was the basic earnings/(loss) per share for the current quarter?","0.40 sen, the current quarter to 31 Dec 2025 (unaudited).","The basic earnings per share for the current quarter (3rd quarter of the financial year ending 31 Mar 2026) for LAND & GENERAL BERHAD is **0.40 sen**.
+
+Source: 3639498.html, page 1",True,5.3
+237,financial_results,"In LFE CORPORATION BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (4th quarter of the financial year ending 31 Dec 2025), what was the profit/(loss) for the period for the current quarter?","RM6,004 thousand (RM6,004,000), the current quarter to 31 Dec 2025 (unaudited).","The profit/(loss) for the period for LFE CORPORATION BERHAD in the current quarter (4th quarter ended 31 Dec 2025) is **RM6,004 thousand**.
+
+Source: 3640293.html, page 1",True,5.9
+238,financial_results,"In LKL INTERNATIONAL BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (1st quarter of the financial year ending 31 Dec 2026), what was the profit/(loss) attributable to ordinary equity holders of the parent for the current quarter?","-RM4,331 thousand (a loss of RM4,331,000), the current quarter to 31 Mar 2026 (unaudited).","The profit/(loss) attributable to ordinary equity holders of the parent for the current quarter ended 31 March 2026 is **-RM4,331,000**.
+
+Source: 3672026.html, page 1.",True,4.1
+239,financial_results,"In MALAYSIAN GENOMICS RESOURCE CENTRE BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (2nd quarter of the financial year ending 31 Dec 2026), what was the revenue for the current year to date?","RM5,204 thousand (RM5,204,000), the current year to date to 30 Jun 2026 (unaudited).","The revenue for Malaysian Genomics Resource Centre Berhad for the current year to date (up to the 2nd quarter of the financial period ended 30 June 2026) is **RM5,204,000 (RM5.204 million)**.
+
+Source: 3699629.html, page 1.",True,4.7
+240,financial_results,"In MALAYSIAN RESOURCES CORPORATION BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (2nd quarter of the financial year ending 31 Dec 2026), what was the profit/(loss) before tax for the current quarter?","RM12,584 thousand (RM12,584,000), the current quarter to 30 Jun 2026 (unaudited).","For the quarterly financial results of **MALAYSIAN RESOURCES CORPORATION BERHAD** for the financial period ended **30 June 2026** (2nd quarter of the financial year ending 31 December 2026), the **profit before tax** for the current quarter was **RM12,584 thousand** (RM12.584 million).
+
+Source: `3700102.html`, page 1.",True,6.2
+241,financial_results,"In MANULIFE HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (4th quarter of the financial year ending 31 Dec 2025), what was the profit/(loss) before tax for the current quarter?","RM52,044 thousand (RM52,044,000), the current quarter to 31 Dec 2025 (unaudited).","The profit before tax for the 4th quarter of the financial period ended 31 December 2025 for Manulife Holdings Berhad is **RM52,044 thousand** (MYR'000). 
+
+Source: **3640819.html**, page of the quarterly report.",True,4.9
+242,financial_results,"In MARINE & GENERAL BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Apr 2026 (4th quarter of the financial year ending 30 Apr 2026), what was the revenue for the current year to date?","RM343,922 thousand (RM343,922,000), the current year to date to 30 Apr 2026 (unaudited).","The revenue for MARINE & GENERAL BERHAD for the current year to date (as of 30 April 2026) is **RM343,922 thousand** (or RM343.922 million).
+
+Source: 3679301.html, page 1.",True,4.2
+243,financial_results,"In MATRIX CONCEPTS HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (3rd quarter of the financial year ending 31 Mar 2026), what was the profit/(loss) for the period for the current quarter?","RM50,163 thousand (RM50,163,000), the current quarter to 31 Dec 2025 (unaudited).","The profit for the period for MATRIX CONCEPTS HOLDINGS BERHAD's current quarter (3rd quarter) ended 31 December 2025 is **RM50,163 thousand** (or RM50.163 million).
+
+Source: 3638897.html, page not specified.",True,4.7
+244,financial_results,"In MAXLAND BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 28 Feb 2026 (1st quarter of the financial year ending 30 Nov 2026), what was the basic earnings/(loss) per share for the current quarter?","-0.17 sen, the current quarter to 28 Feb 2026 (unaudited).","The basic earnings/(loss) per share for MAXLAND BERHAD for the current quarter ended 28 Feb 2026 is -0.17 Subunit. In the context of Malaysian currency, the Subunit refers to ""Sen,"" which is a fraction of a Ringgit. 
+
+Source: 3662033.html, page not specified",True,5.1
+245,financial_results,"In MEGA FIRST CORPORATION BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (1st quarter of the financial year ending 31 Dec 2026), what was the profit/(loss) attributable to ordinary equity holders of the parent for the current quarter?","RM62,349 thousand (RM62,349,000), the current quarter to 31 Mar 2026 (unaudited).","The profit attributable to ordinary equity holders of the parent for the current quarter (1st quarter of the financial year ending 31 Dec 2026) in MEGA FIRST CORPORATION BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 is **RM62,349 thousand**.
+
+Source: 3668375.html, page 1",True,5.8
+246,financial_results,"In MESINIAGA BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (4th quarter of the financial year ending 31 Dec 2025), what was the profit/(loss) before tax for the current quarter?","RM7,886 thousand (RM7,886,000), the current quarter to 31 Dec 2025 (unaudited).","The profit before tax for the 4th quarter of the financial period ended 31 December 2025 for MESINIAGA BERHAD was **RM7,886 thousand**.
+
+Source: 3638235.html, page 1",True,4.9
+247,financial_results,"In MITRAJAYA HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (4th quarter of the financial year ending 31 Dec 2025), what was the profit/(loss) attributable to ordinary equity holders of the parent for the current quarter?","RM34,315 thousand (RM34,315,000), the current quarter to 31 Dec 2025 (unaudited).","The profit attributable to ordinary equity holders of the parent for the 4th quarter of the financial period ended 31 December 2025 is **RM34,315 thousand** (or RM34.315 million).
+
+Source: 3639564.html, page 1",True,6.0
+248,financial_results,"In MK LAND HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (3rd quarter of the financial year ending 30 Jun 2026), what was the net assets per share attributable to ordinary equity holders of the parent at the end of the quarter?",RM1.0500 per share as at 31 Mar 2026 (unaudited).,"The net assets per share attributable to ordinary equity holders of the parent for MK LAND HOLDINGS BERHAD at the end of the quarter ended 31 Mar 2026 was **1.0500**.
+
+Source: 3668278.html, page 1",True,5.0
+249,financial_results,"In MN HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (3rd quarter of the financial year ending 30 Jun 2026), what was the revenue for the current quarter?","RM200,074 thousand (RM200,074,000), the current quarter to 31 Mar 2026 (unaudited).","The revenue for the current quarter (3rd quarter of the financial year ending 30 June 2026) for MN HOLDINGS BERHAD, as reported in the quarterly financial results for the period ended 31 March 2026, was **RM200,074 thousand**.
+
+Source: MNHB - 3rd Quarter FY2026.pdf, page 1.",True,5.2
+250,financial_results,"In MR D.I.Y. GROUP (M) BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (2nd quarter of the financial year ending 31 Dec 2026), what was the revenue for the current quarter?","RM1,257,314 thousand (RM1,257,314,000), the current quarter to 30 Jun 2026 (unaudited).","The revenue for MR D.I.Y. GROUP (M) BERHAD for the second quarter of the financial period ended 30 June 2026 is **RM1,257,314 thousand** (or **RM1.257 billion**).
+
+Source: 3693620.html, page 1",True,6.4
+251,financial_results,"In MUI PROPERTIES BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (3rd quarter of the financial year ending 30 Jun 2026), what was the revenue for the current year to date?","RM473,057 thousand (RM473,057,000), the current year to date to 31 Mar 2026 (unaudited).","The revenue for MUI PROPERTIES BERHAD for the current year to date (up to 31 March 2026) is **RM473,057,000**.
+
+Source: 3668260.html, page 1",True,6.0
+252,financial_results,"In NCT ALLIANCE BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (2nd quarter of the financial year ending 31 Dec 2026), what was the revenue for the current year to date?","RM184,459 thousand (RM184,459,000), the current year to date to 30 Jun 2026 (unaudited).","The revenue for NCT ALLIANCE BERHAD for the current year to date (as of 30 June 2026) is **RM184,459 thousand**.
+
+Source: 3696550.html, page 1.",True,4.3
+253,financial_results,"In NESTLE (MALAYSIA) BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Sep 2026 (3rd quarter of the financial year ending 31 Dec 2026), what was the profit/(loss) attributable to ordinary equity holders of the parent for the current quarter?","RM197,510 thousand (RM197,510,000), the current quarter to 30 Sep 2026 (unaudited).","The profit attributable to ordinary equity holders of the parent for NESTLE (MALAYSIA) BERHAD for the current quarter ended 30 Sep 2026 is **RM197,510 thousand**.
+
+Source: 3718826.html, page 1",True,4.2
+254,financial_results,"In NOVA MSC BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (3rd quarter of the financial year ending 30 Jun 2026), what was the basic earnings/(loss) per share for the current quarter?","-0.12 sen, the current quarter to 31 Mar 2026 (unaudited).","The basic earnings/(loss) per share for the current quarter ended 31 March 2026 is **-0.12 sen**.
+
+Source: 3670657.html, page 1",True,5.3
+255,financial_results,"In NTPM HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Jul 2026 (1st quarter of the financial year ending 30 Apr 2027), what was the profit/(loss) for the period for the current quarter?","RM769 thousand (RM769,000), the current quarter to 31 Jul 2026 (unaudited).","The profit/(loss) for the period for NTPM HOLDINGS BERHAD for the current quarter ended 31 Jul 2026 is **RM769,000**.
+
+Source: 3709451.html, page 1",True,4.6
+256,financial_results,"In OCEAN FRESH BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (1st quarter of the financial year ending 31 Dec 2026), what was the basic earnings/(loss) per share for the current quarter?","0.16 sen, the current quarter to 31 Mar 2026 (unaudited).","The basic earnings per share for OCEAN FRESH BERHAD for the current quarter (1st quarter of the financial period ended 31 Mar 2026) is **0.16 Subunit**.
+
+Source: 3668942.html, page 1.",True,4.4
+257,financial_results,"In OPENSYS (M) BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (1st quarter of the financial year ending 31 Dec 2026), what was the profit/(loss) before tax for the current year to date?","RM5,404 thousand (RM5,404,000), the current year to date to 31 Mar 2026 (unaudited).","The profit before tax for OPENSYS (M) BERHAD for the first quarter ended 31 March 2026 is **RM5.40 million**. This figure is mentioned in the announcement titled ""OpenSys Delivers Strong Start to FY2026 with 25% Revenue Growth"" in the file **3666605.html**.
+
+Source: 3666605.html, page 1.",True,5.6
+258,financial_results,"In OPTIMAX HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (1st quarter of the financial year ending 31 Dec 2026), what was the profit/(loss) before tax for the current quarter?","RM4,071 thousand (RM4,071,000), the current quarter to 31 Mar 2026 (unaudited).","The profit before tax for the current quarter (1st quarter of the financial year ending 31 Dec 2026) for OPTIMAX HOLDINGS BERHAD, as announced on Bursa Malaysia for the financial period ended 31 Mar 2026, was **RM4,071 thousand**.
+
+Source: 3668913.html, page 1.",True,4.7
+259,financial_results,"In ORGABIO HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (4th quarter of the financial year ending 30 Jun 2026), what was the revenue for the current quarter?","RM31,278 thousand (RM31,278,000), the current quarter to 30 Jun 2026 (unaudited).","In the quarterly financial results for ORGABIO HOLDINGS BERHAD for the financial period ended 30 Jun 2026 (4th quarter), the revenue for the current quarter was **RM31,278 thousand**.
+
+Source: 3695785.html, page 1",True,4.7
+260,financial_results,"In OSK HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (1st quarter of the financial year ending 31 Dec 2026), what was the basic earnings/(loss) per share for the current quarter?","4.46 sen, the current quarter to 31 Mar 2026 (unaudited).","The basic earnings per share for OSK HOLDINGS BERHAD for the current quarter ended 31 Mar 2026 is **4.46 sen**. 
+
+Source: 3671479.html, page 1",True,5.1
+261,financial_results,"In PACIFIC & ORIENT BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (2nd quarter of the financial year ending 30 Sep 2026), what was the profit/(loss) before tax for the current year to date?","-RM21,178 thousand (a loss of RM21,178,000), the current year to date to 31 Mar 2026 (unaudited).","The profit/(loss) before tax for the current year to date (up to 31 March 2026) for PACIFIC & ORIENT BERHAD is **-RM21.178 million** (or -RM21,178 thousand).
+
+Source: 3670155.html, page 1.",True,5.4
+262,financial_results,"In PAOS HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 28 Feb 2026 (3rd quarter of the financial year ending 31 May 2026), what was the revenue for the current quarter?","RM7,550 thousand (RM7,550,000), the current quarter to 28 Feb 2026 (unaudited).","The revenue for the current quarter (3rd quarter of the financial year ending 31 May 2026) for PAOS HOLDINGS BERHAD, as reported in the quarterly financial results for the period ended 28 Feb 2026, was **RM7,550 thousand**.
+
+Source: 3661869.html, page 1",True,5.4
+263,financial_results,"In PARAGON GLOBE BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (1st quarter of the financial year ending 31 Mar 2027), what was the basic earnings/(loss) per share for the current year to date?","3.34 sen, the current year to date to 30 Jun 2026 (unaudited).","The basic earnings per share for Paragon Globe Berhad for the current year to date (1st quarter of the financial year ending 31 Mar 2027) is **3.34 sen**.
+
+Source: 3700021.html, page 1",True,5.1
+264,financial_results,"In PARKSON HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (4th quarter of the financial year ending 31 Dec 2025), what was the net assets per share attributable to ordinary equity holders of the parent at the end of the quarter?",RM1.0400 per share as at 31 Dec 2025 (unaudited).,"The net assets per share attributable to ordinary equity holders of the parent at the end of the quarter (31 December 2025) for PARKSON HOLDINGS BERHAD was **RM1.04**.
+
+Source: PHB Interim Report Quarter ended 31 Dec 2025.pdf, page not specified.",True,4.5
+265,financial_results,"In PARKWOOD HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (4th quarter of the financial year ending 31 Dec 2025), what was the revenue for the current year to date?","RM15,435 thousand (RM15,435,000), the current year to date to 31 Dec 2025 (unaudited).","The revenue for the current year to date (CYTD) for PARKWOOD HOLDINGS BERHAD for the financial period ended 31 December 2025 is **RM15,435 thousand** (or RM15.435 million).
+
+Source: 3637917.html, page 1.",True,4.0
+266,financial_results,"In PENTAMASTER CORPORATION BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (4th quarter of the financial year ending 31 Dec 2025), what was the revenue for the current quarter?","RM159,124 thousand (RM159,124,000), the current quarter to 31 Dec 2025 (unaudited).","The revenue for the current quarter (4th quarter of the financial year ending 31 December 2025) for PENTAMASTER CORPORATION BERHAD is **RM159,124 thousand**.
+
+Source: 3638248.html, page not specified.",True,6.0
+267,financial_results,"In PEOPLELOGY BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (1st quarter of the financial year ending 31 Dec 2026), what was the profit/(loss) for the period for the current year to date?","-RM1,459 thousand (a loss of RM1,459,000), the current year to date to 31 Mar 2026 (unaudited).","The **profit/(loss) for the period** for PEOPLELOGY BERHAD for the current year to date (ended 31 Mar 2026) is **-RM1,459,000** (a loss of RM1,459,000).
+
+Source: 3670562.html, page 1",True,5.4
+268,financial_results,"In PETRON MALAYSIA REFINING & MARKETING BHD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (4th quarter of the financial year ending 31 Dec 2025), what was the profit/(loss) for the period for the current quarter?","RM43,779 thousand (RM43,779,000), the current quarter to 31 Dec 2025 (unaudited).","The profit for the period for PETRON MALAYSIA REFINING & MARKETING BHD in the 4th quarter of the financial period ended 31 December 2025 was **RM43,779 thousand** (or **RM43.779 million**).
+
+Source: 3637990.html, page 1",True,5.1
+269,financial_results,"In PETRONAS CHEMICALS GROUP BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (2nd quarter of the financial year ending 31 Dec 2026), what was the profit/(loss) before tax for the current quarter?","RM583,000 thousand (RM583,000,000), the current quarter to 30 Jun 2026 (unaudited).","The profit before tax for the current quarter (2nd quarter of the financial year ending 31 December 2026) for PETRONAS CHEMICALS GROUP BERHAD is **RM583,000 thousand** (or **RM583 million**).
+
+Source: 3695911.html, page 1.",True,4.9
+270,financial_results,"In PMCK BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Jul 2026 (1st quarter of the financial year ending 30 Apr 2027), what was the net assets per share attributable to ordinary equity holders of the parent at the end of the quarter?",RM0.1500 per share as at 31 Jul 2026 (unaudited).,"The net assets per share attributable to ordinary equity holders of the parent for PMCK BERHAD at the end of the quarter ended 31 Jul 2026 is **0.1500**. 
+
+Source: 3708706.html, page 1.",True,5.5
+271,financial_results,"In QES GROUP BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (1st quarter of the financial year ending 31 Dec 2026), what was the revenue for the current quarter?","RM58,265 thousand (RM58,265,000), the current quarter to 31 Mar 2026 (unaudited).","The revenue for QES GROUP BERHAD for the current quarter (ended 31 March 2026) is **RM58,265 thousand**.
+
+Source: 3668715.html, page 1",True,4.5
+272,financial_results,"In REDTONE DIGITAL BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (4th quarter of the financial year ending 30 Jun 2026), what was the profit/(loss) for the period for the current year to date?","RM18,731 thousand (RM18,731,000), the current year to date to 30 Jun 2026 (unaudited).","The profit for the period for REDTONE DIGITAL BERHAD in the financial period ended 30 Jun 2026 (4th quarter of the financial year ending 30 Jun 2026) was **RM8,325 thousand**.
+
+Source: 3697713.html, page 1.",False,4.7
+273,financial_results,"In RGB INTERNATIONAL BHD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (1st quarter of the financial year ending 31 Dec 2026), what was the basic earnings/(loss) per share for the current quarter?","0.59 sen, the current quarter to 31 Mar 2026 (unaudited).","The basic earnings per share for RGB INTERNATIONAL BHD for the current quarter (Q1 of the financial year ending 31 Dec 2026) is **0.59 sen**.
+
+Source: 3672080.html, page 1",True,4.1
+274,financial_results,"In SAMCHEM HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (4th quarter of the financial year ending 31 Dec 2025), what was the profit/(loss) for the period for the current quarter?","RM4,353 thousand (RM4,353,000), the current quarter to 31 Dec 2025 (unaudited).","The profit for the period for the 4th quarter (ended 31 December 2025) for SAMCHEM HOLDINGS BERHAD was **RM4,353 thousand**.
+
+Source: 3640053.html, page 1",True,4.5
+275,financial_results,"In SCC HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (4th quarter of the financial year ending 31 Dec 2025), what was the basic earnings/(loss) per share for the current quarter?","0.41 sen, the current quarter to 31 Dec 2025 (unaudited).","The basic earnings per share for SCC HOLDINGS BERHAD for the current quarter ended 31 December 2025 is **0.41 sen**.
+
+Source: 3639443.html, page 1",True,4.1
+276,financial_results,"In SEG INTERNATIONAL BHD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (2nd quarter of the financial year ending 31 Dec 2026), what was the profit/(loss) before tax for the current year to date?","RM7,792 thousand (RM7,792,000), the current year to date to 30 Jun 2026 (unaudited).","The profit before tax for the current year to date (up to 30 Jun 2026) for SEG INTERNATIONAL BHD is **RM7,792 thousand**.
+
+Source: 3696711.html, page 1",True,5.7
+277,financial_results,"In SELANGOR DREDGING BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (1st quarter of the financial year ending 31 Mar 2027), what was the revenue for the current year to date?","RM31,875 thousand (RM31,875,000), the current year to date to 30 Jun 2026 (unaudited).","The revenue for the current year to date (up to 30 June 2026) for SELANGOR DREDGING BERHAD is **RM31,875,000** (MYR'000).
+
+Source: 3697551.html, page 1",True,4.5
+278,financial_results,"In SKP RESOURCES BHD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (4th quarter of the financial year ending 31 Mar 2026), what was the revenue for the current quarter?","RM305,121 thousand (RM305,121,000), the current quarter to 31 Mar 2026 (unaudited).","The revenue for SKP RESOURCES BHD for the 4th quarter of the financial period ended 31 March 2026 was **RM305,121 thousand**.
+
+Source: SKP - 4th Quarterly Result (310326).pdf",True,4.5
+279,financial_results,"In SOUTHERN SCORE BUILDERS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (3rd quarter of the financial year ending 30 Jun 2026), what was the net assets per share attributable to ordinary equity holders of the parent at the end of the quarter?",RM0.0900 per share as at 31 Mar 2026 (unaudited).,"The net assets per share attributable to ordinary equity holders of the parent at the end of the quarter (31 Mar 2026) for SOUTHERN SCORE BUILDERS BERHAD was **RM0.09**.
+
+Source: 3670395.html, page not specified.",True,4.8
+280,financial_results,"In STRAITS ENERGY RESOURCES BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (4th quarter of the financial year ending 30 Jun 2026), what was the profit/(loss) attributable to ordinary equity holders of the parent for the current year to date?","-RM57,978 thousand (a loss of RM57,978,000), the current year to date to 30 Jun 2026 (unaudited).","The profit/(loss) attributable to ordinary equity holders of the parent for STRAITS ENERGY RESOURCES BERHAD for the financial period ended 30 Jun 2026 (current year to date) is **-RM57,978 thousand**.
+
+Source: 3698407.html, page not specified.",True,4.9
+281,financial_results,"In TANCO HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (3rd quarter of the financial year ending 30 Jun 2026), what was the profit/(loss) attributable to ordinary equity holders of the parent for the current quarter?","RM119 thousand (RM119,000), the current quarter to 31 Mar 2026 (unaudited).","The profit/(loss) attributable to ordinary equity holders of the parent for TANCO HOLDINGS BERHAD for the current quarter (Q3) ended 31 Mar 2026 is **RM119 thousand**.
+
+Source: 3668452.html, page 1",True,5.7
+282,financial_results,"In TAS OFFSHORE BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Nov 2025 (2nd quarter of the financial year ending 31 May 2026), what was the profit/(loss) before tax for the current year to date?","RM21,773 thousand (RM21,773,000), the current year to date to 30 Nov 2025 (unaudited).","The profit before tax for the current year to date (up to 30 Nov 2025) for TAS OFFSHORE BERHAD is **RM21,773 thousand** (or RM21.773 million).
+
+Source: 3626295.html, page 1",True,4.2
+283,financial_results,"In TASHIN HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (4th quarter of the financial year ending 31 Dec 2025), what was the profit/(loss) for the period for the current year to date?","RM3,310 thousand (RM3,310,000), the current year to date to 31 Dec 2025 (unaudited).","The profit/(loss) for the period for TASHIN HOLDINGS BERHAD for the current year to date (CYTD) for the financial period ended 31 December 2025 is **RM3,310 thousand**.
+
+Source: 3639697.html, page 1.",True,4.1
+284,financial_results,"In TECHSTORE BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (4th quarter of the financial year ending 31 Dec 2025), what was the profit/(loss) before tax for the current quarter?","RM4,618 thousand (RM4,618,000), the current quarter to 31 Dec 2025 (unaudited).","The profit before tax for TECHSTORE BERHAD's current quarter (4th quarter of the financial year ending 31 Dec 2025) is **RM4,618,000**.
+
+Source: 3641071.html, page 1",True,6.0
+285,financial_results,"In TEO GUAN LEE CORPORATION BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (2nd quarter of the financial year ending 30 Jun 2026), what was the revenue for the current quarter?","RM29,142 thousand (RM29,142,000), the current quarter to 31 Dec 2025 (unaudited).","The revenue for the current quarter (2nd quarter ended 31 December 2025) for TEO GUAN LEE CORPORATION BERHAD is **RM29,142,000**.
+
+Source: 3639119.html, page not specified.",True,5.8
+286,financial_results,"In TEX CYCLE TECHNOLOGY (M) BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (1st quarter of the financial year ending 31 Dec 2026), what was the net assets per share attributable to ordinary equity holders of the parent at the end of the quarter?",RM0.7728 per share as at 31 Mar 2026 (unaudited).,"The net assets per share attributable to ordinary equity holders of the parent at the end of the first quarter for TEX CYCLE TECHNOLOGY (M) BERHAD, for the financial period ended 31 Mar 2026, was **0.7728**.
+
+Source: 3669804.html, page 1",True,5.1
+287,financial_results,"In TITIJAYA LAND BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (3rd quarter of the financial year ending 30 Jun 2026), what was the revenue for the current quarter?","RM59,084 thousand (RM59,084,000), the current quarter to 31 Mar 2026 (unaudited).","The revenue for the 3rd quarter (ended 31 March 2026) of TITIJAYA LAND BERHAD is **RM59,084 thousand** (or RM59.084 million).
+
+Source: Titijaya Land-3rd Qtr Announcement 2026.pdf",True,4.9
+288,financial_results,"In TOWER REAL ESTATE INVESTMENT TRUST's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (2nd quarter of the financial year ending 30 Jun 2026), what was the profit/(loss) before tax for the current quarter?","RM2,534 thousand (RM2,534,000), the current quarter to 31 Dec 2025 (unaudited).","The profit before tax for the current quarter (2nd quarter of the financial period ended 31 December 2025) for TOWER REAL ESTATE INVESTMENT TRUST is **RM2,534,000**.
+
+Source: 3629455.html, page 1",True,5.1
+289,financial_results,"In TOYO VENTURES HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (1st quarter of the financial year ending 31 Mar 2027), what was the revenue for the current year to date?","RM22,236 thousand (RM22,236,000), the current year to date to 30 Jun 2026 (unaudited).","The revenue for the current year to date (as of 30 June 2026) for TOYO VENTURES HOLDINGS BERHAD is **RM22,236 thousand** (or RM22.236 million). 
+
+This figure is from the quarterly report for the financial period ended 30 June 2026, which is part of the financial year ending 31 March 2027.
+
+Source: 3696193.html, page 1.",True,5.4
+290,financial_results,"In UMS HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (1st quarter of the financial year ending 30 Sep 2026), what was the profit/(loss) for the period for the current quarter?","RM2,322 thousand (RM2,322,000), the current quarter to 31 Dec 2025 (unaudited).","The profit for the period for UMS HOLDINGS BERHAD for the current quarter ended 31 Dec 2025 was **RM2,322 thousand**.
+
+Source: 3639056.html, page 1",True,4.9
+291,financial_results,"In UOA DEVELOPMENT BHD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (4th quarter of the financial year ending 31 Dec 2025), what was the profit/(loss) before tax for the current quarter?","RM279,143 thousand (RM279,143,000), the current quarter to 31 Dec 2025 (unaudited).","The profit before tax for UOA DEVELOPMENT BHD's 4th quarter ended 31 December 2025 was **RM279,143 thousand** (or **RM279.143 million**).
+
+Source: 3637898.html, page 1.",True,4.7
+292,financial_results,"In VANZO HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (3rd quarter of the financial year ending 30 Sep 2026), what was the profit/(loss) before tax for the current year to date?","RM6,150 thousand (RM6,150,000), the current year to date to 30 Jun 2026 (unaudited).","The profit before tax for VANZO HOLDINGS BERHAD for the third quarter of the financial period ended 30 June 2026 is not directly mentioned in the available data. The search results do not include specific information about VANZO HOLDINGS BERHAD's financial results for this period.
+
+If you have further details or need additional assistance, please let me know.",False,6.8
+293,financial_results,"In WAJA KONSORTIUM BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (3rd quarter of the financial year ending 30 Jun 2026), what was the revenue for the current quarter?","RM3,743 thousand (RM3,743,000), the current quarter to 31 Mar 2026 (unaudited).","The revenue for the current quarter (3rd quarter of the financial year ending 30 Jun 2026) for WAJA KONSORTIUM BERHAD is **RM3,743,000**.
+
+Source: 3668980.html, page 1.",True,4.5
+294,financial_results,"In WAVEFRONT BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (4th quarter of the financial year ending 31 Mar 2026), what was the profit/(loss) attributable to ordinary equity holders of the parent for the current quarter?","RM104 thousand (RM104,000), the current quarter to 31 Mar 2026 (unaudited).","The **profit/(loss) attributable to ordinary equity holders of the parent for the current quarter (4th quarter ended 31 March 2026)** for WAVEFRONT BERHAD is **RM104,000**.
+
+Source: `3671139.html`, page 1.",True,5.9
+295,financial_results,"In WELLSPIRE HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (2nd quarter of the financial year ending 31 Dec 2026), what was the profit/(loss) for the period for the current quarter?","RM701 thousand (RM701,000), the current quarter to 30 Jun 2026 (unaudited).","The profit/(loss) for the period for the current quarter (2nd quarter of the financial year ending 31 Dec 2026) for WELLSPIRE HOLDINGS BERHAD is **RM701 thousand**.
+
+Source: 3698306.html, page not specified.",True,4.9
+296,financial_results,"In WESTPORTS HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Sep 2026 (3rd quarter of the financial year ending 31 Dec 2026), what was the basic earnings/(loss) per share for the current quarter?","9.96 sen, the current quarter to 30 Sep 2026 (unaudited).","The basic earnings per share for WESTPORTS HOLDINGS BERHAD for the current quarter (3rd quarter) ended 30 Sep 2026 is **9.96 sen**.
+
+Source: 3716972.html, page 1",True,5.7
+297,financial_results,"In WINSTAR CAPITAL BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (2nd quarter of the financial year ending 31 Dec 2026), what was the revenue for the current quarter?","RM81,417 thousand (RM81,417,000), the current quarter to 30 Jun 2026 (unaudited).","The revenue for WINSTAR CAPITAL BERHAD for the second quarter of the financial period ended 30 Jun 2026 was **RM81,417,000** (RM'000).
+
+Source: 3698446.html, page 1",True,6.6
+298,financial_results,"In Y.S.P. SOUTHEAST ASIA HOLDING BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (2nd quarter of the financial year ending 31 Dec 2026), what was the profit/(loss) before tax for the current year to date?","RM20,503 thousand (RM20,503,000), the current year to date to 30 Jun 2026 (unaudited).","The profit before tax for Y.S.P. SOUTHEAST ASIA HOLDING BERHAD for the current year to date (up to 30 Jun 2026) is **RM20,503 thousand** (or RM20.503 million).
+
+Source: 3695960.html, page not specified.",True,5.9
+299,financial_results,"In YENHER HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (2nd quarter of the financial year ending 31 Dec 2026), what was the profit/(loss) before tax for the current year to date?","RM16,440 thousand (RM16,440,000), the current year to date to 30 Jun 2026 (unaudited).","The profit before tax for YENHER HOLDINGS BERHAD for the current year to date (up to 30 Jun 2026) is **RM16,440 thousand**.
+
+Source: **3697446.html**, page 1.",True,4.5
+300,financial_results,"In YGL CONVERGENCE BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (3rd quarter of the financial year ending 30 Jun 2026), what was the profit/(loss) for the period for the current year to date?","-RM2,949 thousand (a loss of RM2,949,000), the current year to date to 31 Mar 2026 (unaudited).","The profit/(loss) for the period for YGL CONVERGENCE BERHAD for the financial period ended 31 Mar 2026 (3rd quarter of the financial year ending 30 Jun 2026) is **RM-2,949 thousand**.
+
+Source: 3669676.html, page 1.",True,5.6
+233,financial_results,"In KIM TECK CHEONG CONSOLIDATED BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (2nd quarter of the financial year ending 30 Jun 2026), what was the revenue for the current quarter?","RM295,568 thousand (RM295,568,000), the current quarter to 31 Dec 2025 (unaudited).","The revenue for the second quarter of KIM TECK CHEONG CONSOLIDATED BERHAD for the financial period ended 31 December 2025 is **RM295,568 thousand** (or RM295.568 million).
+
+Source: 3640593.html, page 1",True,4.6

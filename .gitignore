@@ -1,0 +1,24 @@
+*
+!.gitignore
+!README.md
+!requirements.txt
+!HOW_TO_USE.txt
+!QA Tool.bat
+!qa_tool.py
+!tool_report.py
+!run_test.py
+!score.py
+!db.py
+!setup_db.py
+!make_qa.py
+!make_qa_other.py
+!qa_set.json
+!qa_all.json
+!qa_other.json
+!test_db.py
+!test_run.py
+!test_tool.py
+!results_9853_other.csv
+!dune_comments.py
+!.claude/
+!.claude/settings.json

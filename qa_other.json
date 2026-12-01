@@ -1,0 +1,5969 @@
+[
+ {
+  "category": "warrant_expiry",
+  "company": "AAGB-C31: CW AIRASIA GROUP BERHAD (KIBB)",
+  "question": "What is the exercise price of the AAGB-C31 call warrants over AIRASIA GROUP BERHAD?",
+  "answer": "RM2.0080.",
+  "must": [
+   [
+    "2.008",
+    "2.0080"
+   ]
+  ],
+  "source": "Bursa announcement EOS-07082026-00007 (document_id 32085)",
+  "document_id": 32085,
+  "raw": "2.0080",
+  "duplicates": 1,
+  "id": 1
+ },
+ {
+  "category": "warrant_expiry",
+  "company": "GREATEC-C33: CW GREATECH TECHNOLOGY BERHAD (AM)",
+  "question": "What is the exercise price of the GREATEC-C33 call warrants over GREATECH TECHNOLOGY BERHAD?",
+  "answer": "RM2.0000.",
+  "must": [
+   [
+    "2",
+    "2.0",
+    "2.00",
+    "2.000",
+    "2.0000"
+   ]
+  ],
+  "source": "Bursa announcement EOS-28102026-00001 (document_id 12842)",
+  "document_id": 12842,
+  "raw": "2.0000",
+  "duplicates": 1,
+  "id": 2
+ },
+ {
+  "category": "warrant_expiry",
+  "company": "HENGYUANC61: CW HENGYUAN REFINING COMPANY BERHAD (KIBB)",
+  "question": "What is the exercise price of the HENGYUANC61 call warrants over HENGYUAN REFINING COMPANY BERHAD?",
+  "answer": "RM2.8800.",
+  "must": [
+   [
+    "2.88",
+    "2.880",
+    "2.8800"
+   ]
+  ],
+  "source": "Bursa announcement EOS-22092025-00002 (document_id 3930)",
+  "document_id": 3930,
+  "raw": "2.8800",
+  "duplicates": 1,
+  "id": 3
+ },
+ {
+  "category": "warrant_expiry",
+  "company": "MALAKOFC52: CW MALAKOFF CORPORATION BERHAD (MIBB)",
+  "question": "What is the exercise price of the MALAKOFC52 call warrants over MALAKOFF CORPORATION BERHAD?",
+  "answer": "RM0.6600.",
+  "must": [
+   [
+    "0.66",
+    "0.660",
+    "0.6600"
+   ]
+  ],
+  "source": "Bursa announcement EOS-15072024-00021 (document_id 3312)",
+  "document_id": 3312,
+  "raw": "0.6600",
+  "duplicates": 1,
+  "id": 4
+ },
+ {
+  "category": "warrant_expiry",
+  "company": "MALAKOFC58: CW MALAKOFF CORPORATION BERHAD (MIBB)",
+  "question": "What is the exercise price of the MALAKOFC58 call warrants over MALAKOFF CORPORATION BERHAD?",
+  "answer": "RM0.8800.",
+  "must": [
+   [
+    "0.88",
+    "0.880",
+    "0.8800"
+   ]
+  ],
+  "source": "Bursa announcement EOS-28022025-00025 (document_id 3536)",
+  "document_id": 3536,
+  "raw": "0.8800",
+  "duplicates": 1,
+  "id": 5
+ },
+ {
+  "category": "warrant_expiry",
+  "company": "MALAKOFC61: CW MALAKOFF CORPORATION BERHAD (AFFIN)",
+  "question": "What is the exercise price of the MALAKOFC61 call warrants over MALAKOFF CORPORATION BERHAD?",
+  "answer": "RM1.0000.",
+  "must": [
+   [
+    "1",
+    "1.0",
+    "1.00",
+    "1.000",
+    "1.0000"
+   ]
+  ],
+  "source": "Bursa announcement EOS-21082025-00010 (document_id 3909)",
+  "document_id": 3909,
+  "raw": "1.0000",
+  "duplicates": 1,
+  "id": 6
+ },
+ {
+  "category": "warrant_expiry",
+  "company": "MALAKOFC71: CW MALAKOFF CORPORATION BERHAD (AM)",
+  "question": "What is the exercise price of the MALAKOFC71 call warrants over MALAKOFF CORPORATION BERHAD?",
+  "answer": "RM1.2000.",
+  "must": [
+   [
+    "1.2",
+    "1.20",
+    "1.200",
+    "1.2000"
+   ]
+  ],
+  "source": "Bursa announcement EOS-22062026-00025 (document_id 9929)",
+  "document_id": 9929,
+  "raw": "1.2000",
+  "duplicates": 1,
+  "id": 7
+ },
+ {
+  "category": "warrant_expiry",
+  "company": "MALAKOFC77: CW MALAKOFF CORPORATION BERHAD (MIBB)",
+  "question": "What is the exercise price of the MALAKOFC77 call warrants over MALAKOFF CORPORATION BERHAD?",
+  "answer": "RM0.8000.",
+  "must": [
+   [
+    "0.8",
+    "0.80",
+    "0.800",
+    "0.8000"
+   ]
+  ],
+  "source": "Bursa announcement EOS-24082026-00064 (document_id 12179)",
+  "document_id": 12179,
+  "raw": "0.8000",
+  "duplicates": 1,
+  "id": 8
+ },
+ {
+  "category": "warrant_expiry",
+  "company": "PCHEM-C2F: CW PETRONAS CHEMICALS GROUP BERHAD (AM)",
+  "question": "What is the exercise price of the PCHEM-C2F call warrants over PETRONAS CHEMICALS GROUP BERHAD?",
+  "answer": "RM3.6800.",
+  "must": [
+   [
+    "3.68",
+    "3.680",
+    "3.6800"
+   ]
+  ],
+  "source": "Bursa announcement EOS-28102026-00011 (document_id 12516)",
+  "document_id": 12516,
+  "raw": "3.6800",
+  "duplicates": 1,
+  "id": 9
+ },
+ {
+  "category": "warrant_expiry",
+  "company": "RHBBANKC68: CW RHB BANK BERHAD (AM)",
+  "question": "What is the exercise price of the RHBBANKC68 call warrants over RHB BANK BERHAD?",
+  "answer": "RM6.5000.",
+  "must": [
+   [
+    "6.5",
+    "6.50",
+    "6.500",
+    "6.5000"
+   ]
+  ],
+  "source": "Bursa announcement EOS-10042026-00008 (document_id 5281)",
+  "document_id": 5281,
+  "raw": "6.5000",
+  "duplicates": 1,
+  "id": 10
+ },
+ {
+  "category": "warrant_expiry",
+  "company": "RHBBANKC71: CW RHB BANK BERHAD (CIMB)",
+  "question": "What is the exercise price of the RHBBANKC71 call warrants over RHB BANK BERHAD?",
+  "answer": "RM6.8000.",
+  "must": [
+   [
+    "6.8",
+    "6.80",
+    "6.800",
+    "6.8000"
+   ]
+  ],
+  "source": "Bursa announcement EOS-12032026-00022 (document_id 6552)",
+  "document_id": 6552,
+  "raw": "6.8000",
+  "duplicates": 1,
+  "id": 11
+ },
+ {
+  "category": "warrant_expiry",
+  "company": "TM-C2H: CW TELEKOM MALAYSIA BERHAD (AM)",
+  "question": "What is the exercise price of the TM-C2H call warrants over TELEKOM MALAYSIA BERHAD?",
+  "answer": "RM8.3000.",
+  "must": [
+   [
+    "8.3",
+    "8.30",
+    "8.300",
+    "8.3000"
+   ]
+  ],
+  "source": "Bursa announcement EOS-28102026-00013 (document_id 13025)",
+  "document_id": 13025,
+  "raw": "8.3000",
+  "duplicates": 1,
+  "id": 12
+ },
+ {
+  "category": "warrant_expiry",
+  "company": "UEMS-C2H: CW UEM SUNRISE BERHAD (AM)",
+  "question": "What is the exercise price of the UEMS-C2H call warrants over UEM SUNRISE BERHAD?",
+  "answer": "RM0.7500.",
+  "must": [
+   [
+    "0.75",
+    "0.750",
+    "0.7500"
+   ]
+  ],
+  "source": "Bursa announcement EOS-28102026-00015 (document_id 12514)",
+  "document_id": 12514,
+  "raw": "0.7500",
+  "duplicates": 1,
+  "id": 13
+ },
+ {
+  "category": "warrant_expiry",
+  "company": "DAYANG-C62: CW DAYANG ENTERPRISE HOLDINGS BHD (AM)",
+  "question": "When do the DAYANG-C62 call warrants over DAYANG ENTERPRISE HOLDINGS BHD expire?",
+  "answer": "30 Oct 2026 at 05:00 PM.",
+  "must": [
+   [
+    "2026-10-30",
+    "30 Oct 2026",
+    "30 October 2026",
+    "30-10-2026",
+    "30.10.2026",
+    "30/10/2026",
+    "30th October 2026",
+    "Oct 30, 2026",
+    "October 30, 2026"
+   ]
+  ],
+  "source": "Bursa announcement EOS-19102026-00002 (document_id 12762)",
+  "document_id": 12762,
+  "raw": "30 Oct 2026 05:00 PM",
+  "duplicates": 1,
+  "id": 14
+ },
+ {
+  "category": "warrant_expiry",
+  "company": "GENTINGC45: CW GENTING BERHAD (KIBB)",
+  "question": "When do the GENTINGC45 call warrants over GENTING BERHAD expire?",
+  "answer": "24 Nov 2017 at 09:00 AM.",
+  "must": [
+   [
+    "2017-11-24",
+    "24 Nov 2017",
+    "24 November 2017",
+    "24-11-2017",
+    "24.11.2017",
+    "24/11/2017",
+    "24th November 2017",
+    "Nov 24, 2017",
+    "November 24, 2017"
+   ]
+  ],
+  "source": "Bursa announcement EOS-19102017-00004 (document_id 252)",
+  "document_id": 252,
+  "raw": "24 Nov 2017 09:00 AM",
+  "duplicates": 1,
+  "id": 15
+ },
+ {
+  "category": "warrant_expiry",
+  "company": "HENGYUANC53: CW HENGYUAN REFINING COMPANY BERHAD (KIBB)",
+  "question": "When do the HENGYUANC53 call warrants over HENGYUAN REFINING COMPANY BERHAD expire?",
+  "answer": "13 Jan 2025 at 09:00 AM.",
+  "must": [
+   [
+    "13 Jan 2025",
+    "13 January 2025",
+    "13-01-2025",
+    "13.01.2025",
+    "13/01/2025",
+    "13/1/2025",
+    "13th January 2025",
+    "2025-01-13",
+    "Jan 13, 2025",
+    "January 13, 2025"
+   ]
+  ],
+  "source": "Bursa announcement EOS-10122024-00002 (document_id 12885)",
+  "document_id": 12885,
+  "raw": "13 Jan 2025 09:00 AM",
+  "duplicates": 1,
+  "id": 16
+ },
+ {
+  "category": "warrant_expiry",
+  "company": "HENGYUANC54: CW HENGYUAN REFINING COMPANY BERHAD (CIMB)",
+  "question": "When do the HENGYUANC54 call warrants over HENGYUAN REFINING COMPANY BERHAD expire?",
+  "answer": "30 Sep 2024 at 05:00 PM.",
+  "must": [
+   [
+    "2024-09-30",
+    "30 Sep 2024",
+    "30 Sept 2024",
+    "30 September 2024",
+    "30-09-2024",
+    "30.09.2024",
+    "30/09/2024",
+    "30/9/2024",
+    "30th September 2024",
+    "Sep 30, 2024",
+    "September 30, 2024"
+   ]
+  ],
+  "source": "Bursa announcement EOS-15082024-00014 (document_id 3354)",
+  "document_id": 3354,
+  "raw": "30 Sep 2024 05:00 PM",
+  "duplicates": 1,
+  "id": 17
+ },
+ {
+  "category": "warrant_expiry",
+  "company": "HENGYUANC55: CW HENGYUAN REFINING COMPANY BERHAD (MIBB)",
+  "question": "When do the HENGYUANC55 call warrants over HENGYUAN REFINING COMPANY BERHAD expire?",
+  "answer": "29 Nov 2024 at 09:00 AM.",
+  "must": [
+   [
+    "2024-11-29",
+    "29 Nov 2024",
+    "29 November 2024",
+    "29-11-2024",
+    "29.11.2024",
+    "29/11/2024",
+    "29th November 2024",
+    "Nov 29, 2024",
+    "November 29, 2024"
+   ]
+  ],
+  "source": "Bursa announcement EOS-29102024-00027 (document_id 3432)",
+  "document_id": 3432,
+  "raw": "29 Nov 2024 09:00 AM",
+  "duplicates": 1,
+  "id": 18
+ },
+ {
+  "category": "warrant_expiry",
+  "company": "MALAKOFC54: CW MALAKOFF CORPORATION BERHAD (RHB)",
+  "question": "When do the MALAKOFC54 call warrants over MALAKOFF CORPORATION BERHAD expire?",
+  "answer": "25 Sep 2024 at 09:00 AM.",
+  "must": [
+   [
+    "2024-09-25",
+    "25 Sep 2024",
+    "25 Sept 2024",
+    "25 September 2024",
+    "25-09-2024",
+    "25.09.2024",
+    "25/09/2024",
+    "25/9/2024",
+    "25th September 2024",
+    "Sep 25, 2024",
+    "September 25, 2024"
+   ]
+  ],
+  "source": "Bursa announcement EOS-19082024-00005 (document_id 45336)",
+  "document_id": 45336,
+  "raw": "25 Sep 2024 09:00 AM",
+  "duplicates": 1,
+  "id": 19
+ },
+ {
+  "category": "warrant_expiry",
+  "company": "MALAKOFC56: CW MALAKOFF CORPORATION BERHAD (AFFIN)",
+  "question": "When do the MALAKOFC56 call warrants over MALAKOFF CORPORATION BERHAD expire?",
+  "answer": "27 Jan 2025 at 05:00 PM.",
+  "must": [
+   [
+    "2025-01-27",
+    "27 Jan 2025",
+    "27 January 2025",
+    "27-01-2025",
+    "27.01.2025",
+    "27/01/2025",
+    "27/1/2025",
+    "27th January 2025",
+    "Jan 27, 2025",
+    "January 27, 2025"
+   ]
+  ],
+  "source": "Bursa announcement EOS-17122024-00006 (document_id 2779)",
+  "document_id": 2779,
+  "raw": "27 Jan 2025 05:00 PM",
+  "duplicates": 1,
+  "id": 20
+ },
+ {
+  "category": "warrant_expiry",
+  "company": "MALAKOFC70: CW MALAKOFF CORPORATION BERHAD (CIMB)",
+  "question": "When do the MALAKOFC70 call warrants over MALAKOFF CORPORATION BERHAD expire?",
+  "answer": "29 May 2026 at 05:00 PM.",
+  "must": [
+   [
+    "2026-05-29",
+    "29 May 2026",
+    "29-05-2026",
+    "29.05.2026",
+    "29/05/2026",
+    "29/5/2026",
+    "29th May 2026",
+    "May 29, 2026"
+   ]
+  ],
+  "source": "Bursa announcement EOS-14042026-00013 (document_id 7221)",
+  "document_id": 7221,
+  "raw": "29 May 2026 05:00 PM",
+  "duplicates": 1,
+  "id": 21
+ },
+ {
+  "category": "warrant_expiry",
+  "company": "MALAKOFC75: CW MALAKOFF CORPORATION BERHAD (AFFIN)",
+  "question": "When do the MALAKOFC75 call warrants over MALAKOFF CORPORATION BERHAD expire?",
+  "answer": "29 Sep 2026 at 05:00 PM.",
+  "must": [
+   [
+    "2026-09-29",
+    "29 Sep 2026",
+    "29 Sept 2026",
+    "29 September 2026",
+    "29-09-2026",
+    "29.09.2026",
+    "29/09/2026",
+    "29/9/2026",
+    "29th September 2026",
+    "Sep 29, 2026",
+    "September 29, 2026"
+   ]
+  ],
+  "source": "Bursa announcement EOS-18082026-00009 (document_id 11346)",
+  "document_id": 11346,
+  "raw": "29 Sep 2026 05:00 PM",
+  "duplicates": 1,
+  "id": 22
+ },
+ {
+  "category": "warrant_expiry",
+  "company": "RHBBANKC72: CW RHB BANK BERHAD (AFFIN)",
+  "question": "When do the RHBBANKC72 call warrants over RHB BANK BERHAD expire?",
+  "answer": "16 Jun 2026 at 05:00 PM.",
+  "must": [
+   [
+    "16 Jun 2026",
+    "16 June 2026",
+    "16-06-2026",
+    "16.06.2026",
+    "16/06/2026",
+    "16/6/2026",
+    "16th June 2026",
+    "2026-06-16",
+    "Jun 16, 2026",
+    "June 16, 2026"
+   ]
+  ],
+  "source": "Bursa announcement EOS-12052026-00010 (document_id 8350)",
+  "document_id": 8350,
+  "raw": "16 Jun 2026 05:00 PM",
+  "duplicates": 1,
+  "id": 23
+ },
+ {
+  "category": "warrant_expiry",
+  "company": "RHBBANKC74: CW RHB BANK BERHAD (MIBB)",
+  "question": "When do the RHBBANKC74 call warrants over RHB BANK BERHAD expire?",
+  "answer": "30 Sep 2026 at 09:00 AM.",
+  "must": [
+   [
+    "2026-09-30",
+    "30 Sep 2026",
+    "30 Sept 2026",
+    "30 September 2026",
+    "30-09-2026",
+    "30.09.2026",
+    "30/09/2026",
+    "30/9/2026",
+    "30th September 2026",
+    "Sep 30, 2026",
+    "September 30, 2026"
+   ]
+  ],
+  "source": "Bursa announcement EOS-24082026-00044 (document_id 12184)",
+  "document_id": 12184,
+  "raw": "30 Sep 2026 09:00 AM",
+  "duplicates": 1,
+  "id": 24
+ },
+ {
+  "category": "warrant_expiry",
+  "company": "SENERGYC43: CW SAPURA ENERGY BERHAD (KIBB)",
+  "question": "When do the SENERGYC43 call warrants over SAPURA ENERGY BERHAD expire?",
+  "answer": "24 Nov 2017 at 09:00 AM.",
+  "must": [
+   [
+    "2017-11-24",
+    "24 Nov 2017",
+    "24 November 2017",
+    "24-11-2017",
+    "24.11.2017",
+    "24/11/2017",
+    "24th November 2017",
+    "Nov 24, 2017",
+    "November 24, 2017"
+   ]
+  ],
+  "source": "Bursa announcement EOS-19102017-00009 (document_id 251)",
+  "document_id": 251,
+  "raw": "24 Nov 2017 09:00 AM",
+  "duplicates": 1,
+  "id": 25
+ },
+ {
+  "category": "general_meeting",
+  "company": "ASTRAMINA GROUP BERHAD",
+  "question": "On what date and at what time will the annual general meeting in the notice of meeting ASTRAMINA GROUP BERHAD announced on Bursa Malaysia on 27 Jul 2026 be held?",
+  "answer": "26 Aug 2026 at 03:00 PM.",
+  "must": [
+   [
+    "2026-08-26",
+    "26 Aug 2026",
+    "26 August 2026",
+    "26-08-2026",
+    "26.08.2026",
+    "26/08/2026",
+    "26/8/2026",
+    "26th August 2026",
+    "Aug 26, 2026",
+    "August 26, 2026"
+   ]
+  ],
+  "source": "Bursa announcement GMA-21072026-00002 (document_id 45561)",
+  "document_id": 45561,
+  "raw": "26 Aug 2026",
+  "duplicates": 1,
+  "id": 26
+ },
+ {
+  "category": "general_meeting",
+  "company": "FM GLOBAL LOGISTICS HOLDINGS BERHAD",
+  "question": "On what date and at what time will the annual general meeting in the notice of meeting FM GLOBAL LOGISTICS HOLDINGS BERHAD announced on Bursa Malaysia on 23 Oct 2026 be held?",
+  "answer": "24 Nov 2026 at 10:00 AM.",
+  "must": [
+   [
+    "2026-11-24",
+    "24 Nov 2026",
+    "24 November 2026",
+    "24-11-2026",
+    "24.11.2026",
+    "24/11/2026",
+    "24th November 2026",
+    "Nov 24, 2026",
+    "November 24, 2026"
+   ]
+  ],
+  "source": "Bursa announcement GMA-22102026-00017 (document_id 13791)",
+  "document_id": 13791,
+  "raw": "24 Nov 2026",
+  "duplicates": 1,
+  "id": 27
+ },
+ {
+  "category": "general_meeting",
+  "company": "ICAPITAL.BIZ BERHAD",
+  "question": "On what date and at what time will the annual general meeting in the notice of meeting ICAPITAL.BIZ BERHAD announced on Bursa Malaysia on 29 Oct 2026 be held?",
+  "answer": "28 Nov 2026 at 09:00 AM.",
+  "must": [
+   [
+    "2026-11-28",
+    "28 Nov 2026",
+    "28 November 2026",
+    "28-11-2026",
+    "28.11.2026",
+    "28/11/2026",
+    "28th November 2026",
+    "Nov 28, 2026",
+    "November 28, 2026"
+   ]
+  ],
+  "source": "Bursa announcement GMA-21102026-00002 (document_id 13911)",
+  "document_id": 13911,
+  "raw": "28 Nov 2026",
+  "duplicates": 1,
+  "id": 28
+ },
+ {
+  "category": "general_meeting",
+  "company": "PING EDGE TECHNOLOGY BERHAD",
+  "question": "On what date and at what time will the annual general meeting in the notice of meeting PING EDGE TECHNOLOGY BERHAD announced on Bursa Malaysia on 07 Jul 2026 be held?",
+  "answer": "30 Jul 2026 at 10:00 AM.",
+  "must": [
+   [
+    "2026-07-30",
+    "30 Jul 2026",
+    "30 July 2026",
+    "30-07-2026",
+    "30.07.2026",
+    "30/07/2026",
+    "30/7/2026",
+    "30th July 2026",
+    "Jul 30, 2026",
+    "July 30, 2026"
+   ]
+  ],
+  "source": "Bursa announcement GMA-07072026-00003 (document_id 10303)",
+  "document_id": 10303,
+  "raw": "30 Jul 2026",
+  "duplicates": 1,
+  "id": 29
+ },
+ {
+  "category": "general_meeting",
+  "company": "PTT SYNERGY GROUP BERHAD",
+  "question": "On what date and at what time will the annual general meeting in the notice of meeting PTT SYNERGY GROUP BERHAD announced on Bursa Malaysia on 26 Oct 2026 be held?",
+  "answer": "25 Nov 2026 at 10:00 AM.",
+  "must": [
+   [
+    "2026-11-25",
+    "25 Nov 2026",
+    "25 November 2026",
+    "25-11-2026",
+    "25.11.2026",
+    "25/11/2026",
+    "25th November 2026",
+    "Nov 25, 2026",
+    "November 25, 2026"
+   ]
+  ],
+  "source": "Bursa announcement GMA-26102026-00001 (document_id 13825)",
+  "document_id": 13825,
+  "raw": "25 Nov 2026",
+  "duplicates": 1,
+  "id": 30
+ },
+ {
+  "category": "general_meeting",
+  "company": "SANCY BERHAD",
+  "question": "On what date and at what time will the annual general meeting in the notice of meeting SANCY BERHAD announced on Bursa Malaysia on 28 Aug 2026 be held?",
+  "answer": "23 Sep 2026 at 10:00 AM.",
+  "must": [
+   [
+    "2026-09-23",
+    "23 Sep 2026",
+    "23 Sept 2026",
+    "23 September 2026",
+    "23-09-2026",
+    "23.09.2026",
+    "23/09/2026",
+    "23/9/2026",
+    "23rd September 2026",
+    "Sep 23, 2026",
+    "September 23, 2026"
+   ]
+  ],
+  "source": "Bursa announcement GMA-28082026-00009 (document_id 12402)",
+  "document_id": 12402,
+  "raw": "23 Sep 2026",
+  "duplicates": 1,
+  "id": 31
+ },
+ {
+  "category": "general_meeting",
+  "company": "SUNWAY BERHAD",
+  "question": "On what date and at what time will the extraordinary general meeting in the notice of meeting SUNWAY BERHAD announced on Bursa Malaysia on 21 Oct 2026 be held?",
+  "answer": "06 Nov 2026 at 03:30 PM.",
+  "must": [
+   [
+    "06 Nov 2026",
+    "06 November 2026",
+    "06-11-2026",
+    "06.11.2026",
+    "06/11/2026",
+    "2026-11-06",
+    "6 Nov 2026",
+    "6 November 2026",
+    "6/11/2026",
+    "6th November 2026",
+    "Nov 6, 2026",
+    "November 6, 2026"
+   ]
+  ],
+  "source": "Bursa announcement GMA-21102026-00010 (document_id 13737)",
+  "document_id": 13737,
+  "raw": "06 Nov 2026",
+  "duplicates": 1,
+  "id": 32
+ },
+ {
+  "category": "general_meeting",
+  "company": "CAPITAL A BERHAD",
+  "question": "On what date and at what time will the general meeting in the notice of meeting CAPITAL A BERHAD announced on Bursa Malaysia on 21 Oct 2026 be held?",
+  "answer": "13 Nov 2026 at 10:00 AM.",
+  "must": [
+   [
+    "13 Nov 2026",
+    "13 November 2026",
+    "13-11-2026",
+    "13.11.2026",
+    "13/11/2026",
+    "13th November 2026",
+    "2026-11-13",
+    "Nov 13, 2026",
+    "November 13, 2026"
+   ]
+  ],
+  "source": "Bursa announcement GMA-21102026-00009 (document_id 13734)",
+  "document_id": 13734,
+  "raw": "13 Nov 2026",
+  "duplicates": 1,
+  "id": 33
+ },
+ {
+  "category": "general_meeting",
+  "company": "ECA INTEGRATED SOLUTION BERHAD",
+  "question": "On what date and at what time will the general meeting in the notice of meeting ECA INTEGRATED SOLUTION BERHAD announced on Bursa Malaysia on 14 Aug 2026 be held?",
+  "answer": "20 Aug 2026 at 10:00 AM.",
+  "must": [
+   [
+    "20 Aug 2026",
+    "20 August 2026",
+    "20-08-2026",
+    "20.08.2026",
+    "20/08/2026",
+    "20/8/2026",
+    "2026-08-20",
+    "20th August 2026",
+    "Aug 20, 2026",
+    "August 20, 2026"
+   ]
+  ],
+  "source": "Bursa announcement GMA-14082026-00006 (document_id 11266)",
+  "document_id": 11266,
+  "raw": "20 Aug 2026",
+  "duplicates": 1,
+  "id": 34
+ },
+ {
+  "category": "general_meeting",
+  "company": "MTAG GROUP BERHAD",
+  "question": "On what date and at what time will the general meeting in the notice of meeting MTAG GROUP BERHAD announced on Bursa Malaysia on 28 Oct 2026 be held?",
+  "answer": "26 Nov 2026 at 10:00 AM.",
+  "must": [
+   [
+    "2026-11-26",
+    "26 Nov 2026",
+    "26 November 2026",
+    "26-11-2026",
+    "26.11.2026",
+    "26/11/2026",
+    "26th November 2026",
+    "Nov 26, 2026",
+    "November 26, 2026"
+   ]
+  ],
+  "source": "Bursa announcement GMA-26102026-00002 (document_id 13032)",
+  "document_id": 13032,
+  "raw": "26 Nov 2026",
+  "duplicates": 1,
+  "id": 35
+ },
+ {
+  "category": "general_meeting",
+  "company": "P.A. RESOURCES BERHAD",
+  "question": "On what date and at what time will the general meeting in the notice of meeting P.A. RESOURCES BERHAD announced on Bursa Malaysia on 03 Nov 2026 be held?",
+  "answer": "10 Dec 2026 at 10:00 AM.",
+  "must": [
+   [
+    "10 Dec 2026",
+    "10 December 2026",
+    "10-12-2026",
+    "10.12.2026",
+    "10/12/2026",
+    "10th December 2026",
+    "2026-12-10",
+    "Dec 10, 2026",
+    "December 10, 2026"
+   ]
+  ],
+  "source": "Bursa announcement GMA-02112026-000 (document_id 14125)",
+  "document_id": 14125,
+  "raw": "10 Dec 2026",
+  "duplicates": 1,
+  "id": 36
+ },
+ {
+  "category": "general_meeting",
+  "company": "SAMAIDEN GROUP BERHAD",
+  "question": "On what date and at what time will the general meeting in the notice of meeting SAMAIDEN GROUP BERHAD announced on Bursa Malaysia on 27 Oct 2026 be held?",
+  "answer": "26 Nov 2026 at 10:00 AM.",
+  "must": [
+   [
+    "2026-11-26",
+    "26 Nov 2026",
+    "26 November 2026",
+    "26-11-2026",
+    "26.11.2026",
+    "26/11/2026",
+    "26th November 2026",
+    "Nov 26, 2026",
+    "November 26, 2026"
+   ]
+  ],
+  "source": "Bursa announcement GMA-27102026-00018 (document_id 8984)",
+  "document_id": 8984,
+  "raw": "26 Nov 2026",
+  "duplicates": 1,
+  "id": 37
+ },
+ {
+  "category": "general_meeting",
+  "company": "SERSOL BERHAD",
+  "question": "On what date and at what time will the general meeting in the notice of meeting SERSOL BERHAD announced on Bursa Malaysia on 29 Oct 2026 be held?",
+  "answer": "27 Nov 2026 at 10:00 AM.",
+  "must": [
+   [
+    "2026-11-27",
+    "27 Nov 2026",
+    "27 November 2026",
+    "27-11-2026",
+    "27.11.2026",
+    "27/11/2026",
+    "27th November 2026",
+    "Nov 27, 2026",
+    "November 27, 2026"
+   ]
+  ],
+  "source": "Bursa announcement GMA-29102026-00032 (document_id 13906)",
+  "document_id": 13906,
+  "raw": "27 Nov 2026",
+  "duplicates": 1,
+  "id": 38
+ },
+ {
+  "category": "general_meeting",
+  "company": "SL INNOVATION CAPITAL BERHAD",
+  "question": "On what date and at what time will the general meeting in the notice of meeting SL INNOVATION CAPITAL BERHAD announced on Bursa Malaysia on 20 Oct 2026 be held?",
+  "answer": "12 Nov 2026 at 11:30 AM.",
+  "must": [
+   [
+    "12 Nov 2026",
+    "12 November 2026",
+    "12-11-2026",
+    "12.11.2026",
+    "12/11/2026",
+    "12th November 2026",
+    "2026-11-12",
+    "Nov 12, 2026",
+    "November 12, 2026"
+   ]
+  ],
+  "source": "Bursa announcement GMA-20102026-00001 (document_id 13696)",
+  "document_id": 13696,
+  "raw": "12 Nov 2026",
+  "duplicates": 1,
+  "id": 39
+ },
+ {
+  "category": "general_meeting",
+  "company": "VARIA BERHAD",
+  "question": "On what date and at what time will the general meeting in the notice of meeting VARIA BERHAD announced on Bursa Malaysia on 27 Oct 2026 be held?",
+  "answer": "26 Nov 2026 at 10:00 AM.",
+  "must": [
+   [
+    "2026-11-26",
+    "26 Nov 2026",
+    "26 November 2026",
+    "26-11-2026",
+    "26.11.2026",
+    "26/11/2026",
+    "26th November 2026",
+    "Nov 26, 2026",
+    "November 26, 2026"
+   ]
+  ],
+  "source": "Bursa announcement GMA-27102026-00035 (document_id 10868)",
+  "document_id": 10868,
+  "raw": "26 Nov 2026",
+  "duplicates": 1,
+  "id": 40
+ },
+ {
+  "category": "general_meeting",
+  "company": "YB VENTURES BERHAD",
+  "question": "On what date and at what time will the general meeting in the notice of meeting YB VENTURES BERHAD announced on Bursa Malaysia on 29 Oct 2026 be held?",
+  "answer": "30 Dec 2026 at 10:00 AM.",
+  "must": [
+   [
+    "2026-12-30",
+    "30 Dec 2026",
+    "30 December 2026",
+    "30-12-2026",
+    "30.12.2026",
+    "30/12/2026",
+    "30th December 2026",
+    "Dec 30, 2026",
+    "December 30, 2026"
+   ]
+  ],
+  "source": "Bursa announcement GMA-29102026-00006 (document_id 13896)",
+  "document_id": 13896,
+  "raw": "30 Dec 2026",
+  "duplicates": 1,
+  "id": 41
+ },
+ {
+  "category": "general_meeting",
+  "company": "ASM AUTOMATION GROUP BERHAD",
+  "question": "What is the record of depositors date for the annual general meeting in the notice of meeting ASM AUTOMATION GROUP BERHAD announced on Bursa Malaysia on 28 Jul 2026?",
+  "answer": "21 Aug 2026.",
+  "must": [
+   [
+    "2026-08-21",
+    "21 Aug 2026",
+    "21 August 2026",
+    "21-08-2026",
+    "21.08.2026",
+    "21/08/2026",
+    "21/8/2026",
+    "21st August 2026",
+    "Aug 21, 2026",
+    "August 21, 2026"
+   ]
+  ],
+  "source": "Bursa announcement GMA-22072026-00012 (document_id 10810)",
+  "document_id": 10810,
+  "raw": "21 Aug 2026",
+  "duplicates": 1,
+  "id": 42
+ },
+ {
+  "category": "general_meeting",
+  "company": "DYNAFRONT HOLDINGS BERHAD",
+  "question": "What is the record of depositors date for the annual general meeting in the notice of meeting DYNAFRONT HOLDINGS BERHAD announced on Bursa Malaysia on 23 Oct 2026?",
+  "answer": "10 Nov 2026.",
+  "must": [
+   [
+    "10 Nov 2026",
+    "10 November 2026",
+    "10-11-2026",
+    "10.11.2026",
+    "10/11/2026",
+    "10th November 2026",
+    "2026-11-10",
+    "Nov 10, 2026",
+    "November 10, 2026"
+   ]
+  ],
+  "source": "Bursa announcement GMA-23102026-00001 (document_id 13788)",
+  "document_id": 13788,
+  "raw": "10 Nov 2026",
+  "duplicates": 1,
+  "id": 43
+ },
+ {
+  "category": "general_meeting",
+  "company": "ICT ZONE ASIA BERHAD",
+  "question": "What is the record of depositors date for the annual general meeting in the notice of meeting ICT ZONE ASIA BERHAD announced on Bursa Malaysia on 27 May 2025?",
+  "answer": "07 Jul 2025.",
+  "must": [
+   [
+    "07 Jul 2025",
+    "07 July 2025",
+    "07-07-2025",
+    "07.07.2025",
+    "07/07/2025",
+    "2025-07-07",
+    "7 Jul 2025",
+    "7 July 2025",
+    "7/7/2025",
+    "7th July 2025",
+    "Jul 7, 2025",
+    "July 7, 2025"
+   ]
+  ],
+  "source": "Bursa announcement GMA-25052025-00002 (document_id 3809)",
+  "document_id": 3809,
+  "raw": "07 Jul 2025",
+  "duplicates": 1,
+  "id": 44
+ },
+ {
+  "category": "general_meeting",
+  "company": "INSAS BERHAD",
+  "question": "What is the record of depositors date for the annual general meeting in the notice of meeting INSAS BERHAD announced on Bursa Malaysia on 27 Oct 2026?",
+  "answer": "16 Nov 2026.",
+  "must": [
+   [
+    "16 Nov 2026",
+    "16 November 2026",
+    "16-11-2026",
+    "16.11.2026",
+    "16/11/2026",
+    "16th November 2026",
+    "2026-11-16",
+    "Nov 16, 2026",
+    "November 16, 2026"
+   ]
+  ],
+  "source": "Bursa announcement GMA-23102026-00022 (document_id 6981)",
+  "document_id": 6981,
+  "raw": "16 Nov 2026",
+  "duplicates": 1,
+  "id": 45
+ },
+ {
+  "category": "general_meeting",
+  "company": "MICROLINK SOLUTIONS BERHAD",
+  "question": "What is the record of depositors date for the annual general meeting in the notice of meeting MICROLINK SOLUTIONS BERHAD announced on Bursa Malaysia on 29 Oct 2026?",
+  "answer": "23 Nov 2026.",
+  "must": [
+   [
+    "2026-11-23",
+    "23 Nov 2026",
+    "23 November 2026",
+    "23-11-2026",
+    "23.11.2026",
+    "23/11/2026",
+    "23rd November 2026",
+    "Nov 23, 2026",
+    "November 23, 2026"
+   ]
+  ],
+  "source": "Bursa announcement GMA-29102026-00031 (document_id 13908)",
+  "document_id": 13908,
+  "raw": "23 Nov 2026",
+  "duplicates": 1,
+  "id": 46
+ },
+ {
+  "category": "general_meeting",
+  "company": "SAFETYWARE GROUP BERHAD",
+  "question": "What is the record of depositors date for the annual general meeting in the notice of meeting SAFETYWARE GROUP BERHAD announced on Bursa Malaysia on 22 May 2026?",
+  "answer": "18 Jun 2026.",
+  "must": [
+   [
+    "18 Jun 2026",
+    "18 June 2026",
+    "18-06-2026",
+    "18.06.2026",
+    "18/06/2026",
+    "18/6/2026",
+    "18th June 2026",
+    "2026-06-18",
+    "Jun 18, 2026",
+    "June 18, 2026"
+   ]
+  ],
+  "source": "Bursa announcement GMA-20052026-00010 (document_id 28353)",
+  "document_id": 28353,
+  "raw": "18 Jun 2026",
+  "duplicates": 1,
+  "id": 47
+ },
+ {
+  "category": "general_meeting",
+  "company": "WHITMAN HOLDINGS BERHAD",
+  "question": "What is the record of depositors date for the annual general meeting in the notice of meeting WHITMAN HOLDINGS BERHAD announced on Bursa Malaysia on 29 May 2026?",
+  "answer": "16 Jun 2026.",
+  "must": [
+   [
+    "16 Jun 2026",
+    "16 June 2026",
+    "16-06-2026",
+    "16.06.2026",
+    "16/06/2026",
+    "16/6/2026",
+    "16th June 2026",
+    "2026-06-16",
+    "Jun 16, 2026",
+    "June 16, 2026"
+   ]
+  ],
+  "source": "Bursa announcement GMA-29052026-00033 (document_id 9506)",
+  "document_id": 9506,
+  "raw": "16 Jun 2026",
+  "duplicates": 1,
+  "id": 48
+ },
+ {
+  "category": "general_meeting",
+  "company": "MAGNA PRIMA BERHAD",
+  "question": "What is the record of depositors date for the extraordinary general meeting in the notice of meeting MAGNA PRIMA BERHAD announced on Bursa Malaysia on 30 Oct 2026?",
+  "answer": "16 Nov 2026.",
+  "must": [
+   [
+    "16 Nov 2026",
+    "16 November 2026",
+    "16-11-2026",
+    "16.11.2026",
+    "16/11/2026",
+    "16th November 2026",
+    "2026-11-16",
+    "Nov 16, 2026",
+    "November 16, 2026"
+   ]
+  ],
+  "source": "Bursa announcement GMA-30102026-00002 (document_id 14020)",
+  "document_id": 14020,
+  "raw": "16 Nov 2026",
+  "duplicates": 1,
+  "id": 49
+ },
+ {
+  "category": "general_meeting",
+  "company": "FIBROMAT (M) BERHAD",
+  "question": "What is the record of depositors date for the general meeting in the notice of meeting FIBROMAT (M) BERHAD announced on Bursa Malaysia on 20 Mar 2025?",
+  "answer": "09 Apr 2025.",
+  "must": [
+   [
+    "09 Apr 2025",
+    "09 April 2025",
+    "09-04-2025",
+    "09.04.2025",
+    "09/04/2025",
+    "2025-04-09",
+    "9 Apr 2025",
+    "9 April 2025",
+    "9/4/2025",
+    "9th April 2025",
+    "Apr 9, 2025",
+    "April 9, 2025"
+   ]
+  ],
+  "source": "Bursa announcement GMA-20032025-00016 (document_id 3521)",
+  "document_id": 3521,
+  "raw": "09 Apr 2025",
+  "duplicates": 1,
+  "id": 50
+ },
+ {
+  "category": "general_meeting",
+  "company": "KOBAY TECHNOLOGY BERHAD",
+  "question": "What is the record of depositors date for the general meeting in the notice of meeting KOBAY TECHNOLOGY BERHAD announced on Bursa Malaysia on 29 Oct 2026?",
+  "answer": "20 Nov 2026.",
+  "must": [
+   [
+    "20 Nov 2026",
+    "20 November 2026",
+    "20-11-2026",
+    "20.11.2026",
+    "20/11/2026",
+    "2026-11-20",
+    "20th November 2026",
+    "Nov 20, 2026",
+    "November 20, 2026"
+   ]
+  ],
+  "source": "Bursa announcement GMA-14102026-00007 (document_id 37893)",
+  "document_id": 37893,
+  "raw": "20 Nov 2026",
+  "duplicates": 1,
+  "id": 51
+ },
+ {
+  "category": "general_meeting",
+  "company": "KUMPULAN JETSON BERHAD",
+  "question": "What is the record of depositors date for the general meeting in the notice of meeting KUMPULAN JETSON BERHAD announced on Bursa Malaysia on 29 Oct 2026?",
+  "answer": "01 Dec 2026.",
+  "must": [
+   [
+    "01 Dec 2026",
+    "01 December 2026",
+    "01-12-2026",
+    "01.12.2026",
+    "01/12/2026",
+    "1 Dec 2026",
+    "1 December 2026",
+    "1/12/2026",
+    "1st December 2026",
+    "2026-12-01",
+    "Dec 1, 2026",
+    "December 1, 2026"
+   ]
+  ],
+  "source": "Bursa announcement GMA-29 (document_id 13897)",
+  "document_id": 13897,
+  "raw": "01 Dec 2026",
+  "duplicates": 1,
+  "id": 52
+ },
+ {
+  "category": "general_meeting",
+  "company": "OB HOLDINGS BERHAD",
+  "question": "What is the record of depositors date for the general meeting in the notice of meeting OB HOLDINGS BERHAD announced on Bursa Malaysia on 29 Sep 2026?",
+  "answer": "12 Nov 2026.",
+  "must": [
+   [
+    "12 Nov 2026",
+    "12 November 2026",
+    "12-11-2026",
+    "12.11.2026",
+    "12/11/2026",
+    "12th November 2026",
+    "2026-11-12",
+    "Nov 12, 2026",
+    "November 12, 2026"
+   ]
+  ],
+  "source": "Bursa announcement GMA-29092026-00006 (document_id 13145)",
+  "document_id": 13145,
+  "raw": "12 Nov 2026",
+  "duplicates": 1,
+  "id": 53
+ },
+ {
+  "category": "general_meeting",
+  "company": "SERN KOU RESOURCES BERHAD",
+  "question": "What is the record of depositors date for the general meeting in the notice of meeting SERN KOU RESOURCES BERHAD announced on Bursa Malaysia on 21 Oct 2026?",
+  "answer": "12 Nov 2026.",
+  "must": [
+   [
+    "12 Nov 2026",
+    "12 November 2026",
+    "12-11-2026",
+    "12.11.2026",
+    "12/11/2026",
+    "12th November 2026",
+    "2026-11-12",
+    "Nov 12, 2026",
+    "November 12, 2026"
+   ]
+  ],
+  "source": "Bursa announcement GMA-21102026-00006 (document_id 13728)",
+  "document_id": 13728,
+  "raw": "12 Nov 2026",
+  "duplicates": 1,
+  "id": 54
+ },
+ {
+  "category": "general_meeting",
+  "company": "TURIYA BERHAD",
+  "question": "What is the record of depositors date for the general meeting in the notice of meeting TURIYA BERHAD announced on Bursa Malaysia on 29 Oct 2026?",
+  "answer": "20 Nov 2026.",
+  "must": [
+   [
+    "20 Nov 2026",
+    "20 November 2026",
+    "20-11-2026",
+    "20.11.2026",
+    "20/11/2026",
+    "2026-11-20",
+    "20th November 2026",
+    "Nov 20, 2026",
+    "November 20, 2026"
+   ]
+  ],
+  "source": "Bursa announcement GMA-29102026-00059 (document_id 13916)",
+  "document_id": 13916,
+  "raw": "20 Nov 2026",
+  "duplicates": 1,
+  "id": 55
+ },
+ {
+  "category": "etf_nav",
+  "company": "ABF Malaysia Bond Index Fund",
+  "question": "What NAV per unit did ABF Malaysia Bond Index Fund announce on Bursa Malaysia on 08 Sep 2026?",
+  "answer": "RM 1.1732 per unit.",
+  "must": [
+   [
+    "1.1732"
+   ]
+  ],
+  "source": "Bursa announcement GA1-08092026-00005 (document_id 38534)",
+  "document_id": 38534,
+  "raw": "1.1732",
+  "duplicates": 1,
+  "id": 56
+ },
+ {
+  "category": "etf_nav",
+  "company": "ABF Malaysia Bond Index Fund",
+  "question": "What NAV per unit did ABF Malaysia Bond Index Fund announce on Bursa Malaysia on 10 Sep 2026?",
+  "answer": "RM 1.1658 per unit.",
+  "must": [
+   [
+    "1.1658"
+   ]
+  ],
+  "source": "Bursa announcement GA1-10092026-00003 (document_id 12736)",
+  "document_id": 12736,
+  "raw": "1.1658",
+  "duplicates": 1,
+  "id": 57
+ },
+ {
+  "category": "etf_nav",
+  "company": "ABF Malaysia Bond Index Fund",
+  "question": "What NAV per unit did ABF Malaysia Bond Index Fund announce on Bursa Malaysia on 13 May 2026?",
+  "answer": "RM 1.2117 per unit.",
+  "must": [
+   [
+    "1.2117"
+   ]
+  ],
+  "source": "Bursa announcement GA1-13052026-00004 (document_id 8380)",
+  "document_id": 8380,
+  "raw": "1.2117",
+  "duplicates": 1,
+  "id": 58
+ },
+ {
+  "category": "etf_nav",
+  "company": "ABF Malaysia Bond Index Fund",
+  "question": "What NAV per unit did ABF Malaysia Bond Index Fund announce on Bursa Malaysia on 27 Feb 2026?",
+  "answer": "RM 1.2310 per unit.",
+  "must": [
+   [
+    "1.231",
+    "1.2310"
+   ]
+  ],
+  "source": "Bursa announcement GA1-27022026-00007 (document_id 5926)",
+  "document_id": 5926,
+  "raw": "1.2310",
+  "duplicates": 1,
+  "id": 59
+ },
+ {
+  "category": "etf_nav",
+  "company": "Kenanga KLCI Daily (-1x) Inverse ETF",
+  "question": "What NAV per unit did Kenanga KLCI Daily (-1x) Inverse ETF announce on Bursa Malaysia on 23 Jan 2026?",
+  "answer": "RM 1.5638 per unit.",
+  "must": [
+   [
+    "1.5638"
+   ]
+  ],
+  "source": "Bursa announcement GA1-23012026-00073 (document_id 38151)",
+  "document_id": 38151,
+  "raw": "1.5638",
+  "duplicates": 1,
+  "id": 60
+ },
+ {
+  "category": "etf_nav",
+  "company": "Kenanga KLCI Daily (-1x) Inverse ETF",
+  "question": "What NAV per unit did Kenanga KLCI Daily (-1x) Inverse ETF announce on Bursa Malaysia on 25 Sep 2026?",
+  "answer": "RM 1.5757 per unit.",
+  "must": [
+   [
+    "1.5757"
+   ]
+  ],
+  "source": "Bursa announcement GA1-25092026-00057 (document_id 45605)",
+  "document_id": 45605,
+  "raw": "1.5757",
+  "duplicates": 1,
+  "id": 61
+ },
+ {
+  "category": "etf_nav",
+  "company": "Kenanga KLCI Daily 2x Leveraged ETF",
+  "question": "What NAV per unit did Kenanga KLCI Daily 2x Leveraged ETF announce on Bursa Malaysia on 01 Apr 2026?",
+  "answer": "RM 2.6101 per unit.",
+  "must": [
+   [
+    "2.6101"
+   ]
+  ],
+  "source": "Bursa announcement GA1-01042026-00118 (document_id 6973)",
+  "document_id": 6973,
+  "raw": "2.6101",
+  "duplicates": 1,
+  "id": 62
+ },
+ {
+  "category": "etf_nav",
+  "company": "Kenanga KLCI Daily 2x Leveraged ETF",
+  "question": "What NAV per unit did Kenanga KLCI Daily 2x Leveraged ETF announce on Bursa Malaysia on 03 Apr 2026?",
+  "answer": "RM 2.5840 per unit.",
+  "must": [
+   [
+    "2.584",
+    "2.5840"
+   ]
+  ],
+  "source": "Bursa announcement GA1-03042026-00079 (document_id 7036)",
+  "document_id": 7036,
+  "raw": "2.5840",
+  "duplicates": 1,
+  "id": 63
+ },
+ {
+  "category": "etf_nav",
+  "company": "Kenanga KLCI Daily 2x Leveraged ETF",
+  "question": "What NAV per unit did Kenanga KLCI Daily 2x Leveraged ETF announce on Bursa Malaysia on 16 Feb 2026?",
+  "answer": "RM 2.6547 per unit.",
+  "must": [
+   [
+    "2.6547"
+   ]
+  ],
+  "source": "Bursa announcement GA1-16022026-00069 (document_id 18674)",
+  "document_id": 18674,
+  "raw": "2.6547",
+  "duplicates": 1,
+  "id": 64
+ },
+ {
+  "category": "etf_nav",
+  "company": "Kenanga KLCI Daily 2x Leveraged ETF",
+  "question": "What NAV per unit did Kenanga KLCI Daily 2x Leveraged ETF announce on Bursa Malaysia on 24 Jun 2026?",
+  "answer": "RM 2.5487 per unit.",
+  "must": [
+   [
+    "2.5487"
+   ]
+  ],
+  "source": "Bursa announcement GA1-24062026-00060 (document_id 10011)",
+  "document_id": 10011,
+  "raw": "2.5487",
+  "duplicates": 1,
+  "id": 65
+ },
+ {
+  "category": "etf_nav",
+  "company": "Kenanga KLCI Daily 2x Leveraged ETF",
+  "question": "What NAV per unit did Kenanga KLCI Daily 2x Leveraged ETF announce on Bursa Malaysia on 27 Oct 2026?",
+  "answer": "RM 2.3906 per unit.",
+  "must": [
+   [
+    "2.3906"
+   ]
+  ],
+  "source": "Bursa announcement GA1-27102026-00093 (document_id 10667)",
+  "document_id": 10667,
+  "raw": "2.3906",
+  "duplicates": 1,
+  "id": 66
+ },
+ {
+  "category": "etf_nav",
+  "company": "Kenanga KLCI Daily 2x Leveraged ETF",
+  "question": "What NAV per unit did Kenanga KLCI Daily 2x Leveraged ETF announce on Bursa Malaysia on 30 Oct 2026?",
+  "answer": "RM 2.4238 per unit.",
+  "must": [
+   [
+    "2.4238"
+   ]
+  ],
+  "source": "Bursa announcement GA1-30102026-00103 (document_id 38599)",
+  "document_id": 38599,
+  "raw": "2.4238",
+  "duplicates": 1,
+  "id": 67
+ },
+ {
+  "category": "etf_nav",
+  "company": "TRADEPLUS S&P NEW CHINA TRACKER-MYR",
+  "question": "What NAV per unit did TRADEPLUS S&P NEW CHINA TRACKER-MYR announce on Bursa Malaysia on 06 Mar 2026?",
+  "answer": "RM 4.7794 per unit.",
+  "must": [
+   [
+    "4.7794"
+   ]
+  ],
+  "source": "Bursa announcement GA1-06032026-00001 (document_id 6383)",
+  "document_id": 6383,
+  "raw": "4.7794",
+  "duplicates": 1,
+  "id": 68
+ },
+ {
+  "category": "etf_nav",
+  "company": "TRADEPLUS S&P NEW CHINA TRACKER-MYR",
+  "question": "What NAV per unit did TRADEPLUS S&P NEW CHINA TRACKER-MYR announce on Bursa Malaysia on 13 Apr 2026?",
+  "answer": "RM 4.9190 per unit.",
+  "must": [
+   [
+    "4.919",
+    "4.9190"
+   ]
+  ],
+  "source": "Bursa announcement GA1-13042026-00015 (document_id 6360)",
+  "document_id": 6360,
+  "raw": "4.9190",
+  "duplicates": 1,
+  "id": 69
+ },
+ {
+  "category": "etf_nav",
+  "company": "TRADEPLUS S&P NEW CHINA TRACKER-MYR",
+  "question": "What NAV per unit did TRADEPLUS S&P NEW CHINA TRACKER-MYR announce on Bursa Malaysia on 15 Jan 2026?",
+  "answer": "RM 5.7048 per unit.",
+  "must": [
+   [
+    "5.7048"
+   ]
+  ],
+  "source": "Bursa announcement GA1-15012026-00001 (document_id 4376)",
+  "document_id": 4376,
+  "raw": "5.7048",
+  "duplicates": 1,
+  "id": 70
+ },
+ {
+  "category": "etf_nav",
+  "company": "TRADEPLUS S&P NEW CHINA TRACKER-MYR",
+  "question": "What NAV per unit did TRADEPLUS S&P NEW CHINA TRACKER-MYR announce on Bursa Malaysia on 17 Jul 2026?",
+  "answer": "RM 4.6784 per unit.",
+  "must": [
+   [
+    "4.6784"
+   ]
+  ],
+  "source": "Bursa announcement GA1-17072026-00002 (document_id 10553)",
+  "document_id": 10553,
+  "raw": "4.6784",
+  "duplicates": 1,
+  "id": 71
+ },
+ {
+  "category": "etf_nav",
+  "company": "TRADEPLUS S&P NEW CHINA TRACKER-MYR",
+  "question": "What NAV per unit did TRADEPLUS S&P NEW CHINA TRACKER-MYR announce on Bursa Malaysia on 25 Mar 2026?",
+  "answer": "RM 4.8085 per unit.",
+  "must": [
+   [
+    "4.8085"
+   ]
+  ],
+  "source": "Bursa announcement GA1-25032026-00001 (document_id 6730)",
+  "document_id": 6730,
+  "raw": "4.8085",
+  "duplicates": 1,
+  "id": 72
+ },
+ {
+  "category": "etf_nav",
+  "company": "TRADEPLUS S&P NEW CHINA TRACKER-MYR",
+  "question": "What NAV per unit did TRADEPLUS S&P NEW CHINA TRACKER-MYR announce on Bursa Malaysia on 30 Mar 2026?",
+  "answer": "RM 4.8358 per unit.",
+  "must": [
+   [
+    "4.8358"
+   ]
+  ],
+  "source": "Bursa announcement GA1-29032026-00002 (document_id 6855)",
+  "document_id": 6855,
+  "raw": "4.8358",
+  "duplicates": 1,
+  "id": 73
+ },
+ {
+  "category": "etf_nav",
+  "company": "TRADEPLUS S&P NEW CHINA TRACKER-USD",
+  "question": "What NAV per unit did TRADEPLUS S&P NEW CHINA TRACKER-USD announce on Bursa Malaysia on 06 Oct 2026?",
+  "answer": "USD 1.0499 per unit.",
+  "must": [
+   [
+    "1.0499"
+   ]
+  ],
+  "source": "Bursa announcement GA1-06102026-00001 (document_id 13310)",
+  "document_id": 13310,
+  "raw": "1.0499",
+  "duplicates": 1,
+  "id": 74
+ },
+ {
+  "category": "etf_nav",
+  "company": "TRADEPLUS S&P NEW CHINA TRACKER-USD",
+  "question": "What NAV per unit did TRADEPLUS S&P NEW CHINA TRACKER-USD announce on Bursa Malaysia on 08 Oct 2026?",
+  "answer": "USD 1.0547 per unit.",
+  "must": [
+   [
+    "1.0547"
+   ]
+  ],
+  "source": "Bursa announcement GA1-08102026-00002 (document_id 13382)",
+  "document_id": 13382,
+  "raw": "1.0547",
+  "duplicates": 1,
+  "id": 75
+ },
+ {
+  "category": "etf_nav",
+  "company": "TRADEPLUS S&P NEW CHINA TRACKER-USD",
+  "question": "What NAV per unit did TRADEPLUS S&P NEW CHINA TRACKER-USD announce on Bursa Malaysia on 22 May 2026?",
+  "answer": "USD 1.1745 per unit.",
+  "must": [
+   [
+    "1.1745"
+   ]
+  ],
+  "source": "Bursa announcement GA1-22052026-00005 (document_id 8840)",
+  "document_id": 8840,
+  "raw": "1.1745",
+  "duplicates": 1,
+  "id": 76
+ },
+ {
+  "category": "etf_nav",
+  "company": "TRADEPLUS S&P NEW CHINA TRACKER-USD",
+  "question": "What NAV per unit did TRADEPLUS S&P NEW CHINA TRACKER-USD announce on Bursa Malaysia on 22 Oct 2026?",
+  "answer": "USD 1.0332 per unit.",
+  "must": [
+   [
+    "1.0332"
+   ]
+  ],
+  "source": "Bursa announcement GA1-22102026-00001 (document_id 13748)",
+  "document_id": 13748,
+  "raw": "1.0332",
+  "duplicates": 1,
+  "id": 77
+ },
+ {
+  "category": "etf_nav",
+  "company": "TRADEPLUS S&P NEW CHINA TRACKER-USD",
+  "question": "What NAV per unit did TRADEPLUS S&P NEW CHINA TRACKER-USD announce on Bursa Malaysia on 24 Jul 2026?",
+  "answer": "USD 1.1366 per unit.",
+  "must": [
+   [
+    "1.1366"
+   ]
+  ],
+  "source": "Bursa announcement GA1-24072026-00003 (document_id 10728)",
+  "document_id": 10728,
+  "raw": "1.1366",
+  "duplicates": 1,
+  "id": 78
+ },
+ {
+  "category": "etf_nav",
+  "company": "TRADEPLUS S&P NEW CHINA TRACKER-USD",
+  "question": "What NAV per unit did TRADEPLUS S&P NEW CHINA TRACKER-USD announce on Bursa Malaysia on 24 Mar 2026?",
+  "answer": "USD 1.2306 per unit.",
+  "must": [
+   [
+    "1.2306"
+   ]
+  ],
+  "source": "Bursa announcement GA1-20032026-00002 (document_id 6704)",
+  "document_id": 6704,
+  "raw": "1.2306",
+  "duplicates": 1,
+  "id": 79
+ },
+ {
+  "category": "etf_nav",
+  "company": "Tradeplus Shariah Gold Tracker",
+  "question": "What NAV per unit did Tradeplus Shariah Gold Tracker announce on Bursa Malaysia on 03 Apr 2026?",
+  "answer": "RM 5.6953 per unit.",
+  "must": [
+   [
+    "5.6953"
+   ]
+  ],
+  "source": "Bursa announcement GA1-03042026-00078 (document_id 7034)",
+  "document_id": 7034,
+  "raw": "5.6953",
+  "duplicates": 1,
+  "id": 80
+ },
+ {
+  "category": "etf_nav",
+  "company": "Tradeplus Shariah Gold Tracker",
+  "question": "What NAV per unit did Tradeplus Shariah Gold Tracker announce on Bursa Malaysia on 05 Mar 2026?",
+  "answer": "RM 6.2079 per unit.",
+  "must": [
+   [
+    "6.2079"
+   ]
+  ],
+  "source": "Bursa announcement GA1-05032026-00069 (document_id 23369)",
+  "document_id": 23369,
+  "raw": "6.2079",
+  "duplicates": 1,
+  "id": 81
+ },
+ {
+  "category": "etf_nav",
+  "company": "Tradeplus Shariah Gold Tracker",
+  "question": "What NAV per unit did Tradeplus Shariah Gold Tracker announce on Bursa Malaysia on 06 Nov 2026?",
+  "answer": "RM 5.0219 per unit.",
+  "must": [
+   [
+    "5.0219"
+   ]
+  ],
+  "source": "Bursa announcement GA1-06112026-00060 (document_id 14232)",
+  "document_id": 14232,
+  "raw": "5.0219",
+  "duplicates": 1,
+  "id": 82
+ },
+ {
+  "category": "etf_nav",
+  "company": "Tradeplus Shariah Gold Tracker",
+  "question": "What NAV per unit did Tradeplus Shariah Gold Tracker announce on Bursa Malaysia on 06 Oct 2026?",
+  "answer": "RM 5.1673 per unit.",
+  "must": [
+   [
+    "5.1673"
+   ]
+  ],
+  "source": "Bursa announcement GA1-06102026-00075 (document_id 13337)",
+  "document_id": 13337,
+  "raw": "5.1673",
+  "duplicates": 1,
+  "id": 83
+ },
+ {
+  "category": "etf_nav",
+  "company": "Tradeplus Shariah Gold Tracker",
+  "question": "What NAV per unit did Tradeplus Shariah Gold Tracker announce on Bursa Malaysia on 09 Jul 2026?",
+  "answer": "RM 5.1048 per unit.",
+  "must": [
+   [
+    "5.1048"
+   ]
+  ],
+  "source": "Bursa announcement GA1-11112025-00069 (document_id 10414)",
+  "document_id": 10414,
+  "raw": "5.1048",
+  "duplicates": 1,
+  "id": 84
+ },
+ {
+  "category": "etf_nav",
+  "company": "Tradeplus Shariah Gold Tracker",
+  "question": "What NAV per unit did Tradeplus Shariah Gold Tracker announce on Bursa Malaysia on 21 Jul 2026?",
+  "answer": "RM 5.0658 per unit.",
+  "must": [
+   [
+    "5.0658"
+   ]
+  ],
+  "source": "Bursa announcement GA1-21072026-00071 (document_id 10644)",
+  "document_id": 10644,
+  "raw": "5.0658",
+  "duplicates": 1,
+  "id": 85
+ },
+ {
+  "category": "stock_code",
+  "company": "ASTEEL GROUP BERHAD",
+  "question": "What is the Bursa Malaysia stock code of ASTEEL GROUP BERHAD?",
+  "answer": "7020.",
+  "must": [
+   [
+    "7020"
+   ]
+  ],
+  "source": "Bursa announcement documents table (document_id 3109)",
+  "document_id": 3109,
+  "raw": "7020",
+  "id": 86
+ },
+ {
+  "category": "stock_code",
+  "company": "AXTERIA GROUP BERHAD",
+  "question": "What is the Bursa Malaysia stock code of AXTERIA GROUP BERHAD?",
+  "answer": "7120.",
+  "must": [
+   [
+    "7120"
+   ]
+  ],
+  "source": "Bursa announcement documents table (document_id 2181)",
+  "document_id": 2181,
+  "raw": "7120",
+  "id": 87
+ },
+ {
+  "category": "stock_code",
+  "company": "BWYS GROUP BERHAD",
+  "question": "What is the Bursa Malaysia stock code of BWYS GROUP BERHAD?",
+  "answer": "0313.",
+  "must": [
+   [
+    "0313"
+   ]
+  ],
+  "source": "Bursa announcement documents table (document_id 5794)",
+  "document_id": 5794,
+  "raw": "0313",
+  "id": 88
+ },
+ {
+  "category": "stock_code",
+  "company": "GLOBETRONICS TECHNOLOGY BERHAD",
+  "question": "What is the Bursa Malaysia stock code of GLOBETRONICS TECHNOLOGY BERHAD?",
+  "answer": "7022.",
+  "must": [
+   [
+    "7022"
+   ]
+  ],
+  "source": "Bursa announcement documents table (document_id 6177)",
+  "document_id": 6177,
+  "raw": "7022",
+  "id": 89
+ },
+ {
+  "category": "stock_code",
+  "company": "HIL INDUSTRIES BERHAD",
+  "question": "What is the Bursa Malaysia stock code of HIL INDUSTRIES BERHAD?",
+  "answer": "8443.",
+  "must": [
+   [
+    "8443"
+   ]
+  ],
+  "source": "Bursa announcement documents table (document_id 5691)",
+  "document_id": 5691,
+  "raw": "8443",
+  "id": 90
+ },
+ {
+  "category": "stock_code",
+  "company": "HUBLINE BERHAD",
+  "question": "What is the Bursa Malaysia stock code of HUBLINE BERHAD?",
+  "answer": "7013.",
+  "must": [
+   [
+    "7013"
+   ]
+  ],
+  "source": "Bursa announcement documents table (document_id 4738)",
+  "document_id": 4738,
+  "raw": "7013",
+  "id": 91
+ },
+ {
+  "category": "stock_code",
+  "company": "KESM INDUSTRIES BERHAD",
+  "question": "What is the Bursa Malaysia stock code of KESM INDUSTRIES BERHAD?",
+  "answer": "9334.",
+  "must": [
+   [
+    "9334"
+   ]
+  ],
+  "source": "Bursa announcement documents table (document_id 255)",
+  "document_id": 255,
+  "raw": "9334",
+  "id": 92
+ },
+ {
+  "category": "stock_code",
+  "company": "KEYFIELD INTERNATIONAL BERHAD",
+  "question": "What is the Bursa Malaysia stock code of KEYFIELD INTERNATIONAL BERHAD?",
+  "answer": "5321.",
+  "must": [
+   [
+    "5321"
+   ]
+  ],
+  "source": "Bursa announcement documents table (document_id 3593)",
+  "document_id": 3593,
+  "raw": "5321",
+  "id": 93
+ },
+ {
+  "category": "stock_code",
+  "company": "KIMLUN CORPORATION BERHAD",
+  "question": "What is the Bursa Malaysia stock code of KIMLUN CORPORATION BERHAD?",
+  "answer": "5171.",
+  "must": [
+   [
+    "5171"
+   ]
+  ],
+  "source": "Bursa announcement documents table (document_id 5750)",
+  "document_id": 5750,
+  "raw": "5171",
+  "id": 94
+ },
+ {
+  "category": "stock_code",
+  "company": "LION INDUSTRIES CORPORATION BERHAD",
+  "question": "What is the Bursa Malaysia stock code of LION INDUSTRIES CORPORATION BERHAD?",
+  "answer": "4235.",
+  "must": [
+   [
+    "4235"
+   ]
+  ],
+  "source": "Bursa announcement documents table (document_id 253)",
+  "document_id": 253,
+  "raw": "4235",
+  "id": 95
+ },
+ {
+  "category": "stock_code",
+  "company": "LTKM BERHAD",
+  "question": "What is the Bursa Malaysia stock code of LTKM BERHAD?",
+  "answer": "7085.",
+  "must": [
+   [
+    "7085"
+   ]
+  ],
+  "source": "Bursa announcement documents table (document_id 3937)",
+  "document_id": 3937,
+  "raw": "7085",
+  "id": 96
+ },
+ {
+  "category": "stock_code",
+  "company": "MIKRO MSC BERHAD",
+  "question": "What is the Bursa Malaysia stock code of MIKRO MSC BERHAD?",
+  "answer": "0112.",
+  "must": [
+   [
+    "0112"
+   ]
+  ],
+  "source": "Bursa announcement documents table (document_id 6066)",
+  "document_id": 6066,
+  "raw": "0112",
+  "id": 97
+ },
+ {
+  "category": "stock_code",
+  "company": "NICHE CAPITAL EMAS HOLDINGS BERHAD",
+  "question": "What is the Bursa Malaysia stock code of NICHE CAPITAL EMAS HOLDINGS BERHAD?",
+  "answer": "7139.",
+  "must": [
+   [
+    "7139"
+   ]
+  ],
+  "source": "Bursa announcement documents table (document_id 8268)",
+  "document_id": 8268,
+  "raw": "7139",
+  "id": 98
+ },
+ {
+  "category": "stock_code",
+  "company": "PETRA ENERGY BERHAD",
+  "question": "What is the Bursa Malaysia stock code of PETRA ENERGY BERHAD?",
+  "answer": "5133.",
+  "must": [
+   [
+    "5133"
+   ]
+  ],
+  "source": "Bursa announcement documents table (document_id 4131)",
+  "document_id": 4131,
+  "raw": "5133",
+  "id": 99
+ },
+ {
+  "category": "stock_code",
+  "company": "REACH ENERGY BERHAD",
+  "question": "What is the Bursa Malaysia stock code of REACH ENERGY BERHAD?",
+  "answer": "5256.",
+  "must": [
+   [
+    "5256"
+   ]
+  ],
+  "source": "Bursa announcement documents table (document_id 312)",
+  "document_id": 312,
+  "raw": "5256",
+  "id": 100
+ },
+ {
+  "category": "stock_code",
+  "company": "RHONG KHEN INTERNATIONAL BERHAD",
+  "question": "What is the Bursa Malaysia stock code of RHONG KHEN INTERNATIONAL BERHAD?",
+  "answer": "7006.",
+  "must": [
+   [
+    "7006"
+   ]
+  ],
+  "source": "Bursa announcement documents table (document_id 2348)",
+  "document_id": 2348,
+  "raw": "7006",
+  "id": 101
+ },
+ {
+  "category": "stock_code",
+  "company": "S & F CAPITAL BERHAD",
+  "question": "What is the Bursa Malaysia stock code of S & F CAPITAL BERHAD?",
+  "answer": "8745.",
+  "must": [
+   [
+    "8745"
+   ]
+  ],
+  "source": "Bursa announcement documents table (document_id 2351)",
+  "document_id": 2351,
+  "raw": "8745",
+  "id": 102
+ },
+ {
+  "category": "stock_code",
+  "company": "SEREMBAN ENGINEERING BERHAD",
+  "question": "What is the Bursa Malaysia stock code of SEREMBAN ENGINEERING BERHAD?",
+  "answer": "5163.",
+  "must": [
+   [
+    "5163"
+   ]
+  ],
+  "source": "Bursa announcement documents table (document_id 5785)",
+  "document_id": 5785,
+  "raw": "5163",
+  "id": 103
+ },
+ {
+  "category": "stock_code",
+  "company": "TECHNODEX BHD",
+  "question": "What is the Bursa Malaysia stock code of TECHNODEX BHD?",
+  "answer": "0132.",
+  "must": [
+   [
+    "0132"
+   ]
+  ],
+  "source": "Bursa announcement documents table (document_id 919)",
+  "document_id": 919,
+  "raw": "0132",
+  "id": 104
+ },
+ {
+  "category": "stock_code",
+  "company": "UNISEM (M) BERHAD",
+  "question": "What is the Bursa Malaysia stock code of UNISEM (M) BERHAD?",
+  "answer": "5005.",
+  "must": [
+   [
+    "5005"
+   ]
+  ],
+  "source": "Bursa announcement documents table (document_id 538)",
+  "document_id": 538,
+  "raw": "5005",
+  "id": 105
+ },
+ {
+  "category": "stock_name",
+  "company": "BANK ISLAM MALAYSIA BERHAD",
+  "question": "What is the Bursa Malaysia stock short name of BANK ISLAM MALAYSIA BERHAD?",
+  "answer": "BIMB.",
+  "must": [
+   [
+    "BIMB"
+   ]
+  ],
+  "source": "Bursa announcement Announcement Info (document_id 7684)",
+  "document_id": 7684,
+  "raw": "BIMB",
+  "id": 106
+ },
+ {
+  "category": "stock_name",
+  "company": "BERJAYA PROPERTY BERHAD",
+  "question": "What is the Bursa Malaysia stock short name of BERJAYA PROPERTY BERHAD?",
+  "answer": "BPROP.",
+  "must": [
+   [
+    "BPROP"
+   ]
+  ],
+  "source": "Bursa announcement Announcement Info (document_id 28520)",
+  "document_id": 28520,
+  "raw": "BPROP",
+  "id": 107
+ },
+ {
+  "category": "stock_name",
+  "company": "CELCOMDIGI BERHAD",
+  "question": "What is the Bursa Malaysia stock short name of CELCOMDIGI BERHAD?",
+  "answer": "CDB.",
+  "must": [
+   [
+    "CDB"
+   ]
+  ],
+  "source": "Bursa announcement Announcement Info (document_id 3001)",
+  "document_id": 3001,
+  "raw": "CDB",
+  "id": 108
+ },
+ {
+  "category": "stock_name",
+  "company": "CREST BUILDER HOLDINGS BERHAD",
+  "question": "What is the Bursa Malaysia stock short name of CREST BUILDER HOLDINGS BERHAD?",
+  "answer": "CRESBLD.",
+  "must": [
+   [
+    "CRESBLD"
+   ]
+  ],
+  "source": "Bursa announcement Announcement Info (document_id 3052)",
+  "document_id": 3052,
+  "raw": "CRESBLD",
+  "id": 109
+ },
+ {
+  "category": "stock_name",
+  "company": "FARMIERA BERHAD",
+  "question": "What is the Bursa Malaysia stock short name of FARMIERA BERHAD?",
+  "answer": "FAMIERA.",
+  "must": [
+   [
+    "FAMIERA"
+   ]
+  ],
+  "source": "Bursa announcement Announcement Info (document_id 9898)",
+  "document_id": 9898,
+  "raw": "FAMIERA",
+  "id": 110
+ },
+ {
+  "category": "stock_name",
+  "company": "FRONTKEN CORPORATION BERHAD",
+  "question": "What is the Bursa Malaysia stock short name of FRONTKEN CORPORATION BERHAD?",
+  "answer": "FRONTKN.",
+  "must": [
+   [
+    "FRONTKN"
+   ]
+  ],
+  "source": "Bursa announcement Announcement Info (document_id 14221)",
+  "document_id": 14221,
+  "raw": "FRONTKN",
+  "id": 111
+ },
+ {
+  "category": "stock_name",
+  "company": "GREENYIELD BERHAD",
+  "question": "What is the Bursa Malaysia stock short name of GREENYIELD BERHAD?",
+  "answer": "GREENYB.",
+  "must": [
+   [
+    "GREENYB"
+   ]
+  ],
+  "source": "Bursa announcement Announcement Info (document_id 11750)",
+  "document_id": 11750,
+  "raw": "GREENYB",
+  "id": 112
+ },
+ {
+  "category": "stock_name",
+  "company": "HEXTAR CAPITAL BERHAD",
+  "question": "What is the Bursa Malaysia stock short name of HEXTAR CAPITAL BERHAD?",
+  "answer": "HEXCAP.",
+  "must": [
+   [
+    "HEXCAP"
+   ]
+  ],
+  "source": "Bursa announcement Announcement Info (document_id 9536)",
+  "document_id": 9536,
+  "raw": "HEXCAP",
+  "id": 113
+ },
+ {
+  "category": "stock_name",
+  "company": "HSS ENGINEERS BERHAD",
+  "question": "What is the Bursa Malaysia stock short name of HSS ENGINEERS BERHAD?",
+  "answer": "HSSEB.",
+  "must": [
+   [
+    "HSSEB"
+   ]
+  ],
+  "source": "Bursa announcement Announcement Info (document_id 38324)",
+  "document_id": 38324,
+  "raw": "HSSEB",
+  "id": 114
+ },
+ {
+  "category": "stock_name",
+  "company": "I-BERHAD",
+  "question": "What is the Bursa Malaysia stock short name of I-BERHAD?",
+  "answer": "IBHD.",
+  "must": [
+   [
+    "IBHD"
+   ]
+  ],
+  "source": "Bursa announcement Announcement Info (document_id 7047)",
+  "document_id": 7047,
+  "raw": "IBHD",
+  "id": 115
+ },
+ {
+  "category": "stock_name",
+  "company": "JATI TINGGI GROUP BERHAD",
+  "question": "What is the Bursa Malaysia stock short name of JATI TINGGI GROUP BERHAD?",
+  "answer": "JTGROUP.",
+  "must": [
+   [
+    "JTGROUP"
+   ]
+  ],
+  "source": "Bursa announcement Announcement Info (document_id 6359)",
+  "document_id": 6359,
+  "raw": "JTGROUP",
+  "id": 116
+ },
+ {
+  "category": "stock_name",
+  "company": "K.SENG SENG CORPORATION BERHAD",
+  "question": "What is the Bursa Malaysia stock short name of K.SENG SENG CORPORATION BERHAD?",
+  "answer": "KSSC.",
+  "must": [
+   [
+    "KSSC"
+   ]
+  ],
+  "source": "Bursa announcement Announcement Info (document_id 1188)",
+  "document_id": 1188,
+  "raw": "KSSC",
+  "id": 117
+ },
+ {
+  "category": "stock_name",
+  "company": "MAJUPERAK HOLDINGS BERHAD",
+  "question": "What is the Bursa Malaysia stock short name of MAJUPERAK HOLDINGS BERHAD?",
+  "answer": "MJPERAK.",
+  "must": [
+   [
+    "MJPERAK"
+   ]
+  ],
+  "source": "Bursa announcement Announcement Info (document_id 7894)",
+  "document_id": 7894,
+  "raw": "MJPERAK",
+  "id": 118
+ },
+ {
+  "category": "stock_name",
+  "company": "MALAYAN FLOUR MILLS BERHAD",
+  "question": "What is the Bursa Malaysia stock short name of MALAYAN FLOUR MILLS BERHAD?",
+  "answer": "MFLOUR.",
+  "must": [
+   [
+    "MFLOUR"
+   ]
+  ],
+  "source": "Bursa announcement Announcement Info (document_id 7312)",
+  "document_id": 7312,
+  "raw": "MFLOUR",
+  "id": 119
+ },
+ {
+  "category": "stock_name",
+  "company": "META BRIGHT GROUP BERHAD",
+  "question": "What is the Bursa Malaysia stock short name of META BRIGHT GROUP BERHAD?",
+  "answer": "MBRIGHT.",
+  "must": [
+   [
+    "MBRIGHT"
+   ]
+  ],
+  "source": "Bursa announcement Announcement Info (document_id 4198)",
+  "document_id": 4198,
+  "raw": "MBRIGHT",
+  "id": 120
+ },
+ {
+  "category": "stock_name",
+  "company": "NUENERGY HOLDINGS BERHAD",
+  "question": "What is the Bursa Malaysia stock short name of NUENERGY HOLDINGS BERHAD?",
+  "answer": "NHB.",
+  "must": [
+   [
+    "NHB"
+   ]
+  ],
+  "source": "Bursa announcement Announcement Info (document_id 9153)",
+  "document_id": 9153,
+  "raw": "NHB",
+  "id": 121
+ },
+ {
+  "category": "stock_name",
+  "company": "ONETECH SOLUTIONS HOLDINGS BERHAD",
+  "question": "What is the Bursa Malaysia stock short name of ONETECH SOLUTIONS HOLDINGS BERHAD?",
+  "answer": "1TECH.",
+  "must": [
+   [
+    "1TECH"
+   ]
+  ],
+  "source": "Bursa announcement Announcement Info (document_id 7678)",
+  "document_id": 7678,
+  "raw": "1TECH",
+  "id": 122
+ },
+ {
+  "category": "stock_name",
+  "company": "PANASONIC MANUFACTURING MALAYSIA BERHAD",
+  "question": "What is the Bursa Malaysia stock short name of PANASONIC MANUFACTURING MALAYSIA BERHAD?",
+  "answer": "PANAMY.",
+  "must": [
+   [
+    "PANAMY"
+   ]
+  ],
+  "source": "Bursa announcement Announcement Info (document_id 2765)",
+  "document_id": 2765,
+  "raw": "PANAMY",
+  "id": 123
+ },
+ {
+  "category": "stock_name",
+  "company": "PEGASUS HEIGHTS BERHAD",
+  "question": "What is the Bursa Malaysia stock short name of PEGASUS HEIGHTS BERHAD?",
+  "answer": "PHB.",
+  "must": [
+   [
+    "PHB"
+   ]
+  ],
+  "source": "Bursa announcement Announcement Info (document_id 11660)",
+  "document_id": 11660,
+  "raw": "PHB",
+  "id": 124
+ },
+ {
+  "category": "stock_name",
+  "company": "PETERLABS HOLDINGS BERHAD",
+  "question": "What is the Bursa Malaysia stock short name of PETERLABS HOLDINGS BERHAD?",
+  "answer": "PLABS.",
+  "must": [
+   [
+    "PLABS"
+   ]
+  ],
+  "source": "Bursa announcement Announcement Info (document_id 14046)",
+  "document_id": 14046,
+  "raw": "PLABS",
+  "id": 125
+ },
+ {
+  "category": "stock_name",
+  "company": "PINEHILL PACIFIC BERHAD",
+  "question": "What is the Bursa Malaysia stock short name of PINEHILL PACIFIC BERHAD?",
+  "answer": "PINEPAC.",
+  "must": [
+   [
+    "PINEPAC"
+   ]
+  ],
+  "source": "Bursa announcement Announcement Info (document_id 5379)",
+  "document_id": 5379,
+  "raw": "PINEPAC",
+  "id": 126
+ },
+ {
+  "category": "stock_name",
+  "company": "PLASTRADE TECHNOLOGY BERHAD",
+  "question": "What is the Bursa Malaysia stock short name of PLASTRADE TECHNOLOGY BERHAD?",
+  "answer": "PTB.",
+  "must": [
+   [
+    "PTB"
+   ]
+  ],
+  "source": "Bursa announcement Announcement Info (document_id 1150)",
+  "document_id": 1150,
+  "raw": "PTB",
+  "id": 127
+ },
+ {
+  "category": "stock_name",
+  "company": "PROLEXUS BERHAD",
+  "question": "What is the Bursa Malaysia stock short name of PROLEXUS BERHAD?",
+  "answer": "PRLEXUS.",
+  "must": [
+   [
+    "PRLEXUS"
+   ]
+  ],
+  "source": "Bursa announcement Announcement Info (document_id 947)",
+  "document_id": 947,
+  "raw": "PRLEXUS",
+  "id": 128
+ },
+ {
+  "category": "stock_name",
+  "company": "RAY GO SOLAR HOLDINGS BERHAD",
+  "question": "What is the Bursa Malaysia stock short name of RAY GO SOLAR HOLDINGS BERHAD?",
+  "answer": "RGS.",
+  "must": [
+   [
+    "RGS"
+   ]
+  ],
+  "source": "Bursa announcement Announcement Info (document_id 5749)",
+  "document_id": 5749,
+  "raw": "RGS",
+  "id": 129
+ },
+ {
+  "category": "stock_name",
+  "company": "SAND NISKO CAPITAL BERHAD",
+  "question": "What is the Bursa Malaysia stock short name of SAND NISKO CAPITAL BERHAD?",
+  "answer": "SNC.",
+  "must": [
+   [
+    "SNC"
+   ]
+  ],
+  "source": "Bursa announcement Announcement Info (document_id 1679)",
+  "document_id": 1679,
+  "raw": "SNC",
+  "id": 130
+ },
+ {
+  "category": "stock_name",
+  "company": "SCIENTEX PACKAGING (AYER KEROH) BERHAD",
+  "question": "What is the Bursa Malaysia stock short name of SCIENTEX PACKAGING (AYER KEROH) BERHAD?",
+  "answer": "SCIPACK.",
+  "must": [
+   [
+    "SCIPACK"
+   ]
+  ],
+  "source": "Bursa announcement Announcement Info (document_id 3498)",
+  "document_id": 3498,
+  "raw": "SCIPACK",
+  "id": 131
+ },
+ {
+  "category": "stock_name",
+  "company": "SUNWAY CONSTRUCTION GROUP BERHAD",
+  "question": "What is the Bursa Malaysia stock short name of SUNWAY CONSTRUCTION GROUP BERHAD?",
+  "answer": "SUNCON.",
+  "must": [
+   [
+    "SUNCON"
+   ]
+  ],
+  "source": "Bursa announcement Announcement Info (document_id 11047)",
+  "document_id": 11047,
+  "raw": "SUNCON",
+  "id": 132
+ },
+ {
+  "category": "stock_name",
+  "company": "SYMPHONY LIFE BERHAD",
+  "question": "What is the Bursa Malaysia stock short name of SYMPHONY LIFE BERHAD?",
+  "answer": "SYMLIFE.",
+  "must": [
+   [
+    "SYMLIFE"
+   ]
+  ],
+  "source": "Bursa announcement Announcement Info (document_id 45368)",
+  "document_id": 45368,
+  "raw": "SYMLIFE",
+  "id": 133
+ },
+ {
+  "category": "stock_name",
+  "company": "TUJU SETIA BERHAD",
+  "question": "What is the Bursa Malaysia stock short name of TUJU SETIA BERHAD?",
+  "answer": "TJSETIA.",
+  "must": [
+   [
+    "TJSETIA"
+   ]
+  ],
+  "source": "Bursa announcement Announcement Info (document_id 7227)",
+  "document_id": 7227,
+  "raw": "TJSETIA",
+  "id": 134
+ },
+ {
+  "category": "stock_name",
+  "company": "UNITED MALACCA BERHAD",
+  "question": "What is the Bursa Malaysia stock short name of UNITED MALACCA BERHAD?",
+  "answer": "UMCCA.",
+  "must": [
+   [
+    "UMCCA"
+   ]
+  ],
+  "source": "Bursa announcement Announcement Info (document_id 1754)",
+  "document_id": 1754,
+  "raw": "UMCCA",
+  "id": 135
+ },
+ {
+  "category": "annual_report_date",
+  "company": "AMWAY (MALAYSIA) HOLDINGS BERHAD",
+  "question": "On what date did AMWAY (MALAYSIA) HOLDINGS BERHAD announce the submission of its annual report for the financial year ended 31 Dec 2018 to Bursa Malaysia?",
+  "answer": "29 Apr 2019 (Bursa reference DCS-23042019-00037).",
+  "must": [
+   [
+    "2019-04-29",
+    "29 Apr 2019",
+    "29 April 2019",
+    "29-04-2019",
+    "29.04.2019",
+    "29/04/2019",
+    "29/4/2019",
+    "29th April 2019",
+    "Apr 29, 2019",
+    "April 29, 2019"
+   ]
+  ],
+  "source": "Bursa announcement DCS-23042019-00037 (document_id 562)",
+  "document_id": 562,
+  "raw": "29 Apr 2019",
+  "duplicates": 1,
+  "id": 136
+ },
+ {
+  "category": "annual_report_date",
+  "company": "ASTRAL ASIA BERHAD",
+  "question": "On what date did ASTRAL ASIA BERHAD announce the submission of its annual report for the financial year ended 31 Dec 2014 to Bursa Malaysia?",
+  "answer": "25 May 2015 (Bursa reference DCS-22052015-00029).",
+  "must": [
+   [
+    "2015-05-25",
+    "25 May 2015",
+    "25-05-2015",
+    "25.05.2015",
+    "25/05/2015",
+    "25/5/2015",
+    "25th May 2015",
+    "May 25, 2015"
+   ]
+  ],
+  "source": "Bursa announcement DCS-22052015-00029 (document_id 142)",
+  "document_id": 142,
+  "raw": "25 May 2015",
+  "duplicates": 1,
+  "id": 137
+ },
+ {
+  "category": "annual_report_date",
+  "company": "AWC BERHAD",
+  "question": "On what date did AWC BERHAD announce the submission of its annual report for the financial year ended 30 Jun 2024 to Bursa Malaysia?",
+  "answer": "30 Oct 2024 (Bursa reference DCS-29102024-00034).",
+  "must": [
+   [
+    "2024-10-30",
+    "30 Oct 2024",
+    "30 October 2024",
+    "30-10-2024",
+    "30.10.2024",
+    "30/10/2024",
+    "30th October 2024",
+    "Oct 30, 2024",
+    "October 30, 2024"
+   ]
+  ],
+  "source": "Bursa announcement DCS-29102024-00034 (document_id 3441)",
+  "document_id": 3441,
+  "raw": "30 Oct 2024",
+  "duplicates": 1,
+  "id": 138
+ },
+ {
+  "category": "annual_report_date",
+  "company": "BERMAZ AUTO BERHAD",
+  "question": "On what date did BERMAZ AUTO BERHAD announce the submission of its annual report for the financial year ended 30 Apr 2022 to Bursa Malaysia?",
+  "answer": "30 Aug 2022 (Bursa reference DCS-26082022-00018).",
+  "must": [
+   [
+    "2022-08-30",
+    "30 Aug 2022",
+    "30 August 2022",
+    "30-08-2022",
+    "30.08.2022",
+    "30/08/2022",
+    "30/8/2022",
+    "30th August 2022",
+    "Aug 30, 2022",
+    "August 30, 2022"
+   ]
+  ],
+  "source": "Bursa announcement DCS-26082022-00018 (document_id 2290)",
+  "document_id": 2290,
+  "raw": "30 Aug 2022",
+  "duplicates": 1,
+  "id": 139
+ },
+ {
+  "category": "annual_report_date",
+  "company": "CAREPLUS GROUP BERHAD",
+  "question": "On what date did CAREPLUS GROUP BERHAD announce the submission of its annual report for the financial year ended 30 Jun 2024 to Bursa Malaysia?",
+  "answer": "30 Oct 2024 (Bursa reference DCS-30102024-00132).",
+  "must": [
+   [
+    "2024-10-30",
+    "30 Oct 2024",
+    "30 October 2024",
+    "30-10-2024",
+    "30.10.2024",
+    "30/10/2024",
+    "30th October 2024",
+    "Oct 30, 2024",
+    "October 30, 2024"
+   ]
+  ],
+  "source": "Bursa announcement DCS-30102024-00132 (document_id 3480)",
+  "document_id": 3480,
+  "raw": "30 Oct 2024",
+  "duplicates": 1,
+  "id": 140
+ },
+ {
+  "category": "annual_report_date",
+  "company": "CB INDUSTRIAL PRODUCT HOLDING BERHAD",
+  "question": "On what date did CB INDUSTRIAL PRODUCT HOLDING BERHAD announce the submission of its annual report for the financial year ended 31 Dec 2022 to Bursa Malaysia?",
+  "answer": "28 Apr 2023 (Bursa reference DCS-26042023-00138).",
+  "must": [
+   [
+    "2023-04-28",
+    "28 Apr 2023",
+    "28 April 2023",
+    "28-04-2023",
+    "28.04.2023",
+    "28/04/2023",
+    "28/4/2023",
+    "28th April 2023",
+    "Apr 28, 2023",
+    "April 28, 2023"
+   ]
+  ],
+  "source": "Bursa announcement DCS-26042023-00138 (document_id 2682)",
+  "document_id": 2682,
+  "raw": "28 Apr 2023",
+  "duplicates": 1,
+  "id": 141
+ },
+ {
+  "category": "annual_report_date",
+  "company": "CJ CENTURY LOGISTICS HOLDINGS BERHAD",
+  "question": "On what date did CJ CENTURY LOGISTICS HOLDINGS BERHAD announce the submission of its annual report for the financial year ended 31 Dec 2019 to Bursa Malaysia?",
+  "answer": "31 Mar 2020 (Bursa reference DCS-16032020-00009).",
+  "must": [
+   [
+    "2020-03-31",
+    "31 Mar 2020",
+    "31 March 2020",
+    "31-03-2020",
+    "31.03.2020",
+    "31/03/2020",
+    "31/3/2020",
+    "31st March 2020",
+    "Mar 31, 2020",
+    "March 31, 2020"
+   ]
+  ],
+  "source": "Bursa announcement DCS-16032020-00009 (document_id 996)",
+  "document_id": 996,
+  "raw": "31 Mar 2020",
+  "duplicates": 1,
+  "id": 142
+ },
+ {
+  "category": "annual_report_date",
+  "company": "DUOPHARMA BIOTECH BERHAD",
+  "question": "On what date did DUOPHARMA BIOTECH BERHAD announce the submission of its annual report for the financial year ended 31 Dec 2023 to Bursa Malaysia?",
+  "answer": "26 Apr 2024 (Bursa reference DCS-17042024-00031).",
+  "must": [
+   [
+    "2024-04-26",
+    "26 Apr 2024",
+    "26 April 2024",
+    "26-04-2024",
+    "26.04.2024",
+    "26/04/2024",
+    "26/4/2024",
+    "26th April 2024",
+    "Apr 26, 2024",
+    "April 26, 2024"
+   ]
+  ],
+  "source": "Bursa announcement DCS-17042024-00031 (document_id 3065)",
+  "document_id": 3065,
+  "raw": "26 Apr 2024",
+  "duplicates": 1,
+  "id": 143
+ },
+ {
+  "category": "annual_report_date",
+  "company": "EA HOLDINGS BERHAD",
+  "question": "On what date did EA HOLDINGS BERHAD announce the submission of its annual report for the financial year ended 30 Sep 2021 to Bursa Malaysia?",
+  "answer": "28 Jan 2022 (Bursa reference DCS-28012022-00006).",
+  "must": [
+   [
+    "2022-01-28",
+    "28 Jan 2022",
+    "28 January 2022",
+    "28-01-2022",
+    "28.01.2022",
+    "28/01/2022",
+    "28/1/2022",
+    "28th January 2022",
+    "Jan 28, 2022",
+    "January 28, 2022"
+   ]
+  ],
+  "source": "Bursa announcement DCS-28012022-00006 (document_id 1949)",
+  "document_id": 1949,
+  "raw": "28 Jan 2022",
+  "duplicates": 1,
+  "id": 144
+ },
+ {
+  "category": "annual_report_date",
+  "company": "EUROSPAN HOLDINGS BERHAD",
+  "question": "On what date did EUROSPAN HOLDINGS BERHAD announce the submission of its annual report for the financial year ended 31 May 2024 to Bursa Malaysia?",
+  "answer": "30 Sep 2024 (Bursa reference DCS-04092024-00010).",
+  "must": [
+   [
+    "2024-09-30",
+    "30 Sep 2024",
+    "30 Sept 2024",
+    "30 September 2024",
+    "30-09-2024",
+    "30.09.2024",
+    "30/09/2024",
+    "30/9/2024",
+    "30th September 2024",
+    "Sep 30, 2024",
+    "September 30, 2024"
+   ]
+  ],
+  "source": "Bursa announcement DCS-04092024-00010 (document_id 3385)",
+  "document_id": 3385,
+  "raw": "30 Sep 2024",
+  "duplicates": 1,
+  "id": 145
+ },
+ {
+  "category": "annual_report_date",
+  "company": "GAGASAN NADI CERGAS BERHAD",
+  "question": "On what date did GAGASAN NADI CERGAS BERHAD announce the submission of its annual report for the financial year ended 31 Dec 2020 to Bursa Malaysia?",
+  "answer": "31 May 2021 (Bursa reference DCS-24052021-00055).",
+  "must": [
+   [
+    "2021-05-31",
+    "31 May 2021",
+    "31-05-2021",
+    "31.05.2021",
+    "31/05/2021",
+    "31/5/2021",
+    "31st May 2021",
+    "May 31, 2021"
+   ]
+  ],
+  "source": "Bursa announcement DCS-24052021-00055 (document_id 1681)",
+  "document_id": 1681,
+  "raw": "31 May 2021",
+  "duplicates": 1,
+  "id": 146
+ },
+ {
+  "category": "annual_report_date",
+  "company": "HAP SENG CONSOLIDATED BERHAD",
+  "question": "On what date did HAP SENG CONSOLIDATED BERHAD announce the submission of its annual report for the financial year ended 31 Dec 2023 to Bursa Malaysia?",
+  "answer": "30 Apr 2024 (Bursa reference DCS-30042024-00128).",
+  "must": [
+   [
+    "2024-04-30",
+    "30 Apr 2024",
+    "30 April 2024",
+    "30-04-2024",
+    "30.04.2024",
+    "30/04/2024",
+    "30/4/2024",
+    "30th April 2024",
+    "Apr 30, 2024",
+    "April 30, 2024"
+   ]
+  ],
+  "source": "Bursa announcement DCS-30042024-00128 (document_id 3152)",
+  "document_id": 3152,
+  "raw": "30 Apr 2024",
+  "duplicates": 1,
+  "id": 147
+ },
+ {
+  "category": "annual_report_date",
+  "company": "HEINEKEN MALAYSIA BERHAD",
+  "question": "On what date did HEINEKEN MALAYSIA BERHAD announce the submission of its annual report for the financial year ended 31 Dec 2023 to Bursa Malaysia?",
+  "answer": "16 Apr 2024 (Bursa reference DCS-04042024-00028).",
+  "must": [
+   [
+    "16 Apr 2024",
+    "16 April 2024",
+    "16-04-2024",
+    "16.04.2024",
+    "16/04/2024",
+    "16/4/2024",
+    "16th April 2024",
+    "2024-04-16",
+    "Apr 16, 2024",
+    "April 16, 2024"
+   ]
+  ],
+  "source": "Bursa announcement DCS-04042024-00028 (document_id 3003)",
+  "document_id": 3003,
+  "raw": "16 Apr 2024",
+  "duplicates": 1,
+  "id": 148
+ },
+ {
+  "category": "annual_report_date",
+  "company": "HONG LEONG INDUSTRIES BERHAD",
+  "question": "On what date did HONG LEONG INDUSTRIES BERHAD announce the submission of its annual report for the financial year ended 30 Jun 2026 to Bursa Malaysia?",
+  "answer": "05 Oct 2026 (Bursa reference DCS-05102026-00014).",
+  "must": [
+   [
+    "05 Oct 2026",
+    "05 October 2026",
+    "05-10-2026",
+    "05.10.2026",
+    "05/10/2026",
+    "2026-10-05",
+    "5 Oct 2026",
+    "5 October 2026",
+    "5/10/2026",
+    "5th October 2026",
+    "Oct 5, 2026",
+    "October 5, 2026"
+   ]
+  ],
+  "source": "Bursa announcement DCS-05102026-00014 (document_id 36454)",
+  "document_id": 36454,
+  "raw": "05 Oct 2026",
+  "duplicates": 1,
+  "id": 149
+ },
+ {
+  "category": "annual_report_date",
+  "company": "HUA YANG BERHAD",
+  "question": "On what date did HUA YANG BERHAD announce the submission of its annual report for the financial year ended 31 Mar 2025 to Bursa Malaysia?",
+  "answer": "29 Jul 2025 (Bursa reference DCS-25072025-00018).",
+  "must": [
+   [
+    "2025-07-29",
+    "29 Jul 2025",
+    "29 July 2025",
+    "29-07-2025",
+    "29.07.2025",
+    "29/07/2025",
+    "29/7/2025",
+    "29th July 2025",
+    "Jul 29, 2025",
+    "July 29, 2025"
+   ]
+  ],
+  "source": "Bursa announcement DCS-25072025-00018 (document_id 3858)",
+  "document_id": 3858,
+  "raw": "29 Jul 2025",
+  "duplicates": 1,
+  "id": 150
+ },
+ {
+  "category": "annual_report_date",
+  "company": "ICON OFFSHORE BERHAD",
+  "question": "On what date did ICON OFFSHORE BERHAD announce the submission of its annual report for the financial year ended 31 Dec 2023 to Bursa Malaysia?",
+  "answer": "30 Apr 2024 (Bursa reference DCS-30042024-00301).",
+  "must": [
+   [
+    "2024-04-30",
+    "30 Apr 2024",
+    "30 April 2024",
+    "30-04-2024",
+    "30.04.2024",
+    "30/04/2024",
+    "30/4/2024",
+    "30th April 2024",
+    "Apr 30, 2024",
+    "April 30, 2024"
+   ]
+  ],
+  "source": "Bursa announcement DCS-30042024-00301 (document_id 3228)",
+  "document_id": 3228,
+  "raw": "30 Apr 2024",
+  "duplicates": 1,
+  "id": 151
+ },
+ {
+  "category": "annual_report_date",
+  "company": "KECK SENG (MALAYSIA) BERHAD",
+  "question": "On what date did KECK SENG (MALAYSIA) BERHAD announce the submission of its annual report for the financial year ended 31 Dec 2025 to Bursa Malaysia?",
+  "answer": "30 Apr 2026 (Bursa reference DCS-28042026-00203).",
+  "must": [
+   [
+    "2026-04-30",
+    "30 Apr 2026",
+    "30 April 2026",
+    "30-04-2026",
+    "30.04.2026",
+    "30/04/2026",
+    "30/4/2026",
+    "30th April 2026",
+    "Apr 30, 2026",
+    "April 30, 2026"
+   ]
+  ],
+  "source": "Bursa announcement DCS-28042026-00203 (document_id 7867)",
+  "document_id": 7867,
+  "raw": "30 Apr 2026",
+  "duplicates": 1,
+  "id": 152
+ },
+ {
+  "category": "annual_report_date",
+  "company": "KPS CONSORTIUM BERHAD",
+  "question": "On what date did KPS CONSORTIUM BERHAD announce the submission of its annual report for the financial year ended 31 Dec 2021 to Bursa Malaysia?",
+  "answer": "29 Apr 2022 (Bursa reference DCS-27042022-00066).",
+  "must": [
+   [
+    "2022-04-29",
+    "29 Apr 2022",
+    "29 April 2022",
+    "29-04-2022",
+    "29.04.2022",
+    "29/04/2022",
+    "29/4/2022",
+    "29th April 2022",
+    "Apr 29, 2022",
+    "April 29, 2022"
+   ]
+  ],
+  "source": "Bursa announcement DCS-27042022-00066 (document_id 2110)",
+  "document_id": 2110,
+  "raw": "29 Apr 2022",
+  "duplicates": 1,
+  "id": 153
+ },
+ {
+  "category": "annual_report_date",
+  "company": "MAG HOLDINGS BERHAD",
+  "question": "On what date did MAG HOLDINGS BERHAD announce the submission of its annual report for the financial year ended 30 Jun 2023 to Bursa Malaysia?",
+  "answer": "31 Oct 2023 (Bursa reference DCS-31102023-00058).",
+  "must": [
+   [
+    "2023-10-31",
+    "31 Oct 2023",
+    "31 October 2023",
+    "31-10-2023",
+    "31.10.2023",
+    "31/10/2023",
+    "31st October 2023",
+    "Oct 31, 2023",
+    "October 31, 2023"
+   ]
+  ],
+  "source": "Bursa announcement DCS-31102023-00058 (document_id 2909)",
+  "document_id": 2909,
+  "raw": "31 Oct 2023",
+  "duplicates": 1,
+  "id": 154
+ },
+ {
+  "category": "annual_report_date",
+  "company": "MINETECH RESOURCES BERHAD",
+  "question": "On what date did MINETECH RESOURCES BERHAD announce the submission of its annual report for the financial year ended 31 Mar 2021 to Bursa Malaysia?",
+  "answer": "30 Aug 2021 (Bursa reference DCS-30082021-00008).",
+  "must": [
+   [
+    "2021-08-30",
+    "30 Aug 2021",
+    "30 August 2021",
+    "30-08-2021",
+    "30.08.2021",
+    "30/08/2021",
+    "30/8/2021",
+    "30th August 2021",
+    "Aug 30, 2021",
+    "August 30, 2021"
+   ]
+  ],
+  "source": "Bursa announcement DCS-30082021-00008 (document_id 1792)",
+  "document_id": 1792,
+  "raw": "30 Aug 2021",
+  "duplicates": 1,
+  "id": 155
+ },
+ {
+  "category": "annual_report_date",
+  "company": "MULPHA INTERNATIONAL BERHAD",
+  "question": "On what date did MULPHA INTERNATIONAL BERHAD announce the submission of its annual report for the financial year ended 31 Dec 2024 to Bursa Malaysia?",
+  "answer": "30 Apr 2025 (Bursa reference DCS-30042025-00195).",
+  "must": [
+   [
+    "2025-04-30",
+    "30 Apr 2025",
+    "30 April 2025",
+    "30-04-2025",
+    "30.04.2025",
+    "30/04/2025",
+    "30/4/2025",
+    "30th April 2025",
+    "Apr 30, 2025",
+    "April 30, 2025"
+   ]
+  ],
+  "source": "Bursa announcement DCS-30042025-00195 (document_id 3725)",
+  "document_id": 3725,
+  "raw": "30 Apr 2025",
+  "duplicates": 1,
+  "id": 156
+ },
+ {
+  "category": "annual_report_date",
+  "company": "MY E.G. SERVICES BERHAD",
+  "question": "On what date did MY E.G. SERVICES BERHAD announce the submission of its annual report for the financial year ended 31 Dec 2022 to Bursa Malaysia?",
+  "answer": "28 Apr 2023 (Bursa reference DCS-26042023-00158).",
+  "must": [
+   [
+    "2023-04-28",
+    "28 Apr 2023",
+    "28 April 2023",
+    "28-04-2023",
+    "28.04.2023",
+    "28/04/2023",
+    "28/4/2023",
+    "28th April 2023",
+    "Apr 28, 2023",
+    "April 28, 2023"
+   ]
+  ],
+  "source": "Bursa announcement DCS-26042023-00158 (document_id 2668)",
+  "document_id": 2668,
+  "raw": "28 Apr 2023",
+  "duplicates": 1,
+  "id": 157
+ },
+ {
+  "category": "annual_report_date",
+  "company": "OLYMPIA INDUSTRIES BERHAD",
+  "question": "On what date did OLYMPIA INDUSTRIES BERHAD announce the submission of its annual report for the financial year ended 31 Dec 2018 to Bursa Malaysia?",
+  "answer": "30 Apr 2019 (Bursa reference DCS-30042019-00130).",
+  "must": [
+   [
+    "2019-04-30",
+    "30 Apr 2019",
+    "30 April 2019",
+    "30-04-2019",
+    "30.04.2019",
+    "30/04/2019",
+    "30/4/2019",
+    "30th April 2019",
+    "Apr 30, 2019",
+    "April 30, 2019"
+   ]
+  ],
+  "source": "Bursa announcement DCS-30042019-00130 (document_id 658)",
+  "document_id": 658,
+  "raw": "30 Apr 2019",
+  "duplicates": 1,
+  "id": 158
+ },
+ {
+  "category": "annual_report_date",
+  "company": "PANPAGES BERHAD",
+  "question": "On what date did PANPAGES BERHAD announce the submission of its annual report for the financial year ended 31 Dec 2016 to Bursa Malaysia?",
+  "answer": "28 Apr 2017 (Bursa reference DCS-27042017-00174).",
+  "must": [
+   [
+    "2017-04-28",
+    "28 Apr 2017",
+    "28 April 2017",
+    "28-04-2017",
+    "28.04.2017",
+    "28/04/2017",
+    "28/4/2017",
+    "28th April 2017",
+    "Apr 28, 2017",
+    "April 28, 2017"
+   ]
+  ],
+  "source": "Bursa announcement DCS-27042017-00174 (document_id 216)",
+  "document_id": 216,
+  "raw": "28 Apr 2017",
+  "duplicates": 1,
+  "id": 159
+ },
+ {
+  "category": "annual_report_date",
+  "company": "PARAGON UNION BERHAD",
+  "question": "On what date did PARAGON UNION BERHAD announce the submission of its annual report for the financial year ended 31 Dec 2022 to Bursa Malaysia?",
+  "answer": "28 Apr 2023 (Bursa reference DCS-28042023-00039).",
+  "must": [
+   [
+    "2023-04-28",
+    "28 Apr 2023",
+    "28 April 2023",
+    "28-04-2023",
+    "28.04.2023",
+    "28/04/2023",
+    "28/4/2023",
+    "28th April 2023",
+    "Apr 28, 2023",
+    "April 28, 2023"
+   ]
+  ],
+  "source": "Bursa announcement DCS-28042023-00039 (document_id 2632)",
+  "document_id": 2632,
+  "raw": "28 Apr 2023",
+  "duplicates": 1,
+  "id": 160
+ },
+ {
+  "category": "annual_report_date",
+  "company": "PECCA GROUP BERHAD",
+  "question": "On what date did PECCA GROUP BERHAD announce the submission of its annual report for the financial year ended 30 Jun 2025 to Bursa Malaysia?",
+  "answer": "22 Oct 2025 (Bursa reference DCS-22102025-00020).",
+  "must": [
+   [
+    "2025-10-22",
+    "22 Oct 2025",
+    "22 October 2025",
+    "22-10-2025",
+    "22.10.2025",
+    "22/10/2025",
+    "22nd October 2025",
+    "Oct 22, 2025",
+    "October 22, 2025"
+   ]
+  ],
+  "source": "Bursa announcement DCS-22102025-00020 (document_id 3965)",
+  "document_id": 3965,
+  "raw": "22 Oct 2025",
+  "duplicates": 1,
+  "id": 161
+ },
+ {
+  "category": "annual_report_date",
+  "company": "PERAK CORPORATION BERHAD",
+  "question": "On what date did PERAK CORPORATION BERHAD announce the submission of its annual report for the financial year ended 31 Dec 2023 to Bursa Malaysia?",
+  "answer": "30 Apr 2024 (Bursa reference DCS-29042024-00168).",
+  "must": [
+   [
+    "2024-04-30",
+    "30 Apr 2024",
+    "30 April 2024",
+    "30-04-2024",
+    "30.04.2024",
+    "30/04/2024",
+    "30/4/2024",
+    "30th April 2024",
+    "Apr 30, 2024",
+    "April 30, 2024"
+   ]
+  ],
+  "source": "Bursa announcement DCS-29042024-00168 (document_id 3232)",
+  "document_id": 3232,
+  "raw": "30 Apr 2024",
+  "duplicates": 1,
+  "id": 162
+ },
+ {
+  "category": "annual_report_date",
+  "company": "PMB TECHNOLOGY BERHAD",
+  "question": "On what date did PMB TECHNOLOGY BERHAD announce the submission of its annual report for the financial year ended 31 Dec 2025 to Bursa Malaysia?",
+  "answer": "29 Apr 2026 (Bursa reference DCS-27042026-00079).",
+  "must": [
+   [
+    "2026-04-29",
+    "29 Apr 2026",
+    "29 April 2026",
+    "29-04-2026",
+    "29.04.2026",
+    "29/04/2026",
+    "29/4/2026",
+    "29th April 2026",
+    "Apr 29, 2026",
+    "April 29, 2026"
+   ]
+  ],
+  "source": "Bursa announcement DCS-27042026-00079 (document_id 7748)",
+  "document_id": 7748,
+  "raw": "29 Apr 2026",
+  "duplicates": 1,
+  "id": 163
+ },
+ {
+  "category": "annual_report_date",
+  "company": "RANHILL UTILITIES BERHAD",
+  "question": "On what date did RANHILL UTILITIES BERHAD announce the submission of its annual report for the financial year ended 30 Jun 2026 to Bursa Malaysia?",
+  "answer": "29 Oct 2026 (Bursa reference DCS-23102026-00067).",
+  "must": [
+   [
+    "2026-10-29",
+    "29 Oct 2026",
+    "29 October 2026",
+    "29-10-2026",
+    "29.10.2026",
+    "29/10/2026",
+    "29th October 2026",
+    "Oct 29, 2026",
+    "October 29, 2026"
+   ]
+  ],
+  "source": "Bursa announcement DCS-23102026-00067 (document_id 13591)",
+  "document_id": 13591,
+  "raw": "29 Oct 2026",
+  "duplicates": 1,
+  "id": 164
+ },
+ {
+  "category": "annual_report_date",
+  "company": "REXIT BERHAD",
+  "question": "On what date did REXIT BERHAD announce the submission of its annual report for the financial year ended 30 Jun 2018 to Bursa Malaysia?",
+  "answer": "29 Oct 2018 (Bursa reference DCS-26102018-00005).",
+  "must": [
+   [
+    "2018-10-29",
+    "29 Oct 2018",
+    "29 October 2018",
+    "29-10-2018",
+    "29.10.2018",
+    "29/10/2018",
+    "29th October 2018",
+    "Oct 29, 2018",
+    "October 29, 2018"
+   ]
+  ],
+  "source": "Bursa announcement DCS-26102018-00005 (document_id 407)",
+  "document_id": 407,
+  "raw": "29 Oct 2018",
+  "duplicates": 1,
+  "id": 165
+ },
+ {
+  "category": "annual_report_date",
+  "company": "RIVERTREE STF SYNERGIES BERHAD",
+  "question": "On what date did RIVERTREE STF SYNERGIES BERHAD announce the submission of its annual report for the financial year ended 30 Jun 2026 to Bursa Malaysia?",
+  "answer": "30 Oct 2026 (Bursa reference DCS-19102026-00014).",
+  "must": [
+   [
+    "2026-10-30",
+    "30 Oct 2026",
+    "30 October 2026",
+    "30-10-2026",
+    "30.10.2026",
+    "30/10/2026",
+    "30th October 2026",
+    "Oct 30, 2026",
+    "October 30, 2026"
+   ]
+  ],
+  "source": "Bursa announcement DCS-19102026-00014 (document_id 14023)",
+  "document_id": 14023,
+  "raw": "30 Oct 2026",
+  "duplicates": 1,
+  "id": 166
+ },
+ {
+  "category": "annual_report_date",
+  "company": "SANICHI TECHNOLOGY BERHAD",
+  "question": "On what date did SANICHI TECHNOLOGY BERHAD announce the submission of its annual report for the financial year ended 31 Mar 2024 to Bursa Malaysia?",
+  "answer": "31 Jul 2024 (Bursa reference DCS-31072024-00105).",
+  "must": [
+   [
+    "2024-07-31",
+    "31 Jul 2024",
+    "31 July 2024",
+    "31-07-2024",
+    "31.07.2024",
+    "31/07/2024",
+    "31/7/2024",
+    "31st July 2024",
+    "Jul 31, 2024",
+    "July 31, 2024"
+   ]
+  ],
+  "source": "Bursa announcement DCS-31072024-00105 (document_id 3348)",
+  "document_id": 3348,
+  "raw": "31 Jul 2024",
+  "duplicates": 1,
+  "id": 167
+ },
+ {
+  "category": "annual_report_date",
+  "company": "SILVER RIDGE HOLDINGS BHD",
+  "question": "On what date did SILVER RIDGE HOLDINGS BHD announce the submission of its annual report for the financial year ended 30 Jun 2025 to Bursa Malaysia?",
+  "answer": "31 Oct 2025 (Bursa reference DCS-27102025-00009).",
+  "must": [
+   [
+    "2025-10-31",
+    "31 Oct 2025",
+    "31 October 2025",
+    "31-10-2025",
+    "31.10.2025",
+    "31/10/2025",
+    "31st October 2025",
+    "Oct 31, 2025",
+    "October 31, 2025"
+   ]
+  ],
+  "source": "Bursa announcement DCS-27102025-00009 (document_id 4070)",
+  "document_id": 4070,
+  "raw": "31 Oct 2025",
+  "duplicates": 1,
+  "id": 168
+ },
+ {
+  "category": "annual_report_date",
+  "company": "SIME DARBY PROPERTY BERHAD",
+  "question": "On what date did SIME DARBY PROPERTY BERHAD announce the submission of its annual report for the financial year ended 31 Dec 2021 to Bursa Malaysia?",
+  "answer": "25 Apr 2022 (Bursa reference DCS-25042022-00001).",
+  "must": [
+   [
+    "2022-04-25",
+    "25 Apr 2022",
+    "25 April 2022",
+    "25-04-2022",
+    "25.04.2022",
+    "25/04/2022",
+    "25/4/2022",
+    "25th April 2022",
+    "Apr 25, 2022",
+    "April 25, 2022"
+   ]
+  ],
+  "source": "Bursa announcement DCS-25042022-00001 (document_id 2016)",
+  "document_id": 2016,
+  "raw": "25 Apr 2022",
+  "duplicates": 1,
+  "id": 169
+ },
+ {
+  "category": "annual_report_date",
+  "company": "STELLA HOLDINGS BERHAD",
+  "question": "On what date did STELLA HOLDINGS BERHAD announce the submission of its annual report for the financial year ended 31 Mar 2020 to Bursa Malaysia?",
+  "answer": "26 Aug 2020 (Bursa reference DCS-21082020-00023).",
+  "must": [
+   [
+    "2020-08-26",
+    "26 Aug 2020",
+    "26 August 2020",
+    "26-08-2020",
+    "26.08.2020",
+    "26/08/2020",
+    "26/8/2020",
+    "26th August 2020",
+    "Aug 26, 2020",
+    "August 26, 2020"
+   ]
+  ],
+  "source": "Bursa announcement DCS-21082020-00023 (document_id 1269)",
+  "document_id": 1269,
+  "raw": "26 Aug 2020",
+  "duplicates": 1,
+  "id": 170
+ },
+ {
+  "category": "annual_report_date",
+  "company": "SUNSURIA BERHAD",
+  "question": "On what date did SUNSURIA BERHAD announce the submission of its annual report for the financial year ended 30 Sep 2025 to Bursa Malaysia?",
+  "answer": "26 Jan 2026 (Bursa reference DCS-26012026-00007).",
+  "must": [
+   [
+    "2026-01-26",
+    "26 Jan 2026",
+    "26 January 2026",
+    "26-01-2026",
+    "26.01.2026",
+    "26/01/2026",
+    "26/1/2026",
+    "26th January 2026",
+    "Jan 26, 2026",
+    "January 26, 2026"
+   ]
+  ],
+  "source": "Bursa announcement DCS-26012026-00007 (document_id 4578)",
+  "document_id": 4578,
+  "raw": "26 Jan 2026",
+  "duplicates": 1,
+  "id": 171
+ },
+ {
+  "category": "annual_report_date",
+  "company": "SUPREME CONSOLIDATED RESOURCES BHD",
+  "question": "On what date did SUPREME CONSOLIDATED RESOURCES BHD announce the submission of its annual report for the financial year ended 30 Sep 2025 to Bursa Malaysia?",
+  "answer": "16 Jan 2026 (Bursa reference DCS-16012026-00010).",
+  "must": [
+   [
+    "16 Jan 2026",
+    "16 January 2026",
+    "16-01-2026",
+    "16.01.2026",
+    "16/01/2026",
+    "16/1/2026",
+    "16th January 2026",
+    "2026-01-16",
+    "Jan 16, 2026",
+    "January 16, 2026"
+   ]
+  ],
+  "source": "Bursa announcement DCS-16012026-00010 (document_id 4412)",
+  "document_id": 4412,
+  "raw": "16 Jan 2026",
+  "duplicates": 1,
+  "id": 172
+ },
+ {
+  "category": "annual_report_date",
+  "company": "SYCAL VENTURES BERHAD",
+  "question": "On what date did SYCAL VENTURES BERHAD announce the submission of its annual report for the financial year ended 30 Jun 2026 to Bursa Malaysia?",
+  "answer": "31 Oct 2026 (Bursa reference DCS-31102026-00002).",
+  "must": [
+   [
+    "2026-10-31",
+    "31 Oct 2026",
+    "31 October 2026",
+    "31-10-2026",
+    "31.10.2026",
+    "31/10/2026",
+    "31st October 2026",
+    "Oct 31, 2026",
+    "October 31, 2026"
+   ]
+  ],
+  "source": "Bursa announcement DCS-31102026-00002 (document_id 14080)",
+  "document_id": 14080,
+  "raw": "31 Oct 2026",
+  "duplicates": 1,
+  "id": 173
+ },
+ {
+  "category": "annual_report_date",
+  "company": "TECHBOND GROUP BERHAD",
+  "question": "On what date did TECHBOND GROUP BERHAD announce the submission of its annual report for the financial year ended 30 Jun 2019 to Bursa Malaysia?",
+  "answer": "30 Oct 2019 (Bursa reference DCS-29102019-00019).",
+  "must": [
+   [
+    "2019-10-30",
+    "30 Oct 2019",
+    "30 October 2019",
+    "30-10-2019",
+    "30.10.2019",
+    "30/10/2019",
+    "30th October 2019",
+    "Oct 30, 2019",
+    "October 30, 2019"
+   ]
+  ],
+  "source": "Bursa announcement DCS-29102019-00019 (document_id 899)",
+  "document_id": 899,
+  "raw": "30 Oct 2019",
+  "duplicates": 1,
+  "id": 174
+ },
+ {
+  "category": "annual_report_date",
+  "company": "TELADAN SETIA GROUP BERHAD",
+  "question": "On what date did TELADAN SETIA GROUP BERHAD announce the submission of its annual report for the financial year ended 31 Dec 2021 to Bursa Malaysia?",
+  "answer": "21 Apr 2022 (Bursa reference DCS-20042022-00071).",
+  "must": [
+   [
+    "2022-04-21",
+    "21 Apr 2022",
+    "21 April 2022",
+    "21-04-2022",
+    "21.04.2022",
+    "21/04/2022",
+    "21/4/2022",
+    "21st April 2022",
+    "Apr 21, 2022",
+    "April 21, 2022"
+   ]
+  ],
+  "source": "Bursa announcement DCS-20042022-00071 (document_id 2007)",
+  "document_id": 2007,
+  "raw": "21 Apr 2022",
+  "duplicates": 1,
+  "id": 175
+ },
+ {
+  "category": "annual_report_date",
+  "company": "TFP SOLUTIONS BERHAD",
+  "question": "On what date did TFP SOLUTIONS BERHAD announce the submission of its annual report for the financial year ended 30 Jun 2025 to Bursa Malaysia?",
+  "answer": "31 Oct 2025 (Bursa reference DCS-31102025-00105).",
+  "must": [
+   [
+    "2025-10-31",
+    "31 Oct 2025",
+    "31 October 2025",
+    "31-10-2025",
+    "31.10.2025",
+    "31/10/2025",
+    "31st October 2025",
+    "Oct 31, 2025",
+    "October 31, 2025"
+   ]
+  ],
+  "source": "Bursa announcement DCS-31102025-00105 (document_id 4068)",
+  "document_id": 4068,
+  "raw": "31 Oct 2025",
+  "duplicates": 1,
+  "id": 176
+ },
+ {
+  "category": "annual_report_date",
+  "company": "UCHI TECHNOLOGIES BERHAD",
+  "question": "On what date did UCHI TECHNOLOGIES BERHAD announce the submission of its annual report for the financial year ended 31 Dec 2020 to Bursa Malaysia?",
+  "answer": "21 Apr 2021 (Bursa reference DCS-13042021-00007).",
+  "must": [
+   [
+    "2021-04-21",
+    "21 Apr 2021",
+    "21 April 2021",
+    "21-04-2021",
+    "21.04.2021",
+    "21/04/2021",
+    "21/4/2021",
+    "21st April 2021",
+    "Apr 21, 2021",
+    "April 21, 2021"
+   ]
+  ],
+  "source": "Bursa announcement DCS-13042021-00007 (document_id 1510)",
+  "document_id": 1510,
+  "raw": "21 Apr 2021",
+  "duplicates": 1,
+  "id": 177
+ },
+ {
+  "category": "annual_report_date",
+  "company": "UEM EDGENTA BERHAD",
+  "question": "On what date did UEM EDGENTA BERHAD announce the submission of its annual report for the financial year ended 31 Dec 2023 to Bursa Malaysia?",
+  "answer": "30 Apr 2024 (Bursa reference DCS-26042024-00106).",
+  "must": [
+   [
+    "2024-04-30",
+    "30 Apr 2024",
+    "30 April 2024",
+    "30-04-2024",
+    "30.04.2024",
+    "30/04/2024",
+    "30/4/2024",
+    "30th April 2024",
+    "Apr 30, 2024",
+    "April 30, 2024"
+   ]
+  ],
+  "source": "Bursa announcement DCS-26042024-00106 (document_id 3154)",
+  "document_id": 3154,
+  "raw": "30 Apr 2024",
+  "duplicates": 1,
+  "id": 178
+ },
+ {
+  "category": "annual_report_date",
+  "company": "VIZIONE HOLDINGS BERHAD",
+  "question": "On what date did VIZIONE HOLDINGS BERHAD announce the submission of its annual report for the financial year ended 30 Nov 2021 to Bursa Malaysia?",
+  "answer": "31 Mar 2022 (Bursa reference DCS-31032022-00024).",
+  "must": [
+   [
+    "2022-03-31",
+    "31 Mar 2022",
+    "31 March 2022",
+    "31-03-2022",
+    "31.03.2022",
+    "31/03/2022",
+    "31/3/2022",
+    "31st March 2022",
+    "Mar 31, 2022",
+    "March 31, 2022"
+   ]
+  ],
+  "source": "Bursa announcement DCS-31032022-00024 (document_id 1985)",
+  "document_id": 1985,
+  "raw": "31 Mar 2022",
+  "duplicates": 1,
+  "id": 179
+ },
+ {
+  "category": "annual_report_date",
+  "company": "XIDELANG HOLDINGS LTD",
+  "question": "On what date did XIDELANG HOLDINGS LTD announce the submission of its annual report for the financial year ended 31 Dec 2018 to Bursa Malaysia?",
+  "answer": "30 Apr 2019 (Bursa reference DCS-30042019-00119).",
+  "must": [
+   [
+    "2019-04-30",
+    "30 Apr 2019",
+    "30 April 2019",
+    "30-04-2019",
+    "30.04.2019",
+    "30/04/2019",
+    "30/4/2019",
+    "30th April 2019",
+    "Apr 30, 2019",
+    "April 30, 2019"
+   ]
+  ],
+  "source": "Bursa announcement DCS-30042019-00119 (document_id 678)",
+  "document_id": 678,
+  "raw": "30 Apr 2019",
+  "duplicates": 1,
+  "id": 180
+ },
+ {
+  "category": "financial_results",
+  "company": "5E RESOURCES HOLDINGS BERHAD",
+  "question": "In 5E RESOURCES HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (2nd quarter of the financial year ending 31 Dec 2026), what was the basic earnings/(loss) per share for the current year to date?",
+  "answer": "0.25 sen, the current year to date to 30 Jun 2026 (unaudited).",
+  "must": [
+   [
+    "0.25"
+   ]
+  ],
+  "source": "Bursa announcement FRA-26082026-00044 (document_id 11874)",
+  "document_id": 11874,
+  "raw": "0.25",
+  "duplicates": 1,
+  "id": 181
+ },
+ {
+  "category": "financial_results",
+  "company": "A-RANK BERHAD",
+  "question": "In A-RANK BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Jul 2026 (4th quarter of the financial year ending 31 Jul 2026), what was the basic earnings/(loss) per share for the current year to date?",
+  "answer": "6.11 sen, the current year to date to 31 Jul 2026 (unaudited).",
+  "must": [
+   [
+    "6.11"
+   ]
+  ],
+  "source": "Bursa announcement FRA-21092026-00002 (document_id 13008)",
+  "document_id": 13008,
+  "raw": "6.11",
+  "duplicates": 1,
+  "id": 182
+ },
+ {
+  "category": "financial_results",
+  "company": "ABM FUJIYA BERHAD",
+  "question": "In ABM FUJIYA BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (4th quarter of the financial year ending 31 Dec 2025), what was the profit/(loss) for the period for the current year to date?",
+  "answer": "-RM5,400 thousand (a loss of RM5,400,000), the current year to date to 31 Dec 2025 (unaudited).",
+  "must": [
+   [
+    "5.4 million",
+    "5.40 million",
+    "5400",
+    "5400000"
+   ],
+   [
+    "loss",
+    "-5400",
+    "(5400)",
+    "negative",
+    "deficit",
+    "-rm"
+   ]
+  ],
+  "source": "Bursa announcement FRA-27022026-00089 (document_id 5988)",
+  "document_id": 5988,
+  "raw": "-5,400",
+  "duplicates": 1,
+  "id": 183
+ },
+ {
+  "category": "financial_results",
+  "company": "ACME HOLDINGS BERHAD",
+  "question": "In ACME HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (1st quarter of the financial year ending 31 Mar 2027), what was the net assets per share attributable to ordinary equity holders of the parent at the end of the quarter?",
+  "answer": "RM0.3900 per share as at 30 Jun 2026 (unaudited).",
+  "must": [
+   [
+    "0.39",
+    "0.3900",
+    "39 sen"
+   ]
+  ],
+  "source": "Bursa announcement FRA-26052026-00076 (document_id 11623)",
+  "document_id": 11623,
+  "raw": "0.3900",
+  "duplicates": 1,
+  "id": 184
+ },
+ {
+  "category": "financial_results",
+  "company": "ADVANCE INFORMATION MARKETING BERHAD",
+  "question": "In ADVANCE INFORMATION MARKETING BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (2nd quarter of the financial year ending 30 Jun 2026), what was the basic earnings/(loss) per share for the current year to date?",
+  "answer": "-0.55 sen, the current year to date to 31 Dec 2025 (unaudited).",
+  "must": [
+   [
+    "0.55"
+   ],
+   [
+    "loss",
+    "-0.55",
+    "(0.55)",
+    "negative",
+    "deficit",
+    "-rm"
+   ]
+  ],
+  "source": "Bursa announcement FRA-24022026-00006 (document_id 5617)",
+  "document_id": 5617,
+  "raw": "-0.55",
+  "duplicates": 1,
+  "id": 185
+ },
+ {
+  "category": "financial_results",
+  "company": "AIZO GROUP BERHAD",
+  "question": "In AIZO GROUP BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (3rd quarter of the financial year ending 30 Jun 2026), what was the profit/(loss) attributable to ordinary equity holders of the parent for the current quarter?",
+  "answer": "-RM719 thousand (a loss of RM719,000), the current quarter to 31 Mar 2026 (unaudited).",
+  "must": [
+   [
+    "719",
+    "719000"
+   ],
+   [
+    "loss",
+    "-719",
+    "(719)",
+    "negative",
+    "deficit",
+    "-rm"
+   ]
+  ],
+  "source": "Bursa announcement FRA-20052026-00092 (document_id 8888)",
+  "document_id": 8888,
+  "raw": "-719",
+  "duplicates": 1,
+  "id": 186
+ },
+ {
+  "category": "financial_results",
+  "company": "AJINOMOTO (MALAYSIA) BERHAD",
+  "question": "In AJINOMOTO (MALAYSIA) BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (1st quarter of the financial year ending 31 Mar 2027), what was the net assets per share attributable to ordinary equity holders of the parent at the end of the quarter?",
+  "answer": "RM14.6500 per share as at 30 Jun 2026 (unaudited).",
+  "must": [
+   [
+    "14.65",
+    "14.6500",
+    "1465 sen"
+   ]
+  ],
+  "source": "Bursa announcement FRA-21082026-00035 (document_id 11758)",
+  "document_id": 11758,
+  "raw": "14.6500",
+  "duplicates": 1,
+  "id": 187
+ },
+ {
+  "category": "financial_results",
+  "company": "AMBEST GROUP BERHAD",
+  "question": "In AMBEST GROUP BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (4th quarter of the financial year ending 31 Dec 2025), what was the basic earnings/(loss) per share for the current year to date?",
+  "answer": "1.54 sen, the current year to date to 31 Dec 2025 (unaudited).",
+  "must": [
+   [
+    "1.54"
+   ]
+  ],
+  "source": "Bursa announcement FRA-26022026-00020 (document_id 5493)",
+  "document_id": 5493,
+  "raw": "1.54",
+  "duplicates": 1,
+  "id": 188
+ },
+ {
+  "category": "financial_results",
+  "company": "AME REAL ESTATE INVESTMENT TRUST",
+  "question": "In AME REAL ESTATE INVESTMENT TRUST's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (1st quarter of the financial year ending 31 Mar 2027), what was the profit/(loss) for the period for the current quarter?",
+  "answer": "RM10,228 thousand (RM10,228,000), the current quarter to 30 Jun 2026 (unaudited).",
+  "must": [
+   [
+    "10.2 million",
+    "10.23 million",
+    "10228",
+    "10228000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-28072026-00006 (document_id 10845)",
+  "document_id": 10845,
+  "raw": "10,228",
+  "duplicates": 1,
+  "id": 189
+ },
+ {
+  "category": "financial_results",
+  "company": "AMMB HOLDINGS BERHAD",
+  "question": "In AMMB HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (3rd quarter of the financial year ending 31 Mar 2026), what was the profit/(loss) for the period for the current quarter?",
+  "answer": "RM529,635 thousand (RM529,635,000), the current quarter to 31 Dec 2025 (unaudited).",
+  "must": [
+   [
+    "529.6 million",
+    "529.64 million",
+    "529635",
+    "529635000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-05022026-00006 (document_id 5474)",
+  "document_id": 5474,
+  "raw": "529,635",
+  "duplicates": 1,
+  "id": 190
+ },
+ {
+  "category": "financial_results",
+  "company": "APOLLO FOOD HOLDINGS BERHAD",
+  "question": "In APOLLO FOOD HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Jul 2026 (1st quarter of the financial year ending 30 Apr 2027), what was the profit/(loss) attributable to ordinary equity holders of the parent for the current quarter?",
+  "answer": "RM6,956 thousand (RM6,956,000), the current quarter to 31 Jul 2026 (unaudited).",
+  "must": [
+   [
+    "6.96 million",
+    "6956",
+    "6956000",
+    "7.0 million"
+   ]
+  ],
+  "source": "Bursa announcement FRA-28092026-00003 (document_id 13115)",
+  "document_id": 13115,
+  "raw": "6,956",
+  "duplicates": 1,
+  "id": 191
+ },
+ {
+  "category": "financial_results",
+  "company": "ASIA BRANDS BERHAD",
+  "question": "In ASIA BRANDS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (4th quarter of the financial year ending 31 Mar 2026), what was the revenue for the current year to date?",
+  "answer": "RM154,913 thousand (RM154,913,000), the current year to date to 31 Mar 2026 (unaudited).",
+  "must": [
+   [
+    "154.9 million",
+    "154.91 million",
+    "154913",
+    "154913000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-25052026-00103 (document_id 9432)",
+  "document_id": 9432,
+  "raw": "154,913",
+  "duplicates": 1,
+  "id": 192
+ },
+ {
+  "category": "financial_results",
+  "company": "ASIAN PAC HOLDINGS BERHAD",
+  "question": "In ASIAN PAC HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (1st quarter of the financial year ending 31 Mar 2027), what was the revenue for the current year to date?",
+  "answer": "RM89,596 thousand (RM89,596,000), the current year to date to 30 Jun 2026 (unaudited).",
+  "must": [
+   [
+    "89.6 million",
+    "89.60 million",
+    "89596",
+    "89596000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-26082026-00107 (document_id 11859)",
+  "document_id": 11859,
+  "raw": "89,596",
+  "duplicates": 1,
+  "id": 193
+ },
+ {
+  "category": "financial_results",
+  "company": "ASTINO BERHAD",
+  "question": "In ASTINO BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Jul 2026 (4th quarter of the financial year ending 31 Jul 2026), what was the profit/(loss) before tax for the current quarter?",
+  "answer": "RM15,816 thousand (RM15,816,000), the current quarter to 31 Jul 2026 (unaudited).",
+  "must": [
+   [
+    "15.8 million",
+    "15.82 million",
+    "15816",
+    "15816000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-16092026-00001 (document_id 35646)",
+  "document_id": 35646,
+  "raw": "15,816",
+  "duplicates": 1,
+  "id": 194
+ },
+ {
+  "category": "financial_results",
+  "company": "BENALEC HOLDINGS BERHAD",
+  "question": "In BENALEC HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (4th quarter of the financial year ending 31 Dec 2025), what was the profit/(loss) for the period for the current quarter?",
+  "answer": "RM1,845 thousand (RM1,845,000), the current quarter to 31 Dec 2025 (unaudited).",
+  "must": [
+   [
+    "1.8 million",
+    "1.84 million",
+    "1845",
+    "1845000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-24022026-00021 (document_id 5732)",
+  "document_id": 5732,
+  "raw": "1,845",
+  "duplicates": 1,
+  "id": 195
+ },
+ {
+  "category": "financial_results",
+  "company": "BERJAYA CORPORATION BERHAD",
+  "question": "In BERJAYA CORPORATION BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (3rd quarter of the financial year ending 30 Jun 2026), what was the revenue for the current year to date?",
+  "answer": "RM6,707,775 thousand (RM6,707,775,000), the current year to date to 31 Mar 2026 (unaudited).",
+  "must": [
+   [
+    "6707.78 million",
+    "6707.8 million",
+    "6707775",
+    "6707775000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-28052026-00034 (document_id 9322)",
+  "document_id": 9322,
+  "raw": "6,707,775",
+  "duplicates": 1,
+  "id": 196
+ },
+ {
+  "category": "financial_results",
+  "company": "BORNEO OIL BERHAD",
+  "question": "In BORNEO OIL BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (2nd quarter of the financial year ending 30 Jun 2026), what was the profit/(loss) for the period for the current quarter?",
+  "answer": "-RM34,750 thousand (a loss of RM34,750,000), the current quarter to 31 Dec 2025 (unaudited).",
+  "must": [
+   [
+    "34.75 million",
+    "34.8 million",
+    "34750",
+    "34750000"
+   ],
+   [
+    "loss",
+    "-34750",
+    "(34750)",
+    "negative",
+    "deficit",
+    "-rm"
+   ]
+  ],
+  "source": "Bursa announcement FRA-09012026-00003 (document_id 6045)",
+  "document_id": 6045,
+  "raw": "-34,750",
+  "duplicates": 1,
+  "id": 197
+ },
+ {
+  "category": "financial_results",
+  "company": "BOUSTEAD HEAVY INDUSTRIES CORPORATION BHD",
+  "question": "In BOUSTEAD HEAVY INDUSTRIES CORPORATION BHD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (1st quarter of the financial year ending 31 Dec 2026), what was the profit/(loss) before tax for the current quarter?",
+  "answer": "RM454 thousand (RM454,000), the current quarter to 31 Mar 2026 (unaudited).",
+  "must": [
+   [
+    "454",
+    "454000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-20052026-00023 (document_id 8776)",
+  "document_id": 8776,
+  "raw": "454",
+  "duplicates": 1,
+  "id": 198
+ },
+ {
+  "category": "financial_results",
+  "company": "BUMI ARMADA BERHAD",
+  "question": "In BUMI ARMADA BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (1st quarter of the financial year ending 31 Dec 2026), what was the net assets per share attributable to ordinary equity holders of the parent at the end of the quarter?",
+  "answer": "RM0.9900 per share as at 31 Mar 2026 (unaudited).",
+  "must": [
+   [
+    "0.99",
+    "0.9900",
+    "99 sen"
+   ]
+  ],
+  "source": "Bursa announcement FRA-19052026-00039 (document_id 8698)",
+  "document_id": 8698,
+  "raw": "0.9900",
+  "duplicates": 1,
+  "id": 199
+ },
+ {
+  "category": "financial_results",
+  "company": "CBH ENGINEERING HOLDING BERHAD",
+  "question": "In CBH ENGINEERING HOLDING BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (4th quarter of the financial year ending 31 Dec 2025), what was the revenue for the current year to date?",
+  "answer": "RM218,804 thousand (RM218,804,000), the current year to date to 31 Dec 2025 (unaudited).",
+  "must": [
+   [
+    "218.8 million",
+    "218.80 million",
+    "218804",
+    "218804000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-13022026-00029 (document_id 5369)",
+  "document_id": 5369,
+  "raw": "218,804",
+  "duplicates": 1,
+  "id": 200
+ },
+ {
+  "category": "financial_results",
+  "company": "CEKD BERHAD",
+  "question": "In CEKD BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Nov 2025 (1st quarter of the financial year ending 31 Aug 2026), what was the profit/(loss) for the period for the current quarter?",
+  "answer": "RM2,076 thousand (RM2,076,000), the current quarter to 30 Nov 2025 (unaudited).",
+  "must": [
+   [
+    "2.08 million",
+    "2.1 million",
+    "2076",
+    "2076000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-14012026-00002 (document_id 4514)",
+  "document_id": 4514,
+  "raw": "2,076",
+  "duplicates": 1,
+  "id": 201
+ },
+ {
+  "category": "financial_results",
+  "company": "CENSOF HOLDINGS BERHAD",
+  "question": "In CENSOF HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (1st quarter of the financial year ending 31 Mar 2027), what was the profit/(loss) attributable to ordinary equity holders of the parent for the current year to date?",
+  "answer": "RM2,759 thousand (RM2,759,000), the current year to date to 30 Jun 2026 (unaudited).",
+  "must": [
+   [
+    "2.76 million",
+    "2.8 million",
+    "2759",
+    "2759000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-19082026-00016 (document_id 11489)",
+  "document_id": 11489,
+  "raw": "2,759",
+  "duplicates": 1,
+  "id": 202
+ },
+ {
+  "category": "financial_results",
+  "company": "CHEETAH HOLDINGS BERHAD",
+  "question": "In CHEETAH HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (3rd quarter of the financial year ending 30 Jun 2026), what was the net assets per share attributable to ordinary equity holders of the parent at the end of the quarter?",
+  "answer": "RM0.2100 per share as at 31 Mar 2026 (unaudited).",
+  "must": [
+   [
+    "0.21",
+    "0.2100",
+    "21 sen"
+   ]
+  ],
+  "source": "Bursa announcement FRA-29052026-00012 (document_id 9473)",
+  "document_id": 9473,
+  "raw": "0.2100",
+  "duplicates": 1,
+  "id": 203
+ },
+ {
+  "category": "financial_results",
+  "company": "CHIN HIN GROUP BERHAD",
+  "question": "In CHIN HIN GROUP BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (2nd quarter of the financial year ending 31 Dec 2026), what was the revenue for the current year to date?",
+  "answer": "RM1,984,581 thousand (RM1,984,581,000), the current year to date to 30 Jun 2026 (unaudited).",
+  "must": [
+   [
+    "1984.58 million",
+    "1984.6 million",
+    "1984581",
+    "1984581000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-19082026-00047 (document_id 38511)",
+  "document_id": 38511,
+  "raw": "1,984,581",
+  "duplicates": 1,
+  "id": 204
+ },
+ {
+  "category": "financial_results",
+  "company": "CHUAN HUAT RESOURCES BHD",
+  "question": "In CHUAN HUAT RESOURCES BHD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (4th quarter of the financial year ending 30 Jun 2026), what was the profit/(loss) before tax for the current quarter?",
+  "answer": "RM30,881 thousand (RM30,881,000), the current quarter to 30 Jun 2026 (unaudited).",
+  "must": [
+   [
+    "30.88 million",
+    "30.9 million",
+    "30881",
+    "30881000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-26082026-00128 (document_id 12164)",
+  "document_id": 12164,
+  "raw": "30,881",
+  "duplicates": 1,
+  "id": 205
+ },
+ {
+  "category": "financial_results",
+  "company": "CIMB GROUP HOLDINGS BERHAD",
+  "question": "In CIMB GROUP HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (2nd quarter of the financial year ending 31 Dec 2026), what was the basic earnings/(loss) per share for the current quarter?",
+  "answer": "17.94 sen, the current quarter to 30 Jun 2026 (unaudited).",
+  "must": [
+   [
+    "17.94"
+   ]
+  ],
+  "source": "Bursa announcement FRA-25082026-00014 (document_id 12300)",
+  "document_id": 12300,
+  "raw": "17.94",
+  "duplicates": 1,
+  "id": 206
+ },
+ {
+  "category": "financial_results",
+  "company": "CLOUDPOINT TECHNOLOGY BERHAD",
+  "question": "In CLOUDPOINT TECHNOLOGY BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (2nd quarter of the financial year ending 31 Dec 2026), what was the profit/(loss) before tax for the current quarter?",
+  "answer": "RM6,047 thousand (RM6,047,000), the current quarter to 30 Jun 2026 (unaudited).",
+  "must": [
+   [
+    "6.0 million",
+    "6.05 million",
+    "6047",
+    "6047000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-19082026-00030 (document_id 11461)",
+  "document_id": 11461,
+  "raw": "6,047",
+  "duplicates": 1,
+  "id": 207
+ },
+ {
+  "category": "financial_results",
+  "company": "COLFORM GROUP BERHAD",
+  "question": "In COLFORM GROUP BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (1st quarter of the financial year ending 31 Dec 2026), what was the profit/(loss) before tax for the current quarter?",
+  "answer": "RM5,851 thousand (RM5,851,000), the current quarter to 31 Mar 2026 (unaudited).",
+  "must": [
+   [
+    "5.85 million",
+    "5.9 million",
+    "5851",
+    "5851000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-25052026-00072 (document_id 9141)",
+  "document_id": 9141,
+  "raw": "5,851",
+  "duplicates": 1,
+  "id": 208
+ },
+ {
+  "category": "financial_results",
+  "company": "COMFORT GLOVES BERHAD",
+  "question": "In COMFORT GLOVES BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (2nd quarter of the financial year ending 31 Dec 2026), what was the profit/(loss) attributable to ordinary equity holders of the parent for the current year to date?",
+  "answer": "-RM5,056 thousand (a loss of RM5,056,000), the current year to date to 30 Jun 2026 (unaudited).",
+  "must": [
+   [
+    "5.06 million",
+    "5.1 million",
+    "5056",
+    "5056000"
+   ],
+   [
+    "loss",
+    "-5056",
+    "(5056)",
+    "negative",
+    "deficit",
+    "-rm"
+   ]
+  ],
+  "source": "Bursa announcement FRA-14082026-00008 (document_id 11259)",
+  "document_id": 11259,
+  "raw": "-5,056",
+  "duplicates": 1,
+  "id": 209
+ },
+ {
+  "category": "financial_results",
+  "company": "CSC STEEL HOLDINGS BERHAD",
+  "question": "In CSC STEEL HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (1st quarter of the financial year ending 31 Dec 2026), what was the profit/(loss) attributable to ordinary equity holders of the parent for the current year to date?",
+  "answer": "RM13,560 thousand (RM13,560,000), the current year to date to 31 Mar 2026 (unaudited).",
+  "must": [
+   [
+    "13.56 million",
+    "13.6 million",
+    "13560",
+    "13560000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-18052026-00039 (document_id 8857)",
+  "document_id": 8857,
+  "raw": "13,560",
+  "duplicates": 1,
+  "id": 210
+ },
+ {
+  "category": "financial_results",
+  "company": "CYL CORPORATION BERHAD",
+  "question": "In CYL CORPORATION BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Apr 2026 (1st quarter of the financial year ending 31 Jan 2027), what was the profit/(loss) for the period for the current year to date?",
+  "answer": "RM1,307 thousand (RM1,307,000), the current year to date to 30 Apr 2026 (unaudited).",
+  "must": [
+   [
+    "1.3 million",
+    "1.31 million",
+    "1307",
+    "1307000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-18062026-00010 (document_id 9925)",
+  "document_id": 9925,
+  "raw": "1,307",
+  "duplicates": 1,
+  "id": 211
+ },
+ {
+  "category": "financial_results",
+  "company": "ECONFRAME BERHAD",
+  "question": "In ECONFRAME BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 May 2026 (3rd quarter of the financial year ending 31 Aug 2026), what was the revenue for the current year to date?",
+  "answer": "RM110,710 thousand (RM110,710,000), the current year to date to 31 May 2026 (unaudited).",
+  "must": [
+   [
+    "110.7 million",
+    "110.71 million",
+    "110710",
+    "110710000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-30072026-00004 (document_id 45567)",
+  "document_id": 45567,
+  "raw": "110,710",
+  "duplicates": 1,
+  "id": 212
+ },
+ {
+  "category": "financial_results",
+  "company": "ECONPILE HOLDINGS BERHAD",
+  "question": "In ECONPILE HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (4th quarter of the financial year ending 30 Jun 2026), what was the profit/(loss) for the period for the current year to date?",
+  "answer": "RM7,962 thousand (RM7,962,000), the current year to date to 30 Jun 2026 (unaudited).",
+  "must": [
+   [
+    "7.96 million",
+    "7962",
+    "7962000",
+    "8.0 million"
+   ]
+  ],
+  "source": "Bursa announcement FRA-24082026-00017 (document_id 11906)",
+  "document_id": 11906,
+  "raw": "7,962",
+  "duplicates": 1,
+  "id": 213
+ },
+ {
+  "category": "financial_results",
+  "company": "EDUSPEC HOLDINGS BERHAD",
+  "question": "In EDUSPEC HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 28 Feb 2026 (4th quarter of the financial year ending 28 Feb 2026), what was the profit/(loss) before tax for the current year to date?",
+  "answer": "-RM4,337 thousand (a loss of RM4,337,000), the current year to date to 28 Feb 2026 (unaudited).",
+  "must": [
+   [
+    "4.3 million",
+    "4.34 million",
+    "4337",
+    "4337000"
+   ],
+   [
+    "loss",
+    "-4337",
+    "(4337)",
+    "negative",
+    "deficit",
+    "-rm"
+   ]
+  ],
+  "source": "Bursa announcement FRA-28042026-00003 (document_id 7971)",
+  "document_id": 7971,
+  "raw": "-4,337",
+  "duplicates": 1,
+  "id": 214
+ },
+ {
+  "category": "financial_results",
+  "company": "EMICO HOLDINGS BERHAD",
+  "question": "In EMICO HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (1st quarter of the financial year ending 31 Mar 2027), what was the net assets per share attributable to ordinary equity holders of the parent at the end of the quarter?",
+  "answer": "RM0.3700 per share as at 30 Jun 2026 (unaudited).",
+  "must": [
+   [
+    "0.37",
+    "0.3700",
+    "37 sen"
+   ]
+  ],
+  "source": "Bursa announcement FRA-21022026-00004 (document_id 11926)",
+  "document_id": 11926,
+  "raw": "0.3700",
+  "duplicates": 1,
+  "id": 215
+ },
+ {
+  "category": "financial_results",
+  "company": "ENCORP BERHAD",
+  "question": "In ENCORP BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (4th quarter of the financial year ending 31 Dec 2025), what was the profit/(loss) attributable to ordinary equity holders of the parent for the current year to date?",
+  "answer": "-RM11,627 thousand (a loss of RM11,627,000), the current year to date to 31 Dec 2025 (unaudited).",
+  "must": [
+   [
+    "11.6 million",
+    "11.63 million",
+    "11627",
+    "11627000"
+   ],
+   [
+    "loss",
+    "-11627",
+    "(11627)",
+    "negative",
+    "deficit",
+    "-rm"
+   ]
+  ],
+  "source": "Bursa announcement FRA-23022026-00047 (document_id 5352)",
+  "document_id": 5352,
+  "raw": "-11,627",
+  "duplicates": 1,
+  "id": 216
+ },
+ {
+  "category": "financial_results",
+  "company": "EVERGREEN FIBREBOARD BERHAD",
+  "question": "In EVERGREEN FIBREBOARD BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (4th quarter of the financial year ending 31 Dec 2025), what was the basic earnings/(loss) per share for the current year to date?",
+  "answer": "-3.33 sen, the current year to date to 31 Dec 2025 (unaudited).",
+  "must": [
+   [
+    "3.33"
+   ],
+   [
+    "loss",
+    "-3.33",
+    "(3.33)",
+    "negative",
+    "deficit",
+    "-rm"
+   ]
+  ],
+  "source": "Bursa announcement FRA-23022026-00024 (document_id 5351)",
+  "document_id": 5351,
+  "raw": "-3.33",
+  "duplicates": 1,
+  "id": 217
+ },
+ {
+  "category": "financial_results",
+  "company": "FAR EAST HOLDINGS BERHAD",
+  "question": "In FAR EAST HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (1st quarter of the financial year ending 31 Dec 2026), what was the net assets per share attributable to ordinary equity holders of the parent at the end of the quarter?",
+  "answer": "RM2.8000 per share as at 31 Mar 2026 (unaudited).",
+  "must": [
+   [
+    "2.8",
+    "2.8000",
+    "280 sen"
+   ]
+  ],
+  "source": "Bursa announcement FRA-21052026-00002 (document_id 27745)",
+  "document_id": 27745,
+  "raw": "2.8000",
+  "duplicates": 1,
+  "id": 218
+ },
+ {
+  "category": "financial_results",
+  "company": "FBG HOLDINGS BERHAD",
+  "question": "In FBG HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (4th quarter of the financial year ending 30 Jun 2026), what was the net assets per share attributable to ordinary equity holders of the parent at the end of the quarter?",
+  "answer": "RM0.4038 per share as at 30 Jun 2026 (unaudited).",
+  "must": [
+   [
+    "0.4038",
+    "40.38 sen"
+   ]
+  ],
+  "source": "Bursa announcement FRA-27082026-00162 (document_id 12174)",
+  "document_id": 12174,
+  "raw": "0.4038",
+  "duplicates": 1,
+  "id": 219
+ },
+ {
+  "category": "financial_results",
+  "company": "FIBON BERHAD",
+  "question": "In FIBON BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Nov 2025 (2nd quarter of the financial year ending 31 May 2026), what was the revenue for the current quarter?",
+  "answer": "RM7,168 thousand (RM7,168,000), the current quarter to 30 Nov 2025 (unaudited).",
+  "must": [
+   [
+    "7.17 million",
+    "7.2 million",
+    "7168",
+    "7168000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-30012026-00008 (document_id 4783)",
+  "document_id": 4783,
+  "raw": "7,168",
+  "duplicates": 1,
+  "id": 220
+ },
+ {
+  "category": "financial_results",
+  "company": "FOCUS DYNAMICS GROUP BERHAD",
+  "question": "In FOCUS DYNAMICS GROUP BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (3rd quarter of the financial year ending 31 Mar 2026), what was the profit/(loss) for the period for the current quarter?",
+  "answer": "-RM4,600 thousand (a loss of RM4,600,000), the current quarter to 31 Dec 2025 (unaudited).",
+  "must": [
+   [
+    "4.6 million",
+    "4.60 million",
+    "4600",
+    "4600000"
+   ],
+   [
+    "loss",
+    "-4600",
+    "(4600)",
+    "negative",
+    "deficit",
+    "-rm"
+   ]
+  ],
+  "source": "Bursa announcement FRA-26022026-00035 (document_id 6206)",
+  "document_id": 6206,
+  "raw": "-4,600",
+  "duplicates": 1,
+  "id": 221
+ },
+ {
+  "category": "financial_results",
+  "company": "GADANG HOLDINGS BHD",
+  "question": "In GADANG HOLDINGS BHD's quarterly financial results announced on Bursa Malaysia for the financial period ended 28 Feb 2026 (3rd quarter of the financial year ending 31 May 2026), what was the revenue for the current quarter?",
+  "answer": "RM170,417 thousand (RM170,417,000), the current quarter to 28 Feb 2026 (unaudited).",
+  "must": [
+   [
+    "170.4 million",
+    "170.42 million",
+    "170417",
+    "170417000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-16042026-00009 (document_id 7257)",
+  "document_id": 7257,
+  "raw": "170,417",
+  "duplicates": 1,
+  "id": 222
+ },
+ {
+  "category": "financial_results",
+  "company": "GEOHAN CORPORATION BERHAD",
+  "question": "In GEOHAN CORPORATION BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (4th quarter of the financial year ending 31 Dec 2025), what was the profit/(loss) for the period for the current quarter?",
+  "answer": "RM1,856 thousand (RM1,856,000), the current quarter to 31 Dec 2025 (unaudited).",
+  "must": [
+   [
+    "1.86 million",
+    "1.9 million",
+    "1856",
+    "1856000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-23022026-00043 (document_id 5432)",
+  "document_id": 5432,
+  "raw": "1,856",
+  "duplicates": 1,
+  "id": 223
+ },
+ {
+  "category": "financial_results",
+  "company": "GLOSTREXT BERHAD",
+  "question": "In GLOSTREXT BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (4th quarter of the financial year ending 31 Mar 2026), what was the revenue for the current year to date?",
+  "answer": "RM55,160 thousand (RM55,160,000), the current year to date to 31 Mar 2026 (unaudited).",
+  "must": [
+   [
+    "55.16 million",
+    "55.2 million",
+    "55160",
+    "55160000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-22052026-00053 (document_id 8724)",
+  "document_id": 8724,
+  "raw": "55,160",
+  "duplicates": 1,
+  "id": 224
+ },
+ {
+  "category": "financial_results",
+  "company": "GO HUB CAPITAL BERHAD",
+  "question": "In GO HUB CAPITAL BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (4th quarter of the financial year ending 31 Dec 2025), what was the revenue for the current year to date?",
+  "answer": "RM44,522 thousand (RM44,522,000), the current year to date to 31 Dec 2025 (unaudited).",
+  "must": [
+   [
+    "44.5 million",
+    "44.52 million",
+    "44522",
+    "44522000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-27022026-00025 (document_id 6219)",
+  "document_id": 6219,
+  "raw": "44,522",
+  "duplicates": 1,
+  "id": 225
+ },
+ {
+  "category": "financial_results",
+  "company": "GREATECH TECHNOLOGY BERHAD",
+  "question": "In GREATECH TECHNOLOGY BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (2nd quarter of the financial year ending 31 Dec 2026), what was the revenue for the current year to date?",
+  "answer": "RM388,595 thousand (RM388,595,000), the current year to date to 30 Jun 2026 (unaudited).",
+  "must": [
+   [
+    "388.6 million",
+    "388.60 million",
+    "388595",
+    "388595000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-26082026-00015 (document_id 11839)",
+  "document_id": 11839,
+  "raw": "388,595",
+  "duplicates": 1,
+  "id": 226
+ },
+ {
+  "category": "financial_results",
+  "company": "GROMUTUAL BERHAD",
+  "question": "In GROMUTUAL BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (2nd quarter of the financial year ending 31 Dec 2026), what was the basic earnings/(loss) per share for the current quarter?",
+  "answer": "0.28 sen, the current quarter to 30 Jun 2026 (unaudited).",
+  "must": [
+   [
+    "0.28"
+   ]
+  ],
+  "source": "Bursa announcement FRA-17082026-00022 (document_id 11291)",
+  "document_id": 11291,
+  "raw": "0.28",
+  "duplicates": 1,
+  "id": 227
+ },
+ {
+  "category": "financial_results",
+  "company": "IREKA CORPORATION BERHAD",
+  "question": "In IREKA CORPORATION BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (2nd quarter of the financial year ending 30 Jun 2026), what was the profit/(loss) before tax for the current year to date?",
+  "answer": "RM224 thousand (RM224,000), the current year to date to 31 Dec 2025 (unaudited).",
+  "must": [
+   [
+    "224",
+    "224000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-27022026-00114 (document_id 6033)",
+  "document_id": 6033,
+  "raw": "224",
+  "duplicates": 1,
+  "id": 228
+ },
+ {
+  "category": "financial_results",
+  "company": "JAG CAPITAL BERHAD",
+  "question": "In JAG CAPITAL BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (3rd quarter of the financial year ending 30 Jun 2026), what was the profit/(loss) for the period for the current year to date?",
+  "answer": "RM23,236 thousand (RM23,236,000), the current year to date to 31 Mar 2026 (unaudited).",
+  "must": [
+   [
+    "23.2 million",
+    "23.24 million",
+    "23236",
+    "23236000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-18052026-00080 (document_id 8622)",
+  "document_id": 8622,
+  "raw": "23,236",
+  "duplicates": 1,
+  "id": 229
+ },
+ {
+  "category": "financial_results",
+  "company": "KAREX BERHAD",
+  "question": "In KAREX BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (4th quarter of the financial year ending 30 Jun 2026), what was the profit/(loss) before tax for the current quarter?",
+  "answer": "RM8,171 thousand (RM8,171,000), the current quarter to 30 Jun 2026 (unaudited).",
+  "must": [
+   [
+    "8.17 million",
+    "8.2 million",
+    "8171",
+    "8171000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-26082026-00135 (document_id 12108)",
+  "document_id": 12108,
+  "raw": "8,171",
+  "duplicates": 1,
+  "id": 230
+ },
+ {
+  "category": "financial_results",
+  "company": "KEIN HING INTERNATIONAL BERHAD",
+  "question": "In KEIN HING INTERNATIONAL BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Jul 2026 (1st quarter of the financial year ending 30 Apr 2027), what was the profit/(loss) attributable to ordinary equity holders of the parent for the current quarter?",
+  "answer": "RM7,459 thousand (RM7,459,000), the current quarter to 31 Jul 2026 (unaudited).",
+  "must": [
+   [
+    "7.46 million",
+    "7.5 million",
+    "7459",
+    "7459000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-14092026-00001 (document_id 12909)",
+  "document_id": 12909,
+  "raw": "7,459",
+  "duplicates": 1,
+  "id": 231
+ },
+ {
+  "category": "financial_results",
+  "company": "KIM HIN INDUSTRY BERHAD",
+  "question": "In KIM HIN INDUSTRY BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (1st quarter of the financial year ending 31 Dec 2026), what was the profit/(loss) before tax for the current quarter?",
+  "answer": "-RM9,921 thousand (a loss of RM9,921,000), the current quarter to 31 Mar 2026 (unaudited).",
+  "must": [
+   [
+    "9.9 million",
+    "9.92 million",
+    "9921",
+    "9921000"
+   ],
+   [
+    "loss",
+    "-9921",
+    "(9921)",
+    "negative",
+    "deficit",
+    "-rm"
+   ]
+  ],
+  "source": "Bursa announcement FRA-28052026-00060 (document_id 9447)",
+  "document_id": 9447,
+  "raw": "-9,921",
+  "duplicates": 1,
+  "id": 232
+ },
+ {
+  "category": "financial_results",
+  "company": "KIM TECK CHEONG CONSOLIDATED BERHAD",
+  "question": "In KIM TECK CHEONG CONSOLIDATED BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (2nd quarter of the financial year ending 30 Jun 2026), what was the revenue for the current quarter?",
+  "answer": "RM295,568 thousand (RM295,568,000), the current quarter to 31 Dec 2025 (unaudited).",
+  "must": [
+   [
+    "295.57 million",
+    "295.6 million",
+    "295568",
+    "295568000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-12022026-00004 (document_id 6076)",
+  "document_id": 6076,
+  "raw": "295,568",
+  "duplicates": 1,
+  "id": 233
+ },
+ {
+  "category": "financial_results",
+  "company": "KLCC REAL ESTATE INVESTMENT TRUST",
+  "question": "In KLCC REAL ESTATE INVESTMENT TRUST's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (2nd quarter of the financial year ending 31 Dec 2026), what was the profit/(loss) attributable to ordinary equity holders of the parent for the current year to date?",
+  "answer": "RM408,625 thousand (RM408,625,000), the current year to date to 30 Jun 2026 (unaudited).",
+  "must": [
+   [
+    "408.6 million",
+    "408.62 million",
+    "408625",
+    "408625000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-19082026-00036 (document_id 11832)",
+  "document_id": 11832,
+  "raw": "408,625",
+  "duplicates": 1,
+  "id": 234
+ },
+ {
+  "category": "financial_results",
+  "company": "KUMPULAN H & L HIGH-TECH BERHAD",
+  "question": "In KUMPULAN H & L HIGH-TECH BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Jan 2026 (1st quarter of the financial year ending 31 Oct 2026), what was the profit/(loss) for the period for the current quarter?",
+  "answer": "RM1,095 thousand (RM1,095,000), the current quarter to 31 Jan 2026 (unaudited).",
+  "must": [
+   [
+    "1.1 million",
+    "1.10 million",
+    "1095",
+    "1095000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-16032026-00007 (document_id 6593)",
+  "document_id": 6593,
+  "raw": "1,095",
+  "duplicates": 1,
+  "id": 235
+ },
+ {
+  "category": "financial_results",
+  "company": "LAND & GENERAL BERHAD",
+  "question": "In LAND & GENERAL BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (3rd quarter of the financial year ending 31 Mar 2026), what was the basic earnings/(loss) per share for the current quarter?",
+  "answer": "0.40 sen, the current quarter to 31 Dec 2025 (unaudited).",
+  "must": [
+   [
+    "0.4",
+    "0.40"
+   ]
+  ],
+  "source": "Bursa announcement FRA-23022026-00031 (document_id 5809)",
+  "document_id": 5809,
+  "raw": "0.40",
+  "duplicates": 1,
+  "id": 236
+ },
+ {
+  "category": "financial_results",
+  "company": "LFE CORPORATION BERHAD",
+  "question": "In LFE CORPORATION BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (4th quarter of the financial year ending 31 Dec 2025), what was the profit/(loss) for the period for the current quarter?",
+  "answer": "RM6,004 thousand (RM6,004,000), the current quarter to 31 Dec 2025 (unaudited).",
+  "must": [
+   [
+    "6.0 million",
+    "6.00 million",
+    "6004",
+    "6004000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-26022026-00143 (document_id 5999)",
+  "document_id": 5999,
+  "raw": "6,004",
+  "duplicates": 1,
+  "id": 237
+ },
+ {
+  "category": "financial_results",
+  "company": "LKL INTERNATIONAL BERHAD",
+  "question": "In LKL INTERNATIONAL BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (1st quarter of the financial year ending 31 Dec 2026), what was the profit/(loss) attributable to ordinary equity holders of the parent for the current quarter?",
+  "answer": "-RM4,331 thousand (a loss of RM4,331,000), the current quarter to 31 Mar 2026 (unaudited).",
+  "must": [
+   [
+    "4.3 million",
+    "4.33 million",
+    "4331",
+    "4331000"
+   ],
+   [
+    "loss",
+    "-4331",
+    "(4331)",
+    "negative",
+    "deficit",
+    "-rm"
+   ]
+  ],
+  "source": "Bursa announcement FRA-28052026-00087 (document_id 9486)",
+  "document_id": 9486,
+  "raw": "-4,331",
+  "duplicates": 1,
+  "id": 238
+ },
+ {
+  "category": "financial_results",
+  "company": "MALAYSIAN GENOMICS RESOURCE CENTRE BERHAD",
+  "question": "In MALAYSIAN GENOMICS RESOURCE CENTRE BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (2nd quarter of the financial year ending 31 Dec 2026), what was the revenue for the current year to date?",
+  "answer": "RM5,204 thousand (RM5,204,000), the current year to date to 30 Jun 2026 (unaudited).",
+  "must": [
+   [
+    "5.2 million",
+    "5.20 million",
+    "5204",
+    "5204000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-26082026-00150 (document_id 38517)",
+  "document_id": 38517,
+  "raw": "5,204",
+  "duplicates": 1,
+  "id": 239
+ },
+ {
+  "category": "financial_results",
+  "company": "MALAYSIAN RESOURCES CORPORATION BERHAD",
+  "question": "In MALAYSIAN RESOURCES CORPORATION BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (2nd quarter of the financial year ending 31 Dec 2026), what was the profit/(loss) before tax for the current quarter?",
+  "answer": "RM12,584 thousand (RM12,584,000), the current quarter to 30 Jun 2026 (unaudited).",
+  "must": [
+   [
+    "12.58 million",
+    "12.6 million",
+    "12584",
+    "12584000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-26082026-00029 (document_id 12363)",
+  "document_id": 12363,
+  "raw": "12,584",
+  "duplicates": 1,
+  "id": 240
+ },
+ {
+  "category": "financial_results",
+  "company": "MANULIFE HOLDINGS BERHAD",
+  "question": "In MANULIFE HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (4th quarter of the financial year ending 31 Dec 2025), what was the profit/(loss) before tax for the current quarter?",
+  "answer": "RM52,044 thousand (RM52,044,000), the current quarter to 31 Dec 2025 (unaudited).",
+  "must": [
+   [
+    "52.0 million",
+    "52.04 million",
+    "52044",
+    "52044000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-25022026-00071 (document_id 6155)",
+  "document_id": 6155,
+  "raw": "52,044",
+  "duplicates": 1,
+  "id": 241
+ },
+ {
+  "category": "financial_results",
+  "company": "MARINE & GENERAL BERHAD",
+  "question": "In MARINE & GENERAL BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Apr 2026 (4th quarter of the financial year ending 30 Apr 2026), what was the revenue for the current year to date?",
+  "answer": "RM343,922 thousand (RM343,922,000), the current year to date to 30 Apr 2026 (unaudited).",
+  "must": [
+   [
+    "343.9 million",
+    "343.92 million",
+    "343922",
+    "343922000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-22062026-00003 (document_id 10019)",
+  "document_id": 10019,
+  "raw": "343,922",
+  "duplicates": 1,
+  "id": 242
+ },
+ {
+  "category": "financial_results",
+  "company": "MATRIX CONCEPTS HOLDINGS BERHAD",
+  "question": "In MATRIX CONCEPTS HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (3rd quarter of the financial year ending 31 Mar 2026), what was the profit/(loss) for the period for the current quarter?",
+  "answer": "RM50,163 thousand (RM50,163,000), the current quarter to 31 Dec 2025 (unaudited).",
+  "must": [
+   [
+    "50.16 million",
+    "50.2 million",
+    "50163",
+    "50163000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-12022026-00021 (document_id 5686)",
+  "document_id": 5686,
+  "raw": "50,163",
+  "duplicates": 1,
+  "id": 243
+ },
+ {
+  "category": "financial_results",
+  "company": "MAXLAND BERHAD",
+  "question": "In MAXLAND BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 28 Feb 2026 (1st quarter of the financial year ending 30 Nov 2026), what was the basic earnings/(loss) per share for the current quarter?",
+  "answer": "-0.17 sen, the current quarter to 28 Feb 2026 (unaudited).",
+  "must": [
+   [
+    "0.17"
+   ],
+   [
+    "loss",
+    "-0.17",
+    "(0.17)",
+    "negative",
+    "deficit",
+    "-rm"
+   ]
+  ],
+  "source": "Bursa announcement FRA-30042026-00003 (document_id 8032)",
+  "document_id": 8032,
+  "raw": "-0.17",
+  "duplicates": 1,
+  "id": 244
+ },
+ {
+  "category": "financial_results",
+  "company": "MEGA FIRST CORPORATION BERHAD",
+  "question": "In MEGA FIRST CORPORATION BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (1st quarter of the financial year ending 31 Dec 2026), what was the profit/(loss) attributable to ordinary equity holders of the parent for the current quarter?",
+  "answer": "RM62,349 thousand (RM62,349,000), the current quarter to 31 Mar 2026 (unaudited).",
+  "must": [
+   [
+    "62.3 million",
+    "62.35 million",
+    "62349",
+    "62349000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-21052026-00079 (document_id 8815)",
+  "document_id": 8815,
+  "raw": "62,349",
+  "duplicates": 1,
+  "id": 245
+ },
+ {
+  "category": "financial_results",
+  "company": "MESINIAGA BERHAD",
+  "question": "In MESINIAGA BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (4th quarter of the financial year ending 31 Dec 2025), what was the profit/(loss) before tax for the current quarter?",
+  "answer": "RM7,886 thousand (RM7,886,000), the current quarter to 31 Dec 2025 (unaudited).",
+  "must": [
+   [
+    "7.89 million",
+    "7.9 million",
+    "7886",
+    "7886000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-25022026-00069 (document_id 5549)",
+  "document_id": 5549,
+  "raw": "7,886",
+  "duplicates": 1,
+  "id": 246
+ },
+ {
+  "category": "financial_results",
+  "company": "MITRAJAYA HOLDINGS BERHAD",
+  "question": "In MITRAJAYA HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (4th quarter of the financial year ending 31 Dec 2025), what was the profit/(loss) attributable to ordinary equity holders of the parent for the current quarter?",
+  "answer": "RM34,315 thousand (RM34,315,000), the current quarter to 31 Dec 2025 (unaudited).",
+  "must": [
+   [
+    "34.3 million",
+    "34.32 million",
+    "34315",
+    "34315000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-24022026-00103 (document_id 5832)",
+  "document_id": 5832,
+  "raw": "34,315",
+  "duplicates": 1,
+  "id": 247
+ },
+ {
+  "category": "financial_results",
+  "company": "MK LAND HOLDINGS BERHAD",
+  "question": "In MK LAND HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (3rd quarter of the financial year ending 30 Jun 2026), what was the net assets per share attributable to ordinary equity holders of the parent at the end of the quarter?",
+  "answer": "RM1.0500 per share as at 31 Mar 2026 (unaudited).",
+  "must": [
+   [
+    "1.05",
+    "1.0500",
+    "105 sen"
+   ]
+  ],
+  "source": "Bursa announcement FRA-19052026-00061 (document_id 8795)",
+  "document_id": 8795,
+  "raw": "1.0500",
+  "duplicates": 1,
+  "id": 248
+ },
+ {
+  "category": "financial_results",
+  "company": "MN HOLDINGS BERHAD",
+  "question": "In MN HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (3rd quarter of the financial year ending 30 Jun 2026), what was the revenue for the current quarter?",
+  "answer": "RM200,074 thousand (RM200,074,000), the current quarter to 31 Mar 2026 (unaudited).",
+  "must": [
+   [
+    "200.07 million",
+    "200.1 million",
+    "200074",
+    "200074000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-28052026-00061 (document_id 9498)",
+  "document_id": 9498,
+  "raw": "200,074",
+  "duplicates": 1,
+  "id": 249
+ },
+ {
+  "category": "financial_results",
+  "company": "MR D.I.Y. GROUP (M) BERHAD",
+  "question": "In MR D.I.Y. GROUP (M) BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (2nd quarter of the financial year ending 31 Dec 2026), what was the revenue for the current quarter?",
+  "answer": "RM1,257,314 thousand (RM1,257,314,000), the current quarter to 30 Jun 2026 (unaudited).",
+  "must": [
+   [
+    "1257.3 million",
+    "1257.31 million",
+    "1257314",
+    "1257314000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-29072026-00001 (document_id 9780)",
+  "document_id": 9780,
+  "raw": "1,257,314",
+  "duplicates": 1,
+  "id": 250
+ },
+ {
+  "category": "financial_results",
+  "company": "MUI PROPERTIES BERHAD",
+  "question": "In MUI PROPERTIES BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (3rd quarter of the financial year ending 30 Jun 2026), what was the revenue for the current year to date?",
+  "answer": "RM473,057 thousand (RM473,057,000), the current year to date to 31 Mar 2026 (unaudited).",
+  "must": [
+   [
+    "473.06 million",
+    "473.1 million",
+    "473057",
+    "473057000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-20052026-00077 (document_id 8791)",
+  "document_id": 8791,
+  "raw": "473,057",
+  "duplicates": 1,
+  "id": 251
+ },
+ {
+  "category": "financial_results",
+  "company": "NCT ALLIANCE BERHAD",
+  "question": "In NCT ALLIANCE BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (2nd quarter of the financial year ending 31 Dec 2026), what was the revenue for the current year to date?",
+  "answer": "RM184,459 thousand (RM184,459,000), the current year to date to 30 Jun 2026 (unaudited).",
+  "must": [
+   [
+    "184.46 million",
+    "184.5 million",
+    "184459",
+    "184459000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-19082026-00033 (document_id 11517)",
+  "document_id": 11517,
+  "raw": "184,459",
+  "duplicates": 1,
+  "id": 252
+ },
+ {
+  "category": "financial_results",
+  "company": "NESTLE (MALAYSIA) BERHAD",
+  "question": "In NESTLE (MALAYSIA) BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Sep 2026 (3rd quarter of the financial year ending 31 Dec 2026), what was the profit/(loss) attributable to ordinary equity holders of the parent for the current quarter?",
+  "answer": "RM197,510 thousand (RM197,510,000), the current quarter to 30 Sep 2026 (unaudited).",
+  "must": [
+   [
+    "197.5 million",
+    "197.51 million",
+    "197510",
+    "197510000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-27102026-00005 (document_id 13872)",
+  "document_id": 13872,
+  "raw": "197,510",
+  "duplicates": 1,
+  "id": 253
+ },
+ {
+  "category": "financial_results",
+  "company": "NOVA MSC BERHAD",
+  "question": "In NOVA MSC BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (3rd quarter of the financial year ending 30 Jun 2026), what was the basic earnings/(loss) per share for the current quarter?",
+  "answer": "-0.12 sen, the current quarter to 31 Mar 2026 (unaudited).",
+  "must": [
+   [
+    "0.12"
+   ],
+   [
+    "loss",
+    "-0.12",
+    "(0.12)",
+    "negative",
+    "deficit",
+    "-rm"
+   ]
+  ],
+  "source": "Bursa announcement FRA-25052026-00089 (document_id 9196)",
+  "document_id": 9196,
+  "raw": "-0.12",
+  "duplicates": 1,
+  "id": 254
+ },
+ {
+  "category": "financial_results",
+  "company": "NTPM HOLDINGS BERHAD",
+  "question": "In NTPM HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Jul 2026 (1st quarter of the financial year ending 30 Apr 2027), what was the profit/(loss) for the period for the current quarter?",
+  "answer": "RM769 thousand (RM769,000), the current quarter to 31 Jul 2026 (unaudited).",
+  "must": [
+   [
+    "769",
+    "769000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-25092026-00008 (document_id 8907)",
+  "document_id": 8907,
+  "raw": "769",
+  "duplicates": 1,
+  "id": 255
+ },
+ {
+  "category": "financial_results",
+  "company": "OCEAN FRESH BERHAD",
+  "question": "In OCEAN FRESH BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (1st quarter of the financial year ending 31 Dec 2026), what was the basic earnings/(loss) per share for the current quarter?",
+  "answer": "0.16 sen, the current quarter to 31 Mar 2026 (unaudited).",
+  "must": [
+   [
+    "0.16"
+   ]
+  ],
+  "source": "Bursa announcement FRA-20052026-00111 (document_id 8918)",
+  "document_id": 8918,
+  "raw": "0.16",
+  "duplicates": 1,
+  "id": 256
+ },
+ {
+  "category": "financial_results",
+  "company": "OPENSYS (M) BERHAD",
+  "question": "In OPENSYS (M) BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (1st quarter of the financial year ending 31 Dec 2026), what was the profit/(loss) before tax for the current year to date?",
+  "answer": "RM5,404 thousand (RM5,404,000), the current year to date to 31 Mar 2026 (unaudited).",
+  "must": [
+   [
+    "5.4 million",
+    "5.40 million",
+    "5404",
+    "5404000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-11052026-00012 (document_id 8517)",
+  "document_id": 8517,
+  "raw": "5,404",
+  "duplicates": 1,
+  "id": 257
+ },
+ {
+  "category": "financial_results",
+  "company": "OPTIMAX HOLDINGS BERHAD",
+  "question": "In OPTIMAX HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (1st quarter of the financial year ending 31 Dec 2026), what was the profit/(loss) before tax for the current quarter?",
+  "answer": "RM4,071 thousand (RM4,071,000), the current quarter to 31 Mar 2026 (unaudited).",
+  "must": [
+   [
+    "4.07 million",
+    "4.1 million",
+    "4071",
+    "4071000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-21052026-00075 (document_id 8913)",
+  "document_id": 8913,
+  "raw": "4,071",
+  "duplicates": 1,
+  "id": 258
+ },
+ {
+  "category": "financial_results",
+  "company": "ORGABIO HOLDINGS BERHAD",
+  "question": "In ORGABIO HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (4th quarter of the financial year ending 30 Jun 2026), what was the revenue for the current quarter?",
+  "answer": "RM31,278 thousand (RM31,278,000), the current quarter to 30 Jun 2026 (unaudited).",
+  "must": [
+   [
+    "31.28 million",
+    "31.3 million",
+    "31278",
+    "31278000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-17082026-00035 (document_id 11374)",
+  "document_id": 11374,
+  "raw": "31,278",
+  "duplicates": 1,
+  "id": 259
+ },
+ {
+  "category": "financial_results",
+  "company": "OSK HOLDINGS BERHAD",
+  "question": "In OSK HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (1st quarter of the financial year ending 31 Dec 2026), what was the basic earnings/(loss) per share for the current quarter?",
+  "answer": "4.46 sen, the current quarter to 31 Mar 2026 (unaudited).",
+  "must": [
+   [
+    "4.46"
+   ]
+  ],
+  "source": "Bursa announcement FRA-20052026-00088 (document_id 9390)",
+  "document_id": 9390,
+  "raw": "4.46",
+  "duplicates": 1,
+  "id": 260
+ },
+ {
+  "category": "financial_results",
+  "company": "PACIFIC & ORIENT BERHAD",
+  "question": "In PACIFIC & ORIENT BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (2nd quarter of the financial year ending 30 Sep 2026), what was the profit/(loss) before tax for the current year to date?",
+  "answer": "-RM21,178 thousand (a loss of RM21,178,000), the current year to date to 31 Mar 2026 (unaudited).",
+  "must": [
+   [
+    "21.18 million",
+    "21.2 million",
+    "21178",
+    "21178000"
+   ],
+   [
+    "loss",
+    "-21178",
+    "(21178)",
+    "negative",
+    "deficit",
+    "-rm"
+   ]
+  ],
+  "source": "Bursa announcement FRA-30042026-00006 (document_id 9067)",
+  "document_id": 9067,
+  "raw": "-21,178",
+  "duplicates": 1,
+  "id": 261
+ },
+ {
+  "category": "financial_results",
+  "company": "PAOS HOLDINGS BERHAD",
+  "question": "In PAOS HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 28 Feb 2026 (3rd quarter of the financial year ending 31 May 2026), what was the revenue for the current quarter?",
+  "answer": "RM7,550 thousand (RM7,550,000), the current quarter to 28 Feb 2026 (unaudited).",
+  "must": [
+   [
+    "7.55 million",
+    "7.6 million",
+    "7550",
+    "7550000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-30042026-00005 (document_id 8005)",
+  "document_id": 8005,
+  "raw": "7,550",
+  "duplicates": 1,
+  "id": 262
+ },
+ {
+  "category": "financial_results",
+  "company": "PARAGON GLOBE BERHAD",
+  "question": "In PARAGON GLOBE BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (1st quarter of the financial year ending 31 Mar 2027), what was the basic earnings/(loss) per share for the current year to date?",
+  "answer": "3.34 sen, the current year to date to 30 Jun 2026 (unaudited).",
+  "must": [
+   [
+    "3.34"
+   ]
+  ],
+  "source": "Bursa announcement FRA-26082026-00096 (document_id 12333)",
+  "document_id": 12333,
+  "raw": "3.34",
+  "duplicates": 1,
+  "id": 263
+ },
+ {
+  "category": "financial_results",
+  "company": "PARKSON HOLDINGS BERHAD",
+  "question": "In PARKSON HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (4th quarter of the financial year ending 31 Dec 2025), what was the net assets per share attributable to ordinary equity holders of the parent at the end of the quarter?",
+  "answer": "RM1.0400 per share as at 31 Dec 2025 (unaudited).",
+  "must": [
+   [
+    "1.04",
+    "1.0400",
+    "104 sen"
+   ]
+  ],
+  "source": "Bursa announcement FRA-26022026-00087 (document_id 45400)",
+  "document_id": 45400,
+  "raw": "1.0400",
+  "duplicates": 1,
+  "id": 264
+ },
+ {
+  "category": "financial_results",
+  "company": "PARKWOOD HOLDINGS BERHAD",
+  "question": "In PARKWOOD HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (4th quarter of the financial year ending 31 Dec 2025), what was the revenue for the current year to date?",
+  "answer": "RM15,435 thousand (RM15,435,000), the current year to date to 31 Dec 2025 (unaudited).",
+  "must": [
+   [
+    "15.4 million",
+    "15.44 million",
+    "15435",
+    "15435000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-23022026-00108 (document_id 5470)",
+  "document_id": 5470,
+  "raw": "15,435",
+  "duplicates": 1,
+  "id": 265
+ },
+ {
+  "category": "financial_results",
+  "company": "PENTAMASTER CORPORATION BERHAD",
+  "question": "In PENTAMASTER CORPORATION BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (4th quarter of the financial year ending 31 Dec 2025), what was the revenue for the current quarter?",
+  "answer": "RM159,124 thousand (RM159,124,000), the current quarter to 31 Dec 2025 (unaudited).",
+  "must": [
+   [
+    "159.1 million",
+    "159.12 million",
+    "159124",
+    "159124000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-25022026-00089 (document_id 5554)",
+  "document_id": 5554,
+  "raw": "159,124",
+  "duplicates": 1,
+  "id": 266
+ },
+ {
+  "category": "financial_results",
+  "company": "PEOPLELOGY BERHAD",
+  "question": "In PEOPLELOGY BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (1st quarter of the financial year ending 31 Dec 2026), what was the profit/(loss) for the period for the current year to date?",
+  "answer": "-RM1,459 thousand (a loss of RM1,459,000), the current year to date to 31 Mar 2026 (unaudited).",
+  "must": [
+   [
+    "1.46 million",
+    "1.5 million",
+    "1459",
+    "1459000"
+   ],
+   [
+    "loss",
+    "-1459",
+    "(1459)",
+    "negative",
+    "deficit",
+    "-rm"
+   ]
+  ],
+  "source": "Bursa announcement FRA-20052026-00039 (document_id 9173)",
+  "document_id": 9173,
+  "raw": "-1,459",
+  "duplicates": 1,
+  "id": 267
+ },
+ {
+  "category": "financial_results",
+  "company": "PETRON MALAYSIA REFINING & MARKETING BHD",
+  "question": "In PETRON MALAYSIA REFINING & MARKETING BHD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (4th quarter of the financial year ending 31 Dec 2025), what was the profit/(loss) for the period for the current quarter?",
+  "answer": "RM43,779 thousand (RM43,779,000), the current quarter to 31 Dec 2025 (unaudited).",
+  "must": [
+   [
+    "43.78 million",
+    "43.8 million",
+    "43779",
+    "43779000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-24022026-00003 (document_id 45394)",
+  "document_id": 45394,
+  "raw": "43,779",
+  "duplicates": 1,
+  "id": 268
+ },
+ {
+  "category": "financial_results",
+  "company": "PETRONAS CHEMICALS GROUP BERHAD",
+  "question": "In PETRONAS CHEMICALS GROUP BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (2nd quarter of the financial year ending 31 Dec 2026), what was the profit/(loss) before tax for the current quarter?",
+  "answer": "RM583,000 thousand (RM583,000,000), the current quarter to 30 Jun 2026 (unaudited).",
+  "must": [
+   [
+    "583.0 million",
+    "583.00 million",
+    "583000",
+    "583000000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-18082026-00018 (document_id 11400)",
+  "document_id": 11400,
+  "raw": "583,000",
+  "duplicates": 1,
+  "id": 269
+ },
+ {
+  "category": "financial_results",
+  "company": "PMCK BERHAD",
+  "question": "In PMCK BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Jul 2026 (1st quarter of the financial year ending 30 Apr 2027), what was the net assets per share attributable to ordinary equity holders of the parent at the end of the quarter?",
+  "answer": "RM0.1500 per share as at 31 Jul 2026 (unaudited).",
+  "must": [
+   [
+    "0.15",
+    "0.1500",
+    "15 sen"
+   ]
+  ],
+  "source": "Bursa announcement FRA-23092026-00004 (document_id 13017)",
+  "document_id": 13017,
+  "raw": "0.1500",
+  "duplicates": 1,
+  "id": 270
+ },
+ {
+  "category": "financial_results",
+  "company": "QES GROUP BERHAD",
+  "question": "In QES GROUP BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (1st quarter of the financial year ending 31 Dec 2026), what was the revenue for the current quarter?",
+  "answer": "RM58,265 thousand (RM58,265,000), the current quarter to 31 Mar 2026 (unaudited).",
+  "must": [
+   [
+    "58.26 million",
+    "58.3 million",
+    "58265",
+    "58265000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-13052026-00009 (document_id 8874)",
+  "document_id": 8874,
+  "raw": "58,265",
+  "duplicates": 1,
+  "id": 271
+ },
+ {
+  "category": "financial_results",
+  "company": "REDTONE DIGITAL BERHAD",
+  "question": "In REDTONE DIGITAL BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (4th quarter of the financial year ending 30 Jun 2026), what was the profit/(loss) for the period for the current year to date?",
+  "answer": "RM18,731 thousand (RM18,731,000), the current year to date to 30 Jun 2026 (unaudited).",
+  "must": [
+   [
+    "18.7 million",
+    "18.73 million",
+    "18731",
+    "18731000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-20082026-00076 (document_id 11747)",
+  "document_id": 11747,
+  "raw": "18,731",
+  "duplicates": 1,
+  "id": 272
+ },
+ {
+  "category": "financial_results",
+  "company": "RGB INTERNATIONAL BHD",
+  "question": "In RGB INTERNATIONAL BHD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (1st quarter of the financial year ending 31 Dec 2026), what was the basic earnings/(loss) per share for the current quarter?",
+  "answer": "0.59 sen, the current quarter to 31 Mar 2026 (unaudited).",
+  "must": [
+   [
+    "0.59"
+   ]
+  ],
+  "source": "Bursa announcement FRA-25052026-00143 (document_id 9492)",
+  "document_id": 9492,
+  "raw": "0.59",
+  "duplicates": 1,
+  "id": 273
+ },
+ {
+  "category": "financial_results",
+  "company": "SAMCHEM HOLDINGS BERHAD",
+  "question": "In SAMCHEM HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (4th quarter of the financial year ending 31 Dec 2025), what was the profit/(loss) for the period for the current quarter?",
+  "answer": "RM4,353 thousand (RM4,353,000), the current quarter to 31 Dec 2025 (unaudited).",
+  "must": [
+   [
+    "4.35 million",
+    "4.4 million",
+    "4353",
+    "4353000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-23022026-00065 (document_id 5953)",
+  "document_id": 5953,
+  "raw": "4,353",
+  "duplicates": 1,
+  "id": 274
+ },
+ {
+  "category": "financial_results",
+  "company": "SCC HOLDINGS BERHAD",
+  "question": "In SCC HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (4th quarter of the financial year ending 31 Dec 2025), what was the basic earnings/(loss) per share for the current quarter?",
+  "answer": "0.41 sen, the current quarter to 31 Dec 2025 (unaudited).",
+  "must": [
+   [
+    "0.41"
+   ]
+  ],
+  "source": "Bursa announcement FRA-20022026-00029 (document_id 5789)",
+  "document_id": 5789,
+  "raw": "0.41",
+  "duplicates": 1,
+  "id": 275
+ },
+ {
+  "category": "financial_results",
+  "company": "SEG INTERNATIONAL BHD",
+  "question": "In SEG INTERNATIONAL BHD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (2nd quarter of the financial year ending 31 Dec 2026), what was the profit/(loss) before tax for the current year to date?",
+  "answer": "RM7,792 thousand (RM7,792,000), the current year to date to 30 Jun 2026 (unaudited).",
+  "must": [
+   [
+    "7.79 million",
+    "7.8 million",
+    "7792",
+    "7792000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-20082026-00021 (document_id 32803)",
+  "document_id": 32803,
+  "raw": "7,792",
+  "duplicates": 1,
+  "id": 276
+ },
+ {
+  "category": "financial_results",
+  "company": "SELANGOR DREDGING BERHAD",
+  "question": "In SELANGOR DREDGING BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (1st quarter of the financial year ending 31 Mar 2027), what was the revenue for the current year to date?",
+  "answer": "RM31,875 thousand (RM31,875,000), the current year to date to 30 Jun 2026 (unaudited).",
+  "must": [
+   [
+    "31.88 million",
+    "31.9 million",
+    "31875",
+    "31875000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-24082026-00070 (document_id 11724)",
+  "document_id": 11724,
+  "raw": "31,875",
+  "duplicates": 1,
+  "id": 277
+ },
+ {
+  "category": "financial_results",
+  "company": "SKP RESOURCES BHD",
+  "question": "In SKP RESOURCES BHD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (4th quarter of the financial year ending 31 Mar 2026), what was the revenue for the current quarter?",
+  "answer": "RM305,121 thousand (RM305,121,000), the current quarter to 31 Mar 2026 (unaudited).",
+  "must": [
+   [
+    "305.1 million",
+    "305.12 million",
+    "305121",
+    "305121000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-29052026-00037 (document_id 9529)",
+  "document_id": 9529,
+  "raw": "305,121",
+  "duplicates": 1,
+  "id": 278
+ },
+ {
+  "category": "financial_results",
+  "company": "SOUTHERN SCORE BUILDERS BERHAD",
+  "question": "In SOUTHERN SCORE BUILDERS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (3rd quarter of the financial year ending 30 Jun 2026), what was the net assets per share attributable to ordinary equity holders of the parent at the end of the quarter?",
+  "answer": "RM0.0900 per share as at 31 Mar 2026 (unaudited).",
+  "must": [
+   [
+    "0.09",
+    "0.0900",
+    "9 sen"
+   ]
+  ],
+  "source": "Bursa announcement FRA-25052026-00059 (document_id 9131)",
+  "document_id": 9131,
+  "raw": "0.0900",
+  "duplicates": 1,
+  "id": 279
+ },
+ {
+  "category": "financial_results",
+  "company": "STRAITS ENERGY RESOURCES BERHAD",
+  "question": "In STRAITS ENERGY RESOURCES BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (4th quarter of the financial year ending 30 Jun 2026), what was the profit/(loss) attributable to ordinary equity holders of the parent for the current year to date?",
+  "answer": "-RM57,978 thousand (a loss of RM57,978,000), the current year to date to 30 Jun 2026 (unaudited).",
+  "must": [
+   [
+    "57.98 million",
+    "57978",
+    "57978000",
+    "58.0 million"
+   ],
+   [
+    "loss",
+    "-57978",
+    "(57978)",
+    "negative",
+    "deficit",
+    "-rm"
+   ]
+  ],
+  "source": "Bursa announcement FRA-26082026-00133 (document_id 11923)",
+  "document_id": 11923,
+  "raw": "-57,978",
+  "duplicates": 1,
+  "id": 280
+ },
+ {
+  "category": "financial_results",
+  "company": "TANCO HOLDINGS BERHAD",
+  "question": "In TANCO HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (3rd quarter of the financial year ending 30 Jun 2026), what was the profit/(loss) attributable to ordinary equity holders of the parent for the current quarter?",
+  "answer": "RM119 thousand (RM119,000), the current quarter to 31 Mar 2026 (unaudited).",
+  "must": [
+   [
+    "119",
+    "119000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-21052026-00053 (document_id 8825)",
+  "document_id": 8825,
+  "raw": "119",
+  "duplicates": 1,
+  "id": 281
+ },
+ {
+  "category": "financial_results",
+  "company": "TAS OFFSHORE BERHAD",
+  "question": "In TAS OFFSHORE BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Nov 2025 (2nd quarter of the financial year ending 31 May 2026), what was the profit/(loss) before tax for the current year to date?",
+  "answer": "RM21,773 thousand (RM21,773,000), the current year to date to 30 Nov 2025 (unaudited).",
+  "must": [
+   [
+    "21.77 million",
+    "21.8 million",
+    "21773",
+    "21773000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-14012026-00003 (document_id 4383)",
+  "document_id": 4383,
+  "raw": "21,773",
+  "duplicates": 1,
+  "id": 282
+ },
+ {
+  "category": "financial_results",
+  "company": "TASHIN HOLDINGS BERHAD",
+  "question": "In TASHIN HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (4th quarter of the financial year ending 31 Dec 2025), what was the profit/(loss) for the period for the current year to date?",
+  "answer": "RM3,310 thousand (RM3,310,000), the current year to date to 31 Dec 2025 (unaudited).",
+  "must": [
+   [
+    "3.3 million",
+    "3.31 million",
+    "3310",
+    "3310000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-24022026-00058 (document_id 45405)",
+  "document_id": 45405,
+  "raw": "3,310",
+  "duplicates": 1,
+  "id": 283
+ },
+ {
+  "category": "financial_results",
+  "company": "TECHSTORE BERHAD",
+  "question": "In TECHSTORE BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (4th quarter of the financial year ending 31 Dec 2025), what was the profit/(loss) before tax for the current quarter?",
+  "answer": "RM4,618 thousand (RM4,618,000), the current quarter to 31 Dec 2025 (unaudited).",
+  "must": [
+   [
+    "4.6 million",
+    "4.62 million",
+    "4618",
+    "4618000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-23022026-00035 (document_id 45413)",
+  "document_id": 45413,
+  "raw": "4,618",
+  "duplicates": 1,
+  "id": 284
+ },
+ {
+  "category": "financial_results",
+  "company": "TEO GUAN LEE CORPORATION BERHAD",
+  "question": "In TEO GUAN LEE CORPORATION BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (2nd quarter of the financial year ending 30 Jun 2026), what was the revenue for the current quarter?",
+  "answer": "RM29,142 thousand (RM29,142,000), the current quarter to 31 Dec 2025 (unaudited).",
+  "must": [
+   [
+    "29.1 million",
+    "29.14 million",
+    "29142",
+    "29142000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-19022026-00011 (document_id 5492)",
+  "document_id": 5492,
+  "raw": "29,142",
+  "duplicates": 1,
+  "id": 285
+ },
+ {
+  "category": "financial_results",
+  "company": "TEX CYCLE TECHNOLOGY (M) BERHAD",
+  "question": "In TEX CYCLE TECHNOLOGY (M) BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (1st quarter of the financial year ending 31 Dec 2026), what was the net assets per share attributable to ordinary equity holders of the parent at the end of the quarter?",
+  "answer": "RM0.7728 per share as at 31 Mar 2026 (unaudited).",
+  "must": [
+   [
+    "0.7728",
+    "77.28 sen"
+   ]
+  ],
+  "source": "Bursa announcement FRA-24052026-00006 (document_id 8980)",
+  "document_id": 8980,
+  "raw": "0.7728",
+  "duplicates": 1,
+  "id": 286
+ },
+ {
+  "category": "financial_results",
+  "company": "TITIJAYA LAND BERHAD",
+  "question": "In TITIJAYA LAND BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (3rd quarter of the financial year ending 30 Jun 2026), what was the revenue for the current quarter?",
+  "answer": "RM59,084 thousand (RM59,084,000), the current quarter to 31 Mar 2026 (unaudited).",
+  "must": [
+   [
+    "59.08 million",
+    "59.1 million",
+    "59084",
+    "59084000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-22052026-00047 (document_id 8904)",
+  "document_id": 8904,
+  "raw": "59,084",
+  "duplicates": 1,
+  "id": 287
+ },
+ {
+  "category": "financial_results",
+  "company": "TOWER REAL ESTATE INVESTMENT TRUST",
+  "question": "In TOWER REAL ESTATE INVESTMENT TRUST's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (2nd quarter of the financial year ending 30 Jun 2026), what was the profit/(loss) before tax for the current quarter?",
+  "answer": "RM2,534 thousand (RM2,534,000), the current quarter to 31 Dec 2025 (unaudited).",
+  "must": [
+   [
+    "2.5 million",
+    "2.53 million",
+    "2534",
+    "2534000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-23012026-00005 (document_id 38152)",
+  "document_id": 38152,
+  "raw": "2,534",
+  "duplicates": 1,
+  "id": 288
+ },
+ {
+  "category": "financial_results",
+  "company": "TOYO VENTURES HOLDINGS BERHAD",
+  "question": "In TOYO VENTURES HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (1st quarter of the financial year ending 31 Mar 2027), what was the revenue for the current year to date?",
+  "answer": "RM22,236 thousand (RM22,236,000), the current year to date to 30 Jun 2026 (unaudited).",
+  "must": [
+   [
+    "22.2 million",
+    "22.24 million",
+    "22236",
+    "22236000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-19082026-00007 (document_id 11456)",
+  "document_id": 11456,
+  "raw": "22,236",
+  "duplicates": 1,
+  "id": 289
+ },
+ {
+  "category": "financial_results",
+  "company": "UMS HOLDINGS BERHAD",
+  "question": "In UMS HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (1st quarter of the financial year ending 30 Sep 2026), what was the profit/(loss) for the period for the current quarter?",
+  "answer": "RM2,322 thousand (RM2,322,000), the current quarter to 31 Dec 2025 (unaudited).",
+  "must": [
+   [
+    "2.3 million",
+    "2.32 million",
+    "2322",
+    "2322000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-23022026-00018 (document_id 4779)",
+  "document_id": 4779,
+  "raw": "2,322",
+  "duplicates": 1,
+  "id": 290
+ },
+ {
+  "category": "financial_results",
+  "company": "UOA DEVELOPMENT BHD",
+  "question": "In UOA DEVELOPMENT BHD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Dec 2025 (4th quarter of the financial year ending 31 Dec 2025), what was the profit/(loss) before tax for the current quarter?",
+  "answer": "RM279,143 thousand (RM279,143,000), the current quarter to 31 Dec 2025 (unaudited).",
+  "must": [
+   [
+    "279.1 million",
+    "279.14 million",
+    "279143",
+    "279143000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-20022026-00018 (document_id 5463)",
+  "document_id": 5463,
+  "raw": "279,143",
+  "duplicates": 1,
+  "id": 291
+ },
+ {
+  "category": "financial_results",
+  "company": "VANZO HOLDINGS BERHAD",
+  "question": "In VANZO HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (3rd quarter of the financial year ending 30 Sep 2026), what was the profit/(loss) before tax for the current year to date?",
+  "answer": "RM6,150 thousand (RM6,150,000), the current year to date to 30 Jun 2026 (unaudited).",
+  "must": [
+   [
+    "6.15 million",
+    "6.2 million",
+    "6150",
+    "6150000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-14082026-00003 (document_id 11661)",
+  "document_id": 11661,
+  "raw": "6,150",
+  "duplicates": 1,
+  "id": 292
+ },
+ {
+  "category": "financial_results",
+  "company": "WAJA KONSORTIUM BERHAD",
+  "question": "In WAJA KONSORTIUM BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (3rd quarter of the financial year ending 30 Jun 2026), what was the revenue for the current quarter?",
+  "answer": "RM3,743 thousand (RM3,743,000), the current quarter to 31 Mar 2026 (unaudited).",
+  "must": [
+   [
+    "3.7 million",
+    "3.74 million",
+    "3743",
+    "3743000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-19052026-00075 (document_id 38371)",
+  "document_id": 38371,
+  "raw": "3,743",
+  "duplicates": 1,
+  "id": 293
+ },
+ {
+  "category": "financial_results",
+  "company": "WAVEFRONT BERHAD",
+  "question": "In WAVEFRONT BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (4th quarter of the financial year ending 31 Mar 2026), what was the profit/(loss) attributable to ordinary equity holders of the parent for the current quarter?",
+  "answer": "RM104 thousand (RM104,000), the current quarter to 31 Mar 2026 (unaudited).",
+  "must": [
+   [
+    "104",
+    "104000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-28052026-00067 (document_id 9302)",
+  "document_id": 9302,
+  "raw": "104",
+  "duplicates": 1,
+  "id": 294
+ },
+ {
+  "category": "financial_results",
+  "company": "WELLSPIRE HOLDINGS BERHAD",
+  "question": "In WELLSPIRE HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (2nd quarter of the financial year ending 31 Dec 2026), what was the profit/(loss) for the period for the current quarter?",
+  "answer": "RM701 thousand (RM701,000), the current quarter to 30 Jun 2026 (unaudited).",
+  "must": [
+   [
+    "701",
+    "701000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-26082026-00006 (document_id 11880)",
+  "document_id": 11880,
+  "raw": "701",
+  "duplicates": 1,
+  "id": 295
+ },
+ {
+  "category": "financial_results",
+  "company": "WESTPORTS HOLDINGS BERHAD",
+  "question": "In WESTPORTS HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Sep 2026 (3rd quarter of the financial year ending 31 Dec 2026), what was the basic earnings/(loss) per share for the current quarter?",
+  "answer": "9.96 sen, the current quarter to 30 Sep 2026 (unaudited).",
+  "must": [
+   [
+    "9.96"
+   ]
+  ],
+  "source": "Bursa announcement FRA-11052026-00004 (document_id 13711)",
+  "document_id": 13711,
+  "raw": "9.96",
+  "duplicates": 1,
+  "id": 296
+ },
+ {
+  "category": "financial_results",
+  "company": "WINSTAR CAPITAL BERHAD",
+  "question": "In WINSTAR CAPITAL BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (2nd quarter of the financial year ending 31 Dec 2026), what was the revenue for the current quarter?",
+  "answer": "RM81,417 thousand (RM81,417,000), the current quarter to 30 Jun 2026 (unaudited).",
+  "must": [
+   [
+    "81.4 million",
+    "81.42 million",
+    "81417",
+    "81417000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-25082026-00001 (document_id 11912)",
+  "document_id": 11912,
+  "raw": "81,417",
+  "duplicates": 1,
+  "id": 297
+ },
+ {
+  "category": "financial_results",
+  "company": "Y.S.P. SOUTHEAST ASIA HOLDING BERHAD",
+  "question": "In Y.S.P. SOUTHEAST ASIA HOLDING BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (2nd quarter of the financial year ending 31 Dec 2026), what was the profit/(loss) before tax for the current year to date?",
+  "answer": "RM20,503 thousand (RM20,503,000), the current year to date to 30 Jun 2026 (unaudited).",
+  "must": [
+   [
+    "20.5 million",
+    "20.50 million",
+    "20503",
+    "20503000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-06082026-00010 (document_id 38481)",
+  "document_id": 38481,
+  "raw": "20,503",
+  "duplicates": 1,
+  "id": 298
+ },
+ {
+  "category": "financial_results",
+  "company": "YENHER HOLDINGS BERHAD",
+  "question": "In YENHER HOLDINGS BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 30 Jun 2026 (2nd quarter of the financial year ending 31 Dec 2026), what was the profit/(loss) before tax for the current year to date?",
+  "answer": "RM16,440 thousand (RM16,440,000), the current year to date to 30 Jun 2026 (unaudited).",
+  "must": [
+   [
+    "16.4 million",
+    "16.44 million",
+    "16440",
+    "16440000"
+   ]
+  ],
+  "source": "Bursa announcement FRA-24082026-00012 (document_id 11703)",
+  "document_id": 11703,
+  "raw": "16,440",
+  "duplicates": 1,
+  "id": 299
+ },
+ {
+  "category": "financial_results",
+  "company": "YGL CONVERGENCE BERHAD",
+  "question": "In YGL CONVERGENCE BERHAD's quarterly financial results announced on Bursa Malaysia for the financial period ended 31 Mar 2026 (3rd quarter of the financial year ending 30 Jun 2026), what was the profit/(loss) for the period for the current year to date?",
+  "answer": "-RM2,949 thousand (a loss of RM2,949,000), the current year to date to 31 Mar 2026 (unaudited).",
+  "must": [
+   [
+    "2.9 million",
+    "2.95 million",
+    "2949",
+    "2949000"
+   ],
+   [
+    "loss",
+    "-2949",
+    "(2949)",
+    "negative",
+    "deficit",
+    "-rm"
+   ]
+  ],
+  "source": "Bursa announcement FRA-25052026-00007 (document_id 8725)",
+  "document_id": 8725,
+  "raw": "-2,949",
+  "duplicates": 1,
+  "id": 300
+ }
+]

@@ -1,0 +1,39 @@
+CHATBOT QA TOOL - HOW TO USE
+
+Start it: double-click "QA Tool.bat" in this folder.
+
+TAB 1 - QUESTIONS FROM DATABASE
+- First time, or when the password changes: fill in Host, Port, Database, User and Password,
+  then press "Save login". After that, leave Password empty - the saved login is used.
+- Pick "DIVFEX questions" or "Non-DIVFEX questions" and press "Make questions" (about a minute).
+  It writes qa_all.json + questions_divfex.csv + answers_divfex.csv, or
+  qa_other.json + questions_other.csv + answers_other.csv, in this folder (tab 2 uses the .json).
+
+TAB 2 - ASK THE CHATBOT
+- Type the chatbot Host and Port.
+- First time for a port: paste the API key, press "Check key / load agents", pick the agent,
+  press "Save key + agent". After that the key is remembered for that port.
+- Question file: pick qa_all.json or qa_other.json.
+- Find the questions you want with Category, Search, or Numbers (e.g. 1-20, 45).
+  Click or Ctrl-click rows to ask only those; otherwise every question shown is asked.
+- Press "Ask...". Answers are saved in the results folder as
+  <question file>_<host>_<port>_<date-time>.csv
+- "Stop" stops after the current question. "Continue last run" asks the questions that
+  were not asked yet or ended in an error.
+
+TAB 3 - COMPARE ANSWERS
+- Opens by itself after a run, or press "Open results file...".
+- Show "Failed" to see only the misses. Click a row to see the question, expected answer and reply.
+- When the checker is wrong, select the row and press "Mark correct" or "Mark wrong".
+  The summary shows both scores. Marks are saved next to the results file (.review.json).
+- The table shows the Right answer and the Chatbot reply side by side; click a row for the full text.
+- "Print report (PDF)" makes a report of the open results file (scores, results by category,
+  every wrong answer with the right answer next to the reply, and all questions) and opens it,
+  ready to print. It is saved next to the results file as <results file>_report.pdf and includes your marks.
+- "Export shown rows..." saves what you see to a CSV; "Open in Excel" opens the results file.
+
+GOOD TO KNOW
+- The database password and API keys are stored as plain text in your Windows user profile
+  (%APPDATA%\postgresql\pgpass.conf and %APPDATA%\librechat_qa\), not in this folder.
+- Making a question set again replaces the qa_*.json file of that kind in this folder.
+- Needs Python with pg8000 and requests (already installed on this PC).

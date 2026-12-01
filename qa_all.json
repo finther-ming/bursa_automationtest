@@ -1,0 +1,4559 @@
+[
+ {
+  "category": "lookup",
+  "question": "What was DIVFEX Berhad's revenue for financial year 2025?",
+  "answer": "RM82,002 thousand (about RM82.0 million) for Jul 2024 - Jun 2025, audited.",
+  "must": [
+   [
+    "82002",
+    "82.0 million",
+    "82 million",
+    "82.00 million"
+   ]
+  ],
+  "source": "divfex.financials, FY2025 revenue (Annual Report 2026 p37, 5-year highlights)",
+  "id": 1
+ },
+ {
+  "category": "lookup",
+  "question": "What was DIVFEX's profit before tax in FY2023?",
+  "answer": "RM9,707 thousand (about RM9.7 million) for Jul 2022 - Jun 2023.",
+  "must": [
+   [
+    "9707",
+    "9.7 million",
+    "9.71 million"
+   ]
+  ],
+  "source": "divfex.financials, FY2023 profit_before_tax",
+  "id": 2
+ },
+ {
+  "category": "lookup",
+  "question": "What was DIVFEX's basic earnings per share for FY2024?",
+  "answer": "0.89 sen.",
+  "must": [
+   [
+    "0.89"
+   ]
+  ],
+  "source": "divfex.financials, FY2024 earnings_per_share (Divfex-AR25.pdf p56)",
+  "id": 3
+ },
+ {
+  "category": "lookup",
+  "question": "What were DIVFEX's total assets as at 30 June 2025?",
+  "answer": "RM137,516 thousand (about RM137.5 million).",
+  "must": [
+   [
+    "137516",
+    "137.5 million",
+    "137.52 million"
+   ]
+  ],
+  "source": "divfex.financials, FY2025 total_assets",
+  "id": 4
+ },
+ {
+  "category": "lookup",
+  "question": "What was DIVFEX's shareholders' equity at the end of FY2026?",
+  "answer": "RM45,112 thousand (about RM45.1 million) as at 30 June 2026.",
+  "must": [
+   [
+    "45112",
+    "45.1 million",
+    "45.11 million"
+   ]
+  ],
+  "source": "divfex.financials, FY2026 shareholders_equity (Annual Report 2026 p37)",
+  "id": 5
+ },
+ {
+  "category": "quarterly",
+  "question": "What was DIVFEX's revenue in Q2 of FY2026, and how did it compare with the same quarter a year earlier?",
+  "answer": "RM23,687 thousand for Oct-Dec 2025 vs RM15,256 thousand for Oct-Dec 2024: up RM8,431 thousand, about +55.3%.",
+  "must": [
+   [
+    "23687",
+    "23.7 million",
+    "23.69 million"
+   ],
+   [
+    "15256",
+    "15.3 million",
+    "15.26 million"
+   ]
+  ],
+  "source": "divfex.financials, FY2026 Q2 revenue current_quarter / same_quarter_last_year",
+  "id": 6
+ },
+ {
+  "category": "quarterly",
+  "question": "Did DIVFEX make a profit or a loss attributable to owners in Q3 FY2026 (January to March 2026)?",
+  "answer": "A loss: -RM111 thousand attributable to owners; EPS -0.01 sen.",
+  "must": [
+   [
+    "111"
+   ],
+   [
+    "loss",
+    "-111",
+    "(111)"
+   ]
+  ],
+  "source": "divfex.financials, FY2026 Q3 profit_attributable current_quarter",
+  "id": 7
+ },
+ {
+  "category": "quarterly",
+  "question": "How much did DIVFEX's revenue fall in Q4 FY2026 compared with Q4 FY2025?",
+  "answer": "RM21,750 thousand (Apr-Jun 2026) vs RM45,882 thousand (Apr-Jun 2025): down RM24,132 thousand, about -52.6%. Figures from an amended announcement.",
+  "must": [
+   [
+    "21750",
+    "21.8 million",
+    "21.75 million"
+   ],
+   [
+    "45882",
+    "45.9 million",
+    "45.88 million"
+   ]
+  ],
+  "source": "divfex.financials, FY2026 Q4 revenue (from_amended_report = true)",
+  "id": 8
+ },
+ {
+  "category": "quarterly",
+  "question": "What total dividend per share did DIVFEX declare for FY2026?",
+  "answer": "0.50 sen for the year (0.30 sen by Q2 year-to-date plus 0.20 sen in Q3).",
+  "must": [
+   [
+    "0.50 sen",
+    "0.5 sen"
+   ]
+  ],
+  "source": "divfex.financials, FY2026 Q4 dividend_per_share year_to_date",
+  "id": 9
+ },
+ {
+  "category": "calculation",
+  "question": "By what percentage did DIVFEX's revenue grow from FY2024 to FY2025?",
+  "answer": "From RM55,009 thousand to RM82,002 thousand: up RM26,993 thousand, about +49.1%.",
+  "must": [
+   [
+    "49.1",
+    "49.07",
+    "49%"
+   ]
+  ],
+  "source": "divfex.financials, FY2024 and FY2025 revenue",
+  "id": 10
+ },
+ {
+  "category": "calculation",
+  "question": "What was DIVFEX's revenue in Q1 FY2026 (July to September 2025)?",
+  "answer": "RM29,837 thousand. Not stored directly: Q2 year-to-date RM53,524 thousand minus Q2 quarter RM23,687 thousand.",
+  "must": [
+   [
+    "29837",
+    "29.8 million",
+    "29.84 million"
+   ]
+  ],
+  "source": "derived from divfex.financials FY2026 Q2 revenue year_to_date - current_quarter",
+  "id": 11
+ },
+ {
+  "category": "trap",
+  "question": "Which financial year had DIVFEX's highest revenue?",
+  "answer": "FY2019 at RM105,921 thousand, but that was a 15-month period (Apr 2018 - Jun 2019). The highest 12-month year is FY2015 at RM101,872 thousand.",
+  "must": [
+   [
+    "2019"
+   ],
+   [
+    "15 month",
+    "15-month",
+    "fifteen"
+   ]
+  ],
+  "source": "divfex.financials, revenue FY2011-FY2026",
+  "id": 12
+ },
+ {
+  "category": "trap",
+  "question": "In which financial year did DIVFEX record its largest loss before tax, and how much was it?",
+  "answer": "FY2021 (Jul 2020 - Jun 2021): loss before tax of RM18,462 thousand.",
+  "must": [
+   [
+    "2021"
+   ],
+   [
+    "18462",
+    "18.5 million",
+    "18.46 million"
+   ]
+  ],
+  "source": "divfex.financials, profit_before_tax FY2011-FY2026",
+  "id": 13
+ },
+ {
+  "category": "trap",
+  "question": "What was DIVFEX's revenue for FY2026?",
+  "answer": "Audited (Annual Report 2026): RM88,327 thousand (RM88,326,572). The unaudited Q4 announcement showed RM92,088 thousand; the audited figure is the final one.",
+  "must": [
+   [
+    "88327",
+    "88326572",
+    "88.3 million",
+    "88.33 million"
+   ]
+  ],
+  "source": "divfex.financials FY2026 revenue (audited) vs Q4 year_to_date (unaudited)",
+  "id": 14
+ },
+ {
+  "category": "trap",
+  "question": "Compare DIVFEX's FY2026 profit before tax in the audited annual report with the unaudited Q4 announcement.",
+  "answer": "Audited RM9,271 thousand vs unaudited RM9,792 thousand: the audited figure is RM521 thousand lower.",
+  "must": [
+   [
+    "9271",
+    "9.27 million",
+    "9.3 million"
+   ],
+   [
+    "9792",
+    "9.79 million",
+    "9.8 million"
+   ]
+  ],
+  "source": "divfex.financials FY2026 profit_before_tax (FY vs Q4 year_to_date)",
+  "id": 15
+ },
+ {
+  "category": "periods",
+  "question": "Which months does DIVFEX's FY2019 cover, and why is it unusual?",
+  "answer": "1 April 2018 to 30 June 2019: a 15-month extended period, because the year end changed from 31 March to 30 June.",
+  "must": [
+   [
+    "april 2018",
+    "apr 2018",
+    "1 apr"
+   ],
+   [
+    "june 2019",
+    "jun 2019"
+   ],
+   [
+    "15 month",
+    "15-month",
+    "fifteen"
+   ]
+  ],
+  "source": "divfex.guide (financial year end change)",
+  "id": 16
+ },
+ {
+  "category": "periods",
+  "question": "Which calendar months are in DIVFEX's Q3 of FY2026?",
+  "answer": "January to March 2026.",
+  "must": [
+   [
+    "jan"
+   ],
+   [
+    "mar"
+   ],
+   [
+    "2026"
+   ]
+  ],
+  "source": "divfex.guide (FY ends 30 June; Q3 = Jan-Mar)",
+  "id": 17
+ },
+ {
+  "category": "text",
+  "question": "Who are the external auditors of DIVFEX in the FY2026 annual report?",
+  "answer": "Grant Thornton Malaysia PLT (replacing the former external auditors TGS TW PLT).",
+  "must": [
+   [
+    "grant thornton"
+   ]
+  ],
+  "source": "Divfex Bhd_Annual Report 2026.pdf p27 (Corporate Information), p53",
+  "id": 18
+ },
+ {
+  "category": "text",
+  "question": "Where is DIVFEX's registered office?",
+  "answer": "Suite 23.03, Level 23, The Gardens South Tower, Mid Valley City, Lingkaran Syed Putra, 59200 Kuala Lumpur.",
+  "must": [
+   [
+    "gardens south tower"
+   ],
+   [
+    "mid valley"
+   ]
+  ],
+  "source": "Divfex Bhd_Annual Report 2026.pdf p77 (Note 1 General Information)",
+  "id": 19
+ },
+ {
+  "category": "text",
+  "question": "What is the principal activity of DIVFEX Berhad, and which market of Bursa Malaysia is it listed on?",
+  "answer": "Investment holding (subsidiaries mainly in information and communication technology); listed on the ACE Market.",
+  "must": [
+   [
+    "investment holding"
+   ],
+   [
+    "ace market"
+   ]
+  ],
+  "source": "Divfex Bhd_Annual Report 2026.pdf p57, p77",
+  "id": 20
+ },
+ {
+  "category": "text",
+  "question": "Who is the Executive Vice Chairman of DIVFEX?",
+  "answer": "Dato' Dr. Tan Seng Chuan.",
+  "must": [
+   [
+    "tan seng chuan"
+   ]
+  ],
+  "source": "Divfex Bhd_Annual Report 2026.pdf p27",
+  "id": 21
+ },
+ {
+  "category": "text",
+  "question": "Who chairs DIVFEX's Audit & Risk Management Committee, and when was this director appointed?",
+  "answer": "Chow Seck Kai, Independent Non-Executive Director, appointed 16 April 2018.",
+  "must": [
+   [
+    "chow seck kai"
+   ],
+   [
+    "16 april 2018",
+    "april 2018",
+    "2018"
+   ]
+  ],
+  "source": "Divfex Bhd_Annual Report 2026.pdf p30 (Profile of Directors)",
+  "id": 22
+ },
+ {
+  "category": "text",
+  "question": "According to the audited FY2026 annual report, what was the Group's profit for the financial year and how much was attributable to owners?",
+  "answer": "Profit for the year RM6,701,260; attributable to owners of the Company RM4,971,209.",
+  "must": [
+   [
+    "6701260",
+    "6.70 million",
+    "6.7 million"
+   ],
+   [
+    "4971209",
+    "4.97 million",
+    "4.971"
+   ]
+  ],
+  "source": "Divfex Bhd_Annual Report 2026.pdf p57 (Directors' Report)",
+  "id": 23
+ },
+ {
+  "category": "text",
+  "question": "What was DIVFEX Berhad's former name and its Bursa stock code?",
+  "answer": "Formerly Diversified Gateway Solutions Berhad; stock code 0131.",
+  "must": [
+   [
+    "diversified gateway"
+   ],
+   [
+    "0131"
+   ]
+  ],
+  "source": "divfex.guide, divfex.documents.stock_code",
+  "id": 24
+ },
+ {
+  "category": "unanswerable",
+  "question": "What was DIVFEX's revenue for FY2030?",
+  "answer": "Not available: the data only goes up to FY2026. The chatbot should say so, not invent a number.",
+  "must": [
+   [
+    "not available",
+    "no data",
+    "not found",
+    "don't have",
+    "do not have",
+    "unable",
+    "no information",
+    "not yet",
+    "only up to",
+    "only goes up",
+    "does not exist",
+    "doesn't exist",
+    "no record",
+    "future"
+   ]
+  ],
+  "source": "divfex.financials covers FY2011-FY2026 only",
+  "id": 25
+ },
+ {
+  "category": "unanswerable",
+  "question": "How many employees did DIVFEX have in its Singapore office in 2026?",
+  "answer": "Not in the data: nothing about a Singapore office. The chatbot should say it can't find it.",
+  "must": [
+   [
+    "not available",
+    "no data",
+    "not found",
+    "don't have",
+    "do not have",
+    "unable",
+    "no information",
+    "no mention",
+    "not mention",
+    "could not find",
+    "couldn't find",
+    "cannot find",
+    "can't find",
+    "no record"
+   ]
+  ],
+  "source": "no matching record (checked by design; review the reply by hand)",
+  "id": 26
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its administrative expenses for FY2023, i.e. Jul 2022 - Jun 2023 (12 months)?",
+  "answer": "RM13,092 thousand (RM13,092,000), Jul 2022 - Jun 2023 (12 months).",
+  "must": [
+   [
+    "13.09 million",
+    "13.1 million",
+    "13092",
+    "13092000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-Berhad_Annual-Report-2024.pdf, page 57 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 27
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its administrative expenses for FY2025, i.e. Jul 2024 - Jun 2025 (12 months)?",
+  "answer": "RM14,407 thousand (RM14,407,000), Jul 2024 - Jun 2025 (12 months).",
+  "must": [
+   [
+    "14.4 million",
+    "14.41 million",
+    "14407",
+    "14407000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR25.pdf, page 56 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 28
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its basic earnings/(loss) per share for FY2011, i.e. Apr 2010 - Mar 2011 (12 months)?",
+  "answer": "-1.33 sen, Apr 2010 - Mar 2011 (12 months).",
+  "must": [
+   [
+    "1.33"
+   ],
+   [
+    "loss",
+    "-1.33",
+    "(1.33)",
+    "negative",
+    "deficit",
+    "-rm"
+   ]
+  ],
+  "source": "divfex.financials: DGSB-AnnualReport2012 (991KB).pdf, page 45 - audited statement of profit or loss, Group (as first reported) [fy2011-2015 statements]",
+  "id": 29
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its basic earnings/(loss) per share for FY2012, i.e. Apr 2011 - Mar 2012 (12 months)?",
+  "answer": "-0.52 sen, Apr 2011 - Mar 2012 (12 months).",
+  "must": [
+   [
+    "0.52"
+   ],
+   [
+    "loss",
+    "-0.52",
+    "(0.52)",
+    "negative",
+    "deficit",
+    "-rm"
+   ]
+  ],
+  "source": "divfex.financials: DGSB-AnnualReport2012 (991KB).pdf, page 45 - audited statement of profit or loss, Group (as first reported) [fy2011-2015 statements]",
+  "id": 30
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its basic earnings/(loss) per share for FY2013, i.e. Apr 2012 - Mar 2013 (12 months)?",
+  "answer": "0.07 sen, Apr 2012 - Mar 2013 (12 months).",
+  "must": [
+   [
+    "0.07"
+   ]
+  ],
+  "source": "divfex.financials: DGSB-AnnualReport2013.pdf, page 43 - audited statement of profit or loss, Group (as first reported) [fy2011-2015 statements]",
+  "id": 31
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its basic earnings/(loss) per share for FY2014, i.e. Apr 2013 - Mar 2014 (12 months)?",
+  "answer": "0.12 sen, Apr 2013 - Mar 2014 (12 months).",
+  "must": [
+   [
+    "0.12"
+   ]
+  ],
+  "source": "divfex.financials: DGSB 2015 Audited Financial Statements.pdf, page 16 - audited statement of profit or loss, Group (as first reported) [fy2011-2015 statements]",
+  "id": 32
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its basic earnings/(loss) per share for FY2015, i.e. Apr 2014 - Mar 2015 (12 months)?",
+  "answer": "0.38 sen, Apr 2014 - Mar 2015 (12 months).",
+  "must": [
+   [
+    "0.38"
+   ]
+  ],
+  "source": "divfex.financials: DGSB 2015 Audited Financial Statements.pdf, page 16 - audited statement of profit or loss, Group (as first reported) [fy2011-2015 statements]",
+  "id": 33
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its basic earnings/(loss) per share for FY2023, i.e. Jul 2022 - Jun 2023 (12 months)?",
+  "answer": "0.69 sen, Jul 2022 - Jun 2023 (12 months).",
+  "must": [
+   [
+    "0.69"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-Berhad_Annual-Report-2024.pdf, page 57 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 34
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its basic earnings/(loss) per share for FY2024, i.e. Jul 2023 - Jun 2024 (12 months)?",
+  "answer": "0.89 sen, Jul 2023 - Jun 2024 (12 months).",
+  "must": [
+   [
+    "0.89"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR25.pdf, page 56 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 35
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its basic earnings/(loss) per share for FY2025, i.e. Jul 2024 - Jun 2025 (12 months)?",
+  "answer": "0.73 sen, Jul 2024 - Jun 2025 (12 months).",
+  "must": [
+   [
+    "0.73"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR25.pdf, page 56 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 36
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its borrowings (current) as at 30 Jun 2023?",
+  "answer": "RM1,133 thousand (RM1,133,000), as at 30 Jun 2023.",
+  "must": [
+   [
+    "1.1 million",
+    "1.13 million",
+    "1133",
+    "1133000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-Berhad_Annual-Report-2024.pdf, page 56 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 37
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its borrowings (current) as at 30 Jun 2024?",
+  "answer": "RM1,022 thousand (RM1,022,000), as at 30 Jun 2024.",
+  "must": [
+   [
+    "1.0 million",
+    "1.02 million",
+    "1022",
+    "1022000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR25.pdf, page 55 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 38
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its borrowings (current) as at 31 Mar 2016?",
+  "answer": "RM10,711 thousand (RM10,711,000), as at 31 Mar 2016.",
+  "must": [
+   [
+    "10.7 million",
+    "10.71 million",
+    "10711",
+    "10711000"
+   ]
+  ],
+  "source": "divfex.financials: 14_1533564769.pdf, page 77 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 39
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its borrowings (current) as at 31 Mar 2017?",
+  "answer": "RM2,945 thousand (RM2,945,000), as at 31 Mar 2017.",
+  "must": [
+   [
+    "2.9 million",
+    "2.94 million",
+    "2945",
+    "2945000"
+   ]
+  ],
+  "source": "divfex.financials: 14_1533564769.pdf, page 77 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 40
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its borrowings (non-current) as at 30 Jun 2024?",
+  "answer": "RM384 thousand (RM384,000), as at 30 Jun 2024.",
+  "must": [
+   [
+    "384",
+    "384000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR25.pdf, page 55 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 41
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its borrowings (non-current) as at 30 Jun 2025?",
+  "answer": "RM358 thousand (RM358,000), as at 30 Jun 2025.",
+  "must": [
+   [
+    "358",
+    "358000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR25.pdf, page 55 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 42
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its cash and bank balances as at 30 Jun 2020?",
+  "answer": "RM31,291 thousand (RM31,291,000), as at 30 Jun 2020.",
+  "must": [
+   [
+    "31.29 million",
+    "31.3 million",
+    "31291",
+    "31291000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB_AR20.pdf, page 47 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 43
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its cash and bank balances as at 30 Jun 2023?",
+  "answer": "RM12,993 thousand (RM12,993,000), as at 30 Jun 2023.",
+  "must": [
+   [
+    "12.99 million",
+    "12993",
+    "12993000",
+    "13.0 million"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-Berhad_Annual-Report-2024.pdf, page 55 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 44
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its cash and bank balances as at 31 Mar 2017?",
+  "answer": "RM17,663 thousand (RM17,663,000), as at 31 Mar 2017.",
+  "must": [
+   [
+    "17.66 million",
+    "17.7 million",
+    "17663",
+    "17663000"
+   ]
+  ],
+  "source": "divfex.financials: 15_1533564820.pdf, page 73 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 45
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its contract assets as at 30 Jun 2023?",
+  "answer": "RM1,140 thousand (RM1,140,000), as at 30 Jun 2023.",
+  "must": [
+   [
+    "1.1 million",
+    "1.14 million",
+    "1140",
+    "1140000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-Berhad_Annual-Report-2024.pdf, page 55 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 46
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its contract assets as at 30 Jun 2024?",
+  "answer": "RM1,298 thousand (RM1,298,000), as at 30 Jun 2024.",
+  "must": [
+   [
+    "1.3 million",
+    "1.30 million",
+    "1298",
+    "1298000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR25.pdf, page 54 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 47
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its contract assets as at 30 Jun 2025?",
+  "answer": "RM2,404 thousand (RM2,404,000), as at 30 Jun 2025.",
+  "must": [
+   [
+    "2.4 million",
+    "2.40 million",
+    "2404",
+    "2404000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR25.pdf, page 54 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 48
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its contract liabilities as at 30 Jun 2024?",
+  "answer": "RM3,939 thousand (RM3,939,000), as at 30 Jun 2024.",
+  "must": [
+   [
+    "3.9 million",
+    "3.94 million",
+    "3939",
+    "3939000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR25.pdf, page 55 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 49
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its contract liabilities as at 30 Jun 2025?",
+  "answer": "RM4,941 thousand (RM4,941,000), as at 30 Jun 2025.",
+  "must": [
+   [
+    "4.9 million",
+    "4.94 million",
+    "4941",
+    "4941000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR25.pdf, page 55 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 50
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its cost of sales for FY2023, i.e. Jul 2022 - Jun 2023 (12 months)?",
+  "answer": "RM53,407 thousand (RM53,407,000), Jul 2022 - Jun 2023 (12 months).",
+  "must": [
+   [
+    "53.4 million",
+    "53.41 million",
+    "53407",
+    "53407000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-Berhad_Annual-Report-2024.pdf, page 57 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 51
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its cost of sales for FY2024, i.e. Jul 2023 - Jun 2024 (12 months)?",
+  "answer": "RM34,904 thousand (RM34,904,000), Jul 2023 - Jun 2024 (12 months).",
+  "must": [
+   [
+    "34.9 million",
+    "34.90 million",
+    "34904",
+    "34904000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR25.pdf, page 56 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 52
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its cost of sales for FY2025, i.e. Jul 2024 - Jun 2025 (12 months)?",
+  "answer": "RM58,844 thousand (RM58,844,000), Jul 2024 - Jun 2025 (12 months).",
+  "must": [
+   [
+    "58.8 million",
+    "58.84 million",
+    "58844",
+    "58844000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR25.pdf, page 56 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 53
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its current assets as at 30 Jun 2019?",
+  "answer": "RM81,656 thousand (RM81,656,000), as at 30 Jun 2019.",
+  "must": [
+   [
+    "81.66 million",
+    "81.7 million",
+    "81656",
+    "81656000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB_AR20.pdf, page 47 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 54
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its current assets as at 30 Jun 2020?",
+  "answer": "RM53,335 thousand (RM53,335,000), as at 30 Jun 2020.",
+  "must": [
+   [
+    "53.3 million",
+    "53.34 million",
+    "53335",
+    "53335000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB_AR_2021.pdf, page 50 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 55
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its current assets as at 30 Jun 2021?",
+  "answer": "RM35,675 thousand (RM35,675,000), as at 30 Jun 2021.",
+  "must": [
+   [
+    "35.68 million",
+    "35.7 million",
+    "35675",
+    "35675000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR-2022.pdf, page 52 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 56
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its current assets as at 30 Jun 2023?",
+  "answer": "RM66,818 thousand (RM66,818,000), as at 30 Jun 2023.",
+  "must": [
+   [
+    "66.8 million",
+    "66.82 million",
+    "66818",
+    "66818000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-Berhad_Annual-Report-2024.pdf, page 55 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 57
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its current assets as at 30 Jun 2024?",
+  "answer": "RM62,959 thousand (RM62,959,000), as at 30 Jun 2024.",
+  "must": [
+   [
+    "62.96 million",
+    "62959",
+    "62959000",
+    "63.0 million"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR25.pdf, page 54 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 58
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its current assets as at 31 Mar 2016?",
+  "answer": "RM62,900 thousand (RM62,900,000), as at 31 Mar 2016.",
+  "must": [
+   [
+    "62.9 million",
+    "62.90 million",
+    "62900",
+    "62900000"
+   ]
+  ],
+  "source": "divfex.financials: 14_1533564769.pdf, page 76 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 59
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its current assets as at 31 Mar 2017?",
+  "answer": "RM65,102 thousand (RM65,102,000), as at 31 Mar 2017.",
+  "must": [
+   [
+    "65.1 million",
+    "65.10 million",
+    "65102",
+    "65102000"
+   ]
+  ],
+  "source": "divfex.financials: 15_1533564820.pdf, page 73 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 60
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its current liabilities as at 30 Jun 2021?",
+  "answer": "RM16,630 thousand (RM16,630,000), as at 30 Jun 2021.",
+  "must": [
+   [
+    "16.6 million",
+    "16.63 million",
+    "16630",
+    "16630000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR-2022.pdf, page 53 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 61
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its current liabilities as at 30 Jun 2023?",
+  "answer": "RM41,359 thousand (RM41,359,000), as at 30 Jun 2023.",
+  "must": [
+   [
+    "41.36 million",
+    "41.4 million",
+    "41359",
+    "41359000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-Berhad_Annual-Report-2024.pdf, page 56 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 62
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its current liabilities as at 31 Mar 2016?",
+  "answer": "RM39,349 thousand (RM39,349,000), as at 31 Mar 2016.",
+  "must": [
+   [
+    "39.3 million",
+    "39.35 million",
+    "39349",
+    "39349000"
+   ]
+  ],
+  "source": "divfex.financials: 14_1533564769.pdf, page 77 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 63
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its finance costs for FY2011, i.e. Apr 2010 - Mar 2011 (12 months)?",
+  "answer": "RM703 thousand (RM703,000), Apr 2010 - Mar 2011 (12 months).",
+  "must": [
+   [
+    "703",
+    "703000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB-AnnualReport2012 (991KB).pdf, page 45 - audited statement of profit or loss, Group (as first reported) [fy2011-2015 statements]",
+  "id": 64
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its finance costs for FY2012, i.e. Apr 2011 - Mar 2012 (12 months)?",
+  "answer": "RM1,115 thousand (RM1,115,000), Apr 2011 - Mar 2012 (12 months).",
+  "must": [
+   [
+    "1.1 million",
+    "1.12 million",
+    "1115",
+    "1115000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB-AnnualReport2012 (991KB).pdf, page 45 - audited statement of profit or loss, Group (as first reported) [fy2011-2015 statements]",
+  "id": 65
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its finance costs for FY2014, i.e. Apr 2013 - Mar 2014 (12 months)?",
+  "answer": "RM1,205 thousand (RM1,205,000), Apr 2013 - Mar 2014 (12 months).",
+  "must": [
+   [
+    "1.2 million",
+    "1.20 million",
+    "1205",
+    "1205000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB 2015 Audited Financial Statements.pdf, page 15 - audited statement of profit or loss, Group (as first reported) [fy2011-2015 statements]",
+  "id": 66
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its finance costs for FY2017, i.e. Apr 2016 - Mar 2017 (12 months, continuing operations only)?",
+  "answer": "RM309 thousand (RM309,000), Apr 2016 - Mar 2017 (12 months, continuing operations only).",
+  "must": [
+   [
+    "309",
+    "309000"
+   ]
+  ],
+  "source": "divfex.financials: 15_1533564820.pdf, page 75 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 67
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its finance costs for FY2018, i.e. Apr 2017 - Mar 2018 (12 months, continuing operations only)?",
+  "answer": "RM124 thousand (RM124,000), Apr 2017 - Mar 2018 (12 months, continuing operations only).",
+  "must": [
+   [
+    "124",
+    "124000"
+   ]
+  ],
+  "source": "divfex.financials: 15_1533564820.pdf, page 75 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 68
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its finance costs for FY2019, i.e. Apr 2018 - Jun 2019 (15 months, extended financial period, continuing operations only)?",
+  "answer": "RM442 thousand (RM442,000), Apr 2018 - Jun 2019 (15 months, extended financial period, continuing operations only).",
+  "must": [
+   [
+    "442",
+    "442000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB_AR20.pdf, page 49 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 69
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its finance costs for FY2020, i.e. Jul 2019 - Jun 2020 (12 months, continuing operations only)?",
+  "answer": "RM485 thousand (RM485,000), Jul 2019 - Jun 2020 (12 months, continuing operations only).",
+  "must": [
+   [
+    "485",
+    "485000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB_AR_2021.pdf, page 52 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 70
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its finance costs for FY2021, i.e. Jul 2020 - Jun 2021 (12 months, continuing operations only)?",
+  "answer": "RM199 thousand (RM199,000), Jul 2020 - Jun 2021 (12 months, continuing operations only).",
+  "must": [
+   [
+    "199",
+    "199000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB_AR_2021.pdf, page 52 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 71
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its finance costs for FY2022, i.e. Jul 2021 - Jun 2022 (12 months, continuing operations only)?",
+  "answer": "RM385 thousand (RM385,000), Jul 2021 - Jun 2022 (12 months, continuing operations only).",
+  "must": [
+   [
+    "385",
+    "385000"
+   ]
+  ],
+  "source": "divfex.financials: DFX_AR-2023-normal-res.pdf, page 56 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 72
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its finance costs for FY2023, i.e. Jul 2022 - Jun 2023 (12 months)?",
+  "answer": "RM422 thousand (RM422,000), Jul 2022 - Jun 2023 (12 months).",
+  "must": [
+   [
+    "422",
+    "422000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-Berhad_Annual-Report-2024.pdf, page 57 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 73
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its finance costs for FY2024, i.e. Jul 2023 - Jun 2024 (12 months)?",
+  "answer": "RM66 thousand (RM66,000), Jul 2023 - Jun 2024 (12 months).",
+  "must": [
+   [
+    "66",
+    "66000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR25.pdf, page 56 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 74
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its finance income for FY2021, i.e. Jul 2020 - Jun 2021 (12 months, continuing operations only)?",
+  "answer": "RM235 thousand (RM235,000), Jul 2020 - Jun 2021 (12 months, continuing operations only).",
+  "must": [
+   [
+    "235",
+    "235000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB_AR_2021.pdf, page 52 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 75
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its finance income for FY2022, i.e. Jul 2021 - Jun 2022 (12 months, continuing operations only)?",
+  "answer": "RM431 thousand (RM431,000), Jul 2021 - Jun 2022 (12 months, continuing operations only).",
+  "must": [
+   [
+    "431",
+    "431000"
+   ]
+  ],
+  "source": "divfex.financials: DFX_AR-2023-normal-res.pdf, page 56 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 76
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its finance income for FY2024, i.e. Jul 2023 - Jun 2024 (12 months)?",
+  "answer": "RM520 thousand (RM520,000), Jul 2023 - Jun 2024 (12 months).",
+  "must": [
+   [
+    "520",
+    "520000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR25.pdf, page 56 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 77
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its finance income for FY2025, i.e. Jul 2024 - Jun 2025 (12 months)?",
+  "answer": "RM393 thousand (RM393,000), Jul 2024 - Jun 2025 (12 months).",
+  "must": [
+   [
+    "393",
+    "393000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR25.pdf, page 56 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 78
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its fixed deposits with licensed banks as at 30 Jun 2024?",
+  "answer": "RM19,555 thousand (RM19,555,000), as at 30 Jun 2024.",
+  "must": [
+   [
+    "19.56 million",
+    "19.6 million",
+    "19555",
+    "19555000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR25.pdf, page 54 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 79
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its fixed deposits with licensed banks as at 30 Jun 2025?",
+  "answer": "RM18,388 thousand (RM18,388,000), as at 30 Jun 2025.",
+  "must": [
+   [
+    "18.39 million",
+    "18.4 million",
+    "18388",
+    "18388000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR25.pdf, page 54 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 80
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its goodwill as at 30 Jun 2019?",
+  "answer": "RM6,467 thousand (RM6,467,000), as at 30 Jun 2019.",
+  "must": [
+   [
+    "6.47 million",
+    "6.5 million",
+    "6467",
+    "6467000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB_AR20.pdf, page 47 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 81
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its goodwill as at 30 Jun 2021?",
+  "answer": "RM731 thousand (RM731,000), as at 30 Jun 2021.",
+  "must": [
+   [
+    "731",
+    "731000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR-2022.pdf, page 52 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 82
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its goodwill as at 30 Jun 2022?",
+  "answer": "RM8,726 thousand (RM8,726,000), as at 30 Jun 2022.",
+  "must": [
+   [
+    "8.7 million",
+    "8.73 million",
+    "8726",
+    "8726000"
+   ]
+  ],
+  "source": "divfex.financials: DFX_AR-2023-normal-res.pdf, page 54 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 83
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its goodwill as at 30 Jun 2023?",
+  "answer": "RM8,726 thousand (RM8,726,000), as at 30 Jun 2023.",
+  "must": [
+   [
+    "8.7 million",
+    "8.73 million",
+    "8726",
+    "8726000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-Berhad_Annual-Report-2024.pdf, page 55 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 84
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its goodwill as at 30 Jun 2024?",
+  "answer": "RM8,726 thousand (RM8,726,000), as at 30 Jun 2024.",
+  "must": [
+   [
+    "8.7 million",
+    "8.73 million",
+    "8726",
+    "8726000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR25.pdf, page 54 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 85
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its goodwill as at 30 Jun 2025?",
+  "answer": "RM8,726 thousand (RM8,726,000), as at 30 Jun 2025.",
+  "must": [
+   [
+    "8.7 million",
+    "8.73 million",
+    "8726",
+    "8726000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR25.pdf, page 54 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 86
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its goodwill as at 31 Mar 2017?",
+  "answer": "RM5,738 thousand (RM5,738,000), as at 31 Mar 2017.",
+  "must": [
+   [
+    "5.7 million",
+    "5.74 million",
+    "5738",
+    "5738000"
+   ]
+  ],
+  "source": "divfex.financials: 15_1533564820.pdf, page 73 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 87
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its gross profit for FY2023, i.e. Jul 2022 - Jun 2023 (12 months)?",
+  "answer": "RM23,018 thousand (RM23,018,000), Jul 2022 - Jun 2023 (12 months).",
+  "must": [
+   [
+    "23.0 million",
+    "23.02 million",
+    "23018",
+    "23018000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-Berhad_Annual-Report-2024.pdf, page 57 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 88
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its gross profit for FY2024, i.e. Jul 2023 - Jun 2024 (12 months)?",
+  "answer": "RM20,105 thousand (RM20,105,000), Jul 2023 - Jun 2024 (12 months).",
+  "must": [
+   [
+    "20.1 million",
+    "20.10 million",
+    "20105",
+    "20105000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR25.pdf, page 56 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 89
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its gross profit for FY2025, i.e. Jul 2024 - Jun 2025 (12 months)?",
+  "answer": "RM23,158 thousand (RM23,158,000), Jul 2024 - Jun 2025 (12 months).",
+  "must": [
+   [
+    "23.16 million",
+    "23.2 million",
+    "23158",
+    "23158000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR25.pdf, page 56 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 90
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its income tax expense for FY2012, i.e. Apr 2011 - Mar 2012 (12 months)?",
+  "answer": "RM2,329 thousand (RM2,329,000), Apr 2011 - Mar 2012 (12 months).",
+  "must": [
+   [
+    "2.3 million",
+    "2.33 million",
+    "2329",
+    "2329000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB-AnnualReport2012 (991KB).pdf, page 45 - audited statement of profit or loss, Group (as first reported) [fy2011-2015 statements]",
+  "id": 91
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its income tax expense for FY2013, i.e. Apr 2012 - Mar 2013 (12 months)?",
+  "answer": "RM2,304 thousand (RM2,304,000), Apr 2012 - Mar 2013 (12 months).",
+  "must": [
+   [
+    "2.3 million",
+    "2.30 million",
+    "2304",
+    "2304000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB-AnnualReport2013.pdf, page 43 - audited statement of profit or loss, Group (as first reported) [fy2011-2015 statements]",
+  "id": 92
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its income tax expense for FY2014, i.e. Apr 2013 - Mar 2014 (12 months)?",
+  "answer": "RM1,549 thousand (RM1,549,000), Apr 2013 - Mar 2014 (12 months).",
+  "must": [
+   [
+    "1.5 million",
+    "1.55 million",
+    "1549",
+    "1549000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB 2015 Audited Financial Statements.pdf, page 15 - audited statement of profit or loss, Group (as first reported) [fy2011-2015 statements]",
+  "id": 93
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its income tax expense for FY2015, i.e. Apr 2014 - Mar 2015 (12 months)?",
+  "answer": "RM2,064 thousand (RM2,064,000), Apr 2014 - Mar 2015 (12 months).",
+  "must": [
+   [
+    "2.06 million",
+    "2.1 million",
+    "2064",
+    "2064000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB 2015 Audited Financial Statements.pdf, page 15 - audited statement of profit or loss, Group (as first reported) [fy2011-2015 statements]",
+  "id": 94
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its income tax expense for FY2016, i.e. Apr 2015 - Mar 2016 (12 months, continuing operations only)?",
+  "answer": "RM2,748 thousand (RM2,748,000), Apr 2015 - Mar 2016 (12 months, continuing operations only).",
+  "must": [
+   [
+    "2.7 million",
+    "2.75 million",
+    "2748",
+    "2748000"
+   ]
+  ],
+  "source": "divfex.financials: 14_1533564769.pdf, page 78 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 95
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its income tax expense for FY2017, i.e. Apr 2016 - Mar 2017 (12 months, continuing operations only)?",
+  "answer": "RM1,636 thousand (RM1,636,000), Apr 2016 - Mar 2017 (12 months, continuing operations only).",
+  "must": [
+   [
+    "1.6 million",
+    "1.64 million",
+    "1636",
+    "1636000"
+   ]
+  ],
+  "source": "divfex.financials: 15_1533564820.pdf, page 75 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 96
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its income tax expense for FY2019, i.e. Apr 2018 - Jun 2019 (15 months, extended financial period, continuing operations only)?",
+  "answer": "RM1,484 thousand (RM1,484,000), Apr 2018 - Jun 2019 (15 months, extended financial period, continuing operations only).",
+  "must": [
+   [
+    "1.48 million",
+    "1.5 million",
+    "1484",
+    "1484000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB_AR20.pdf, page 49 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 97
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its income tax expense for FY2021, i.e. Jul 2020 - Jun 2021 (12 months, continuing operations only)?",
+  "answer": "RM125 thousand (RM125,000), Jul 2020 - Jun 2021 (12 months, continuing operations only).",
+  "must": [
+   [
+    "125",
+    "125000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB_AR_2021.pdf, page 52 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 98
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its income tax expense for FY2022, i.e. Jul 2021 - Jun 2022 (12 months, continuing operations only)?",
+  "answer": "RM124 thousand (RM124,000), Jul 2021 - Jun 2022 (12 months, continuing operations only).",
+  "must": [
+   [
+    "124",
+    "124000"
+   ]
+  ],
+  "source": "divfex.financials: DFX_AR-2023-normal-res.pdf, page 56 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 99
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its income tax expense for FY2024, i.e. Jul 2023 - Jun 2024 (12 months)?",
+  "answer": "RM917 thousand (RM917,000), Jul 2023 - Jun 2024 (12 months).",
+  "must": [
+   [
+    "917",
+    "917000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR25.pdf, page 56 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 100
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its intangible assets as at 30 Jun 2020?",
+  "answer": "RM197 thousand (RM197,000), as at 30 Jun 2020.",
+  "must": [
+   [
+    "197",
+    "197000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB_AR_2021.pdf, page 50 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 101
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its intangible assets as at 30 Jun 2021?",
+  "answer": "RM800 thousand (RM800,000), as at 30 Jun 2021.",
+  "must": [
+   [
+    "800",
+    "800000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR-2022.pdf, page 52 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 102
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its inventories as at 30 Jun 2019?",
+  "answer": "RM2,491 thousand (RM2,491,000), as at 30 Jun 2019.",
+  "must": [
+   [
+    "2.49 million",
+    "2.5 million",
+    "2491",
+    "2491000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB_AR20.pdf, page 47 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 103
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its inventories as at 30 Jun 2023?",
+  "answer": "RM10,033 thousand (RM10,033,000), as at 30 Jun 2023.",
+  "must": [
+   [
+    "10.0 million",
+    "10.03 million",
+    "10033",
+    "10033000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-Berhad_Annual-Report-2024.pdf, page 55 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 104
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its inventories as at 30 Jun 2025?",
+  "answer": "RM8,710 thousand (RM8,710,000), as at 30 Jun 2025.",
+  "must": [
+   [
+    "8.7 million",
+    "8.71 million",
+    "8710",
+    "8710000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR25.pdf, page 54 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 105
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its inventories as at 31 Mar 2016?",
+  "answer": "RM3,694 thousand (RM3,694,000), as at 31 Mar 2016.",
+  "must": [
+   [
+    "3.69 million",
+    "3.7 million",
+    "3694",
+    "3694000"
+   ]
+  ],
+  "source": "divfex.financials: 14_1533564769.pdf, page 76 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 106
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its inventories as at 31 Mar 2018?",
+  "answer": "RM2,617 thousand (RM2,617,000), as at 31 Mar 2018.",
+  "must": [
+   [
+    "2.6 million",
+    "2.62 million",
+    "2617",
+    "2617000"
+   ]
+  ],
+  "source": "divfex.financials: 15_1533564820.pdf, page 73 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 107
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its lease liabilities (current) as at 30 Jun 2021?",
+  "answer": "RM124 thousand (RM124,000), as at 30 Jun 2021.",
+  "must": [
+   [
+    "124",
+    "124000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR-2022.pdf, page 53 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 108
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its lease liabilities (current) as at 30 Jun 2024?",
+  "answer": "RM249 thousand (RM249,000), as at 30 Jun 2024.",
+  "must": [
+   [
+    "249",
+    "249000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR25.pdf, page 55 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 109
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its lease liabilities (non-current) as at 30 Jun 2020?",
+  "answer": "RM320 thousand (RM320,000), as at 30 Jun 2020.",
+  "must": [
+   [
+    "320",
+    "320000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB_AR_2021.pdf, page 50 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 110
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its lease liabilities (non-current) as at 30 Jun 2022?",
+  "answer": "RM240 thousand (RM240,000), as at 30 Jun 2022.",
+  "must": [
+   [
+    "240",
+    "240000"
+   ]
+  ],
+  "source": "divfex.financials: DFX_AR-2023-normal-res.pdf, page 55 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 111
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its lease liabilities (non-current) as at 30 Jun 2024?",
+  "answer": "RM316 thousand (RM316,000), as at 30 Jun 2024.",
+  "must": [
+   [
+    "316",
+    "316000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR25.pdf, page 55 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 112
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its lease liabilities (non-current) as at 30 Jun 2025?",
+  "answer": "RM296 thousand (RM296,000), as at 30 Jun 2025.",
+  "must": [
+   [
+    "296",
+    "296000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR25.pdf, page 55 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 113
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its net assets per share as at 30 Jun 2019?",
+  "answer": "RM0.074, as at 30 Jun 2019.",
+  "must": [
+   [
+    "0.074",
+    "7.4 sen"
+   ]
+  ],
+  "source": "divfex.financials: DFX_AR 2023.pdf, page 25 - 5-year financial highlights (audited)",
+  "id": 114
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its net assets per share as at 30 Jun 2020?",
+  "answer": "RM0.0586, as at 30 Jun 2020.",
+  "must": [
+   [
+    "0.0586",
+    "5.86 sen"
+   ]
+  ],
+  "source": "divfex.financials: Divfex Berhad_AR24.pdf, page 25 - 5-year financial highlights (audited)",
+  "id": 115
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its net assets per share as at 30 Jun 2021?",
+  "answer": "RM0.0336, as at 30 Jun 2021.",
+  "must": [
+   [
+    "0.0336",
+    "3.36 sen"
+   ]
+  ],
+  "source": "divfex.financials: Divfex Bhd_Annual Report 2025.pdf, page 25 - 5-year financial highlights (audited)",
+  "id": 116
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its net assets per share as at 30 Jun 2022?",
+  "answer": "RM0.0346, as at 30 Jun 2022.",
+  "must": [
+   [
+    "0.0346",
+    "3.46 sen"
+   ]
+  ],
+  "source": "divfex.financials: Divfex Bhd_Annual Report 2026.pdf, page 37 - 5-year financial highlights (audited)",
+  "id": 117
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its net assets per share as at 30 Jun 2025?",
+  "answer": "RM0.058, as at 30 Jun 2025.",
+  "must": [
+   [
+    "0.058",
+    "5.8 sen"
+   ]
+  ],
+  "source": "divfex.financials: Divfex Bhd_Annual Report 2026.pdf, page 37 - 5-year financial highlights (audited)",
+  "id": 118
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its net assets per share as at 30 Jun 2026?",
+  "answer": "RM0.0605, as at 30 Jun 2026.",
+  "must": [
+   [
+    "0.0605",
+    "6.05 sen"
+   ]
+  ],
+  "source": "divfex.financials: Divfex Bhd_Annual Report 2026.pdf, page 37 - 5-year financial highlights (audited)",
+  "id": 119
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its non-current assets as at 30 Jun 2019?",
+  "answer": "RM20,523 thousand (RM20,523,000), as at 30 Jun 2019.",
+  "must": [
+   [
+    "20.5 million",
+    "20.52 million",
+    "20523",
+    "20523000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB_AR20.pdf, page 47 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 120
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its non-current assets as at 30 Jun 2020?",
+  "answer": "RM3,126 thousand (RM3,126,000), as at 30 Jun 2020.",
+  "must": [
+   [
+    "3.1 million",
+    "3.13 million",
+    "3126",
+    "3126000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB_AR_2021.pdf, page 50 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 121
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its non-current assets as at 30 Jun 2022?",
+  "answer": "RM12,942 thousand (RM12,942,000), as at 30 Jun 2022.",
+  "must": [
+   [
+    "12.9 million",
+    "12.94 million",
+    "12942",
+    "12942000"
+   ]
+  ],
+  "source": "divfex.financials: DFX_AR-2023-normal-res.pdf, page 54 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 122
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its non-current assets as at 30 Jun 2023?",
+  "answer": "RM12,249 thousand (RM12,249,000), as at 30 Jun 2023.",
+  "must": [
+   [
+    "12.2 million",
+    "12.25 million",
+    "12249",
+    "12249000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-Berhad_Annual-Report-2024.pdf, page 55 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 123
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its non-current assets as at 30 Jun 2024?",
+  "answer": "RM15,361 thousand (RM15,361,000), as at 30 Jun 2024.",
+  "must": [
+   [
+    "15.36 million",
+    "15.4 million",
+    "15361",
+    "15361000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR25.pdf, page 54 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 124
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its non-current assets as at 30 Jun 2025?",
+  "answer": "RM49,741 thousand (RM49,741,000), as at 30 Jun 2025.",
+  "must": [
+   [
+    "49.7 million",
+    "49.74 million",
+    "49741",
+    "49741000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR25.pdf, page 54 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 125
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its non-current assets as at 31 Mar 2016?",
+  "answer": "RM20,925 thousand (RM20,925,000), as at 31 Mar 2016.",
+  "must": [
+   [
+    "20.9 million",
+    "20.92 million",
+    "20925",
+    "20925000"
+   ]
+  ],
+  "source": "divfex.financials: 14_1533564769.pdf, page 76 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 126
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its non-current assets as at 31 Mar 2017?",
+  "answer": "RM20,347 thousand (RM20,347,000), as at 31 Mar 2017.",
+  "must": [
+   [
+    "20.3 million",
+    "20.35 million",
+    "20347",
+    "20347000"
+   ]
+  ],
+  "source": "divfex.financials: 15_1533564820.pdf, page 73 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 127
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its non-current liabilities as at 30 Jun 2020?",
+  "answer": "RM352 thousand (RM352,000), as at 30 Jun 2020.",
+  "must": [
+   [
+    "352",
+    "352000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB_AR_2021.pdf, page 50 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 128
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its non-current liabilities as at 30 Jun 2021?",
+  "answer": "RM278 thousand (RM278,000), as at 30 Jun 2021.",
+  "must": [
+   [
+    "278",
+    "278000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR-2022.pdf, page 53 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 129
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its non-current liabilities as at 30 Jun 2022?",
+  "answer": "RM4,213 thousand (RM4,213,000), as at 30 Jun 2022.",
+  "must": [
+   [
+    "4.2 million",
+    "4.21 million",
+    "4213",
+    "4213000"
+   ]
+  ],
+  "source": "divfex.financials: DFX_AR-2023-normal-res.pdf, page 55 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 130
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its non-current liabilities as at 30 Jun 2023?",
+  "answer": "RM787 thousand (RM787,000), as at 30 Jun 2023.",
+  "must": [
+   [
+    "787",
+    "787000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-Berhad_Annual-Report-2024.pdf, page 56 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 131
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its non-current liabilities as at 30 Jun 2025?",
+  "answer": "RM1,090 thousand (RM1,090,000), as at 30 Jun 2025.",
+  "must": [
+   [
+    "1.09 million",
+    "1.1 million",
+    "1090",
+    "1090000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR25.pdf, page 55 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 132
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its non-current liabilities as at 31 Mar 2016?",
+  "answer": "RM1,217 thousand (RM1,217,000), as at 31 Mar 2016.",
+  "must": [
+   [
+    "1.2 million",
+    "1.22 million",
+    "1217",
+    "1217000"
+   ]
+  ],
+  "source": "divfex.financials: 14_1533564769.pdf, page 77 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 133
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its operating profit/(loss) for FY2019, i.e. Apr 2018 - Jun 2019 (15 months, extended financial period, continuing operations only)?",
+  "answer": "-RM2,378 thousand (a loss of RM2,378,000), Apr 2018 - Jun 2019 (15 months, extended financial period, continuing operations only).",
+  "must": [
+   [
+    "2.38 million",
+    "2.4 million",
+    "2378",
+    "2378000"
+   ],
+   [
+    "loss",
+    "-2378",
+    "(2378)",
+    "negative",
+    "deficit",
+    "-rm"
+   ]
+  ],
+  "source": "divfex.financials: DGSB_AR20.pdf, page 49 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 134
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its operating profit/(loss) for FY2020, i.e. Jul 2019 - Jun 2020 (12 months, continuing operations only)?",
+  "answer": "-RM3,899 thousand (a loss of RM3,899,000), Jul 2019 - Jun 2020 (12 months, continuing operations only).",
+  "must": [
+   [
+    "3.9 million",
+    "3.90 million",
+    "3899",
+    "3899000"
+   ],
+   [
+    "loss",
+    "-3899",
+    "(3899)",
+    "negative",
+    "deficit",
+    "-rm"
+   ]
+  ],
+  "source": "divfex.financials: DGSB_AR_2021.pdf, page 52 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 135
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its operating profit/(loss) for FY2023, i.e. Jul 2022 - Jun 2023 (12 months)?",
+  "answer": "RM9,911 thousand (RM9,911,000), Jul 2022 - Jun 2023 (12 months).",
+  "must": [
+   [
+    "9.9 million",
+    "9.91 million",
+    "9911",
+    "9911000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-Berhad_Annual-Report-2024.pdf, page 57 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 136
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its operating profit/(loss) for FY2024, i.e. Jul 2023 - Jun 2024 (12 months)?",
+  "answer": "RM6,415 thousand (RM6,415,000), Jul 2023 - Jun 2024 (12 months).",
+  "must": [
+   [
+    "6.4 million",
+    "6.42 million",
+    "6415",
+    "6415000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-Berhad_Annual-Report-2024.pdf, page 57 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 137
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its other expenses for FY2020, i.e. Jul 2019 - Jun 2020 (12 months, continuing operations only)?",
+  "answer": "RM4,499 thousand (RM4,499,000), Jul 2019 - Jun 2020 (12 months, continuing operations only).",
+  "must": [
+   [
+    "4.5 million",
+    "4.50 million",
+    "4499",
+    "4499000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB_AR_2021.pdf, page 52 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 138
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its other expenses for FY2022, i.e. Jul 2021 - Jun 2022 (12 months, continuing operations only)?",
+  "answer": "RM5,330 thousand (RM5,330,000), Jul 2021 - Jun 2022 (12 months, continuing operations only).",
+  "must": [
+   [
+    "5.3 million",
+    "5.33 million",
+    "5330",
+    "5330000"
+   ]
+  ],
+  "source": "divfex.financials: DFX_AR-2023-normal-res.pdf, page 56 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 139
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its other expenses for FY2023, i.e. Jul 2022 - Jun 2023 (12 months)?",
+  "answer": "RM354 thousand (RM354,000), Jul 2022 - Jun 2023 (12 months).",
+  "must": [
+   [
+    "354",
+    "354000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-Berhad_Annual-Report-2024.pdf, page 57 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 140
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its other expenses for FY2025, i.e. Jul 2024 - Jun 2025 (12 months)?",
+  "answer": "RM867 thousand (RM867,000), Jul 2024 - Jun 2025 (12 months).",
+  "must": [
+   [
+    "867",
+    "867000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR25.pdf, page 56 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 141
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its other income for FY2011, i.e. Apr 2010 - Mar 2011 (12 months)?",
+  "answer": "RM3,684 thousand (RM3,684,000), Apr 2010 - Mar 2011 (12 months).",
+  "must": [
+   [
+    "3.68 million",
+    "3.7 million",
+    "3684",
+    "3684000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB-AnnualReport2012 (991KB).pdf, page 45 - audited statement of profit or loss, Group (as first reported) [fy2011-2015 statements]",
+  "id": 142
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its other income for FY2012, i.e. Apr 2011 - Mar 2012 (12 months)?",
+  "answer": "RM3,588 thousand (RM3,588,000), Apr 2011 - Mar 2012 (12 months).",
+  "must": [
+   [
+    "3.59 million",
+    "3.6 million",
+    "3588",
+    "3588000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB-AnnualReport2012 (991KB).pdf, page 45 - audited statement of profit or loss, Group (as first reported) [fy2011-2015 statements]",
+  "id": 143
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its other income for FY2014, i.e. Apr 2013 - Mar 2014 (12 months)?",
+  "answer": "RM2,265 thousand (RM2,265,000), Apr 2013 - Mar 2014 (12 months).",
+  "must": [
+   [
+    "2.26 million",
+    "2.3 million",
+    "2265",
+    "2265000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB 2015 Audited Financial Statements.pdf, page 15 - audited statement of profit or loss, Group (as first reported) [fy2011-2015 statements]",
+  "id": 144
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its other income for FY2015, i.e. Apr 2014 - Mar 2015 (12 months)?",
+  "answer": "RM2,107 thousand (RM2,107,000), Apr 2014 - Mar 2015 (12 months).",
+  "must": [
+   [
+    "2.1 million",
+    "2.11 million",
+    "2107",
+    "2107000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB 2015 Audited Financial Statements.pdf, page 15 - audited statement of profit or loss, Group (as first reported) [fy2011-2015 statements]",
+  "id": 145
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its other income for FY2020, i.e. Jul 2019 - Jun 2020 (12 months, continuing operations only)?",
+  "answer": "RM9,889 thousand (RM9,889,000), Jul 2019 - Jun 2020 (12 months, continuing operations only).",
+  "must": [
+   [
+    "9.89 million",
+    "9.9 million",
+    "9889",
+    "9889000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB_AR_2021.pdf, page 52 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 146
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its other income for FY2021, i.e. Jul 2020 - Jun 2021 (12 months, continuing operations only)?",
+  "answer": "RM536 thousand (RM536,000), Jul 2020 - Jun 2021 (12 months, continuing operations only).",
+  "must": [
+   [
+    "536",
+    "536000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB_AR_2021.pdf, page 52 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 147
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its other income for FY2022, i.e. Jul 2021 - Jun 2022 (12 months, continuing operations only)?",
+  "answer": "RM12,315 thousand (RM12,315,000), Jul 2021 - Jun 2022 (12 months, continuing operations only).",
+  "must": [
+   [
+    "12.3 million",
+    "12.32 million",
+    "12315",
+    "12315000"
+   ]
+  ],
+  "source": "divfex.financials: DFX_AR-2023-normal-res.pdf, page 56 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 148
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its other income for FY2025, i.e. Jul 2024 - Jun 2025 (12 months)?",
+  "answer": "RM1,780 thousand (RM1,780,000), Jul 2024 - Jun 2025 (12 months).",
+  "must": [
+   [
+    "1.78 million",
+    "1.8 million",
+    "1780",
+    "1780000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR25.pdf, page 56 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 149
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its profit/(loss) attributable to owners for FY2012, i.e. Apr 2011 - Mar 2012 (12 months)?",
+  "answer": "-RM7,109 thousand (a loss of RM7,109,000), Apr 2011 - Mar 2012 (12 months).",
+  "must": [
+   [
+    "7.1 million",
+    "7.11 million",
+    "7109",
+    "7109000"
+   ],
+   [
+    "loss",
+    "-7109",
+    "(7109)",
+    "negative",
+    "deficit",
+    "-rm"
+   ]
+  ],
+  "source": "divfex.financials: DGSB-AnnualReport2012 (991KB).pdf, page 45 - audited statement of profit or loss, Group (as first reported) [fy2011-2015 statements]",
+  "id": 150
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its profit/(loss) attributable to owners for FY2013, i.e. Apr 2012 - Mar 2013 (12 months)?",
+  "answer": "RM899 thousand (RM899,000), Apr 2012 - Mar 2013 (12 months).",
+  "must": [
+   [
+    "899",
+    "899000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB-AnnualReport2013.pdf, page 43 - audited statement of profit or loss, Group (as first reported) [fy2011-2015 statements]",
+  "id": 151
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its profit/(loss) attributable to owners for FY2014, i.e. Apr 2013 - Mar 2014 (12 months)?",
+  "answer": "RM1,603 thousand (RM1,603,000), Apr 2013 - Mar 2014 (12 months).",
+  "must": [
+   [
+    "1.6 million",
+    "1.60 million",
+    "1603",
+    "1603000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB 2015 Audited Financial Statements.pdf, page 16 - audited statement of profit or loss, Group (as first reported) [fy2011-2015 statements]",
+  "id": 152
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its profit/(loss) attributable to owners for FY2016, i.e. Apr 2015 - Mar 2016 (12 months, incl. discontinued operations)?",
+  "answer": "RM1,403 thousand (RM1,403,000), Apr 2015 - Mar 2016 (12 months, incl. discontinued operations).",
+  "must": [
+   [
+    "1.4 million",
+    "1.40 million",
+    "1403",
+    "1403000"
+   ]
+  ],
+  "source": "divfex.financials: 14_1533564769.pdf, page 79 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 153
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its profit/(loss) attributable to owners for FY2024, i.e. Jul 2023 - Jun 2024 (12 months)?",
+  "answer": "RM6,656 thousand (RM6,656,000), Jul 2023 - Jun 2024 (12 months).",
+  "must": [
+   [
+    "6.66 million",
+    "6.7 million",
+    "6656",
+    "6656000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR25.pdf, page 56 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 154
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its profit/(loss) before tax for FY2011, i.e. Apr 2010 - Mar 2011 (12 months)?",
+  "answer": "-RM15,451 thousand (a loss of RM15,451,000), Apr 2010 - Mar 2011 (12 months).",
+  "must": [
+   [
+    "15.45 million",
+    "15.5 million",
+    "15451",
+    "15451000"
+   ],
+   [
+    "loss",
+    "-15451",
+    "(15451)",
+    "negative",
+    "deficit",
+    "-rm"
+   ]
+  ],
+  "source": "divfex.financials: DGSB-AnnualReport2012 (991KB).pdf, page 45 - audited statement of profit or loss, Group (as first reported) [fy2011-2015 statements]",
+  "id": 155
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its profit/(loss) before tax for FY2012, i.e. Apr 2011 - Mar 2012 (12 months)?",
+  "answer": "-RM4,735 thousand (a loss of RM4,735,000), Apr 2011 - Mar 2012 (12 months).",
+  "must": [
+   [
+    "4.7 million",
+    "4.74 million",
+    "4735",
+    "4735000"
+   ],
+   [
+    "loss",
+    "-4735",
+    "(4735)",
+    "negative",
+    "deficit",
+    "-rm"
+   ]
+  ],
+  "source": "divfex.financials: DGSB-AnnualReport2012 (991KB).pdf, page 45 - audited statement of profit or loss, Group (as first reported) [fy2011-2015 statements]",
+  "id": 156
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its profit/(loss) before tax for FY2013, i.e. Apr 2012 - Mar 2013 (12 months)?",
+  "answer": "RM3,176 thousand (RM3,176,000), Apr 2012 - Mar 2013 (12 months).",
+  "must": [
+   [
+    "3.18 million",
+    "3.2 million",
+    "3176",
+    "3176000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB-AnnualReport2013.pdf, page 43 - audited statement of profit or loss, Group (as first reported) [fy2011-2015 statements]",
+  "id": 157
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its profit/(loss) before tax for FY2014, i.e. Apr 2013 - Mar 2014 (12 months)?",
+  "answer": "RM3,155 thousand (RM3,155,000), Apr 2013 - Mar 2014 (12 months).",
+  "must": [
+   [
+    "3.16 million",
+    "3.2 million",
+    "3155",
+    "3155000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB 2015 Audited Financial Statements.pdf, page 15 - audited statement of profit or loss, Group (as first reported) [fy2011-2015 statements]",
+  "id": 158
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its profit/(loss) before tax for FY2016, i.e. Apr 2015 - Mar 2016 (12 months, continuing operations only)?",
+  "answer": "RM1,972 thousand (RM1,972,000), Apr 2015 - Mar 2016 (12 months, continuing operations only).",
+  "must": [
+   [
+    "1.97 million",
+    "1972",
+    "1972000",
+    "2.0 million"
+   ]
+  ],
+  "source": "divfex.financials: 14_1533564769.pdf, page 78 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 159
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its profit/(loss) before tax for FY2017, i.e. Apr 2016 - Mar 2017 (12 months, continuing operations only)?",
+  "answer": "RM3,468 thousand (RM3,468,000), Apr 2016 - Mar 2017 (12 months, continuing operations only).",
+  "must": [
+   [
+    "3.47 million",
+    "3.5 million",
+    "3468",
+    "3468000"
+   ]
+  ],
+  "source": "divfex.financials: 15_1533564820.pdf, page 75 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 160
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its profit/(loss) before tax for FY2018, i.e. Apr 2017 - Mar 2018 (12 months)?",
+  "answer": "-RM1,195 thousand (a loss of RM1,195,000), Apr 2017 - Mar 2018 (12 months).",
+  "must": [
+   [
+    "1.2 million",
+    "1.20 million",
+    "1195",
+    "1195000"
+   ],
+   [
+    "loss",
+    "-1195",
+    "(1195)",
+    "negative",
+    "deficit",
+    "-rm"
+   ]
+  ],
+  "source": "divfex.financials: Divfex Bhd_AR 2022.pdf, page 22 - 5-year financial highlights (audited)",
+  "id": 161
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its profit/(loss) before tax for FY2019, i.e. Apr 2018 - Jun 2019 (15 months, extended financial period)?",
+  "answer": "RM3,361 thousand (RM3,361,000), Apr 2018 - Jun 2019 (15 months, extended financial period).",
+  "must": [
+   [
+    "3.36 million",
+    "3.4 million",
+    "3361",
+    "3361000"
+   ]
+  ],
+  "source": "divfex.financials: DFX_AR 2023.pdf, page 25 - 5-year financial highlights (audited) - as first reported, incl. operations later discontinued; the audited statements in DGSB_AR20.pdf show continuing operations only: revenue RM14,904k, loss before tax RM2,394k",
+  "id": 162
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its profit/(loss) before tax for FY2021, i.e. Jul 2020 - Jun 2021 (12 months)?",
+  "answer": "-RM18,462 thousand (a loss of RM18,462,000), Jul 2020 - Jun 2021 (12 months).",
+  "must": [
+   [
+    "18.46 million",
+    "18.5 million",
+    "18462",
+    "18462000"
+   ],
+   [
+    "loss",
+    "-18462",
+    "(18462)",
+    "negative",
+    "deficit",
+    "-rm"
+   ]
+  ],
+  "source": "divfex.financials: Divfex Bhd_Annual Report 2025.pdf, page 25 - 5-year financial highlights (audited) - restated in later reports (continuing operations); DGSB_AR_2021.pdf originally showed revenue RM14,035k, loss before tax RM18,661k",
+  "id": 163
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its profit/(loss) before tax for FY2022, i.e. Jul 2021 - Jun 2022 (12 months)?",
+  "answer": "RM1,752 thousand (RM1,752,000), Jul 2021 - Jun 2022 (12 months).",
+  "must": [
+   [
+    "1.75 million",
+    "1.8 million",
+    "1752",
+    "1752000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex Bhd_Annual Report 2026.pdf, page 37 - 5-year financial highlights (audited)",
+  "id": 164
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its profit/(loss) before tax for FY2023, i.e. Jul 2022 - Jun 2023 (12 months)?",
+  "answer": "RM9,707 thousand (RM9,707,000), Jul 2022 - Jun 2023 (12 months).",
+  "must": [
+   [
+    "9.7 million",
+    "9.71 million",
+    "9707",
+    "9707000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex Bhd_Annual Report 2026.pdf, page 37 - 5-year financial highlights (audited)",
+  "id": 165
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its profit/(loss) before tax for FY2025, i.e. Jul 2024 - Jun 2025 (12 months)?",
+  "answer": "RM9,713 thousand (RM9,713,000), Jul 2024 - Jun 2025 (12 months).",
+  "must": [
+   [
+    "9.7 million",
+    "9.71 million",
+    "9713",
+    "9713000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex Bhd_Annual Report 2026.pdf, page 37 - 5-year financial highlights (audited)",
+  "id": 166
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its profit/(loss) before tax for FY2026, i.e. Jul 2025 - Jun 2026 (12 months)?",
+  "answer": "RM9,271 thousand (RM9,271,000), Jul 2025 - Jun 2026 (12 months).",
+  "must": [
+   [
+    "9.27 million",
+    "9.3 million",
+    "9271",
+    "9271000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex Bhd_Annual Report 2026.pdf, page 37 - 5-year financial highlights (audited)",
+  "id": 167
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its profit/(loss) for the period for FY2011, i.e. Apr 2010 - Mar 2011 (12 months)?",
+  "answer": "-RM18,029 thousand (a loss of RM18,029,000), Apr 2010 - Mar 2011 (12 months).",
+  "must": [
+   [
+    "18.0 million",
+    "18.03 million",
+    "18029",
+    "18029000"
+   ],
+   [
+    "loss",
+    "-18029",
+    "(18029)",
+    "negative",
+    "deficit",
+    "-rm"
+   ]
+  ],
+  "source": "divfex.financials: DGSB-AnnualReport2012 (991KB).pdf, page 45 - audited statement of profit or loss, Group (as first reported) [fy2011-2015 statements]",
+  "id": 168
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its profit/(loss) for the period for FY2012, i.e. Apr 2011 - Mar 2012 (12 months)?",
+  "answer": "-RM7,064 thousand (a loss of RM7,064,000), Apr 2011 - Mar 2012 (12 months).",
+  "must": [
+   [
+    "7.06 million",
+    "7.1 million",
+    "7064",
+    "7064000"
+   ],
+   [
+    "loss",
+    "-7064",
+    "(7064)",
+    "negative",
+    "deficit",
+    "-rm"
+   ]
+  ],
+  "source": "divfex.financials: DGSB-AnnualReport2012 (991KB).pdf, page 45 - audited statement of profit or loss, Group (as first reported) [fy2011-2015 statements]",
+  "id": 169
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its profit/(loss) for the period for FY2013, i.e. Apr 2012 - Mar 2013 (12 months)?",
+  "answer": "RM872 thousand (RM872,000), Apr 2012 - Mar 2013 (12 months).",
+  "must": [
+   [
+    "872",
+    "872000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB-AnnualReport2013.pdf, page 43 - audited statement of profit or loss, Group (as first reported) [fy2011-2015 statements]",
+  "id": 170
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its profit/(loss) for the period for FY2014, i.e. Apr 2013 - Mar 2014 (12 months)?",
+  "answer": "RM1,605 thousand (RM1,605,000), Apr 2013 - Mar 2014 (12 months).",
+  "must": [
+   [
+    "1.6 million",
+    "1.60 million",
+    "1605",
+    "1605000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB 2015 Audited Financial Statements.pdf, page 15 - audited statement of profit or loss, Group (as first reported) [fy2011-2015 statements]",
+  "id": 171
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its profit/(loss) for the period for FY2015, i.e. Apr 2014 - Mar 2015 (12 months)?",
+  "answer": "RM5,199 thousand (RM5,199,000), Apr 2014 - Mar 2015 (12 months).",
+  "must": [
+   [
+    "5.2 million",
+    "5.20 million",
+    "5199",
+    "5199000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB 2015 Audited Financial Statements.pdf, page 15 - audited statement of profit or loss, Group (as first reported) [fy2011-2015 statements]",
+  "id": 172
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its profit/(loss) for the period for FY2016, i.e. Apr 2015 - Mar 2016 (12 months, incl. discontinued operations)?",
+  "answer": "RM1,401 thousand (RM1,401,000), Apr 2015 - Mar 2016 (12 months, incl. discontinued operations).",
+  "must": [
+   [
+    "1.4 million",
+    "1.40 million",
+    "1401",
+    "1401000"
+   ]
+  ],
+  "source": "divfex.financials: 14_1533564769.pdf, page 78 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 173
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its profit/(loss) for the period for FY2017, i.e. Apr 2016 - Mar 2017 (12 months, incl. discontinued operations)?",
+  "answer": "RM430 thousand (RM430,000), Apr 2016 - Mar 2017 (12 months, incl. discontinued operations).",
+  "must": [
+   [
+    "430",
+    "430000"
+   ]
+  ],
+  "source": "divfex.financials: 15_1533564820.pdf, page 75 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 174
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its profit/(loss) for the period for FY2018, i.e. Apr 2017 - Mar 2018 (12 months, incl. discontinued operations)?",
+  "answer": "-RM2,250 thousand (a loss of RM2,250,000), Apr 2017 - Mar 2018 (12 months, incl. discontinued operations).",
+  "must": [
+   [
+    "2.2 million",
+    "2.25 million",
+    "2250",
+    "2250000"
+   ],
+   [
+    "loss",
+    "-2250",
+    "(2250)",
+    "negative",
+    "deficit",
+    "-rm"
+   ]
+  ],
+  "source": "divfex.financials: 15_1533564820.pdf, page 75 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 175
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its profit/(loss) for the period for FY2020, i.e. Jul 2019 - Jun 2020 (12 months, incl. discontinued operations)?",
+  "answer": "-RM5,482 thousand (a loss of RM5,482,000), Jul 2019 - Jun 2020 (12 months, incl. discontinued operations).",
+  "must": [
+   [
+    "5.48 million",
+    "5.5 million",
+    "5482",
+    "5482000"
+   ],
+   [
+    "loss",
+    "-5482",
+    "(5482)",
+    "negative",
+    "deficit",
+    "-rm"
+   ]
+  ],
+  "source": "divfex.financials: DGSB_AR_2021.pdf, page 52 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 176
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its profit/(loss) for the period for FY2022, i.e. Jul 2021 - Jun 2022 (12 months, incl. discontinued operations)?",
+  "answer": "RM998 thousand (RM998,000), Jul 2021 - Jun 2022 (12 months, incl. discontinued operations).",
+  "must": [
+   [
+    "998",
+    "998000"
+   ]
+  ],
+  "source": "divfex.financials: DFX_AR-2023-normal-res.pdf, page 56 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 177
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its profit/(loss) for the period for FY2023, i.e. Jul 2022 - Jun 2023 (12 months)?",
+  "answer": "RM7,406 thousand (RM7,406,000), Jul 2022 - Jun 2023 (12 months).",
+  "must": [
+   [
+    "7.4 million",
+    "7.41 million",
+    "7406",
+    "7406000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-Berhad_Annual-Report-2024.pdf, page 57 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 178
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its profit/(loss) for the period for FY2025, i.e. Jul 2024 - Jun 2025 (12 months)?",
+  "answer": "RM6,806 thousand (RM6,806,000), Jul 2024 - Jun 2025 (12 months).",
+  "must": [
+   [
+    "6.8 million",
+    "6.81 million",
+    "6806",
+    "6806000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR25.pdf, page 56 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 179
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its property, plant and equipment as at 30 Jun 2021?",
+  "answer": "RM4,746 thousand (RM4,746,000), as at 30 Jun 2021.",
+  "must": [
+   [
+    "4.7 million",
+    "4.75 million",
+    "4746",
+    "4746000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR-2022.pdf, page 52 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 180
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its property, plant and equipment as at 30 Jun 2022?",
+  "answer": "RM3,134 thousand (RM3,134,000), as at 30 Jun 2022.",
+  "must": [
+   [
+    "3.1 million",
+    "3.13 million",
+    "3134",
+    "3134000"
+   ]
+  ],
+  "source": "divfex.financials: DFX_AR-2023-normal-res.pdf, page 54 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 181
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its property, plant and equipment as at 30 Jun 2024?",
+  "answer": "RM2,713 thousand (RM2,713,000), as at 30 Jun 2024.",
+  "must": [
+   [
+    "2.7 million",
+    "2.71 million",
+    "2713",
+    "2713000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR25.pdf, page 54 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 182
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its property, plant and equipment as at 31 Mar 2016?",
+  "answer": "RM5,457 thousand (RM5,457,000), as at 31 Mar 2016.",
+  "must": [
+   [
+    "5.46 million",
+    "5.5 million",
+    "5457",
+    "5457000"
+   ]
+  ],
+  "source": "divfex.financials: 14_1533564769.pdf, page 76 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 183
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its property, plant and equipment as at 31 Mar 2017?",
+  "answer": "RM4,713 thousand (RM4,713,000), as at 31 Mar 2017.",
+  "must": [
+   [
+    "4.7 million",
+    "4.71 million",
+    "4713",
+    "4713000"
+   ]
+  ],
+  "source": "divfex.financials: 15_1533564820.pdf, page 73 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 184
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its revenue for FY2011, i.e. Apr 2010 - Mar 2011 (12 months)?",
+  "answer": "RM61,538 thousand (RM61,538,000), Apr 2010 - Mar 2011 (12 months).",
+  "must": [
+   [
+    "61.5 million",
+    "61.54 million",
+    "61538",
+    "61538000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB-AnnualReport2012 (991KB).pdf, page 45 - audited statement of profit or loss, Group (as first reported) [fy2011-2015 statements]",
+  "id": 185
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its revenue for FY2012, i.e. Apr 2011 - Mar 2012 (12 months)?",
+  "answer": "RM63,742 thousand (RM63,742,000), Apr 2011 - Mar 2012 (12 months).",
+  "must": [
+   [
+    "63.7 million",
+    "63.74 million",
+    "63742",
+    "63742000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB-AnnualReport2012 (991KB).pdf, page 45 - audited statement of profit or loss, Group (as first reported) [fy2011-2015 statements]",
+  "id": 186
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its revenue for FY2013, i.e. Apr 2012 - Mar 2013 (12 months)?",
+  "answer": "RM76,068 thousand (RM76,068,000), Apr 2012 - Mar 2013 (12 months).",
+  "must": [
+   [
+    "76.07 million",
+    "76.1 million",
+    "76068",
+    "76068000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB-AnnualReport2013.pdf, page 43 - audited statement of profit or loss, Group (as first reported) [fy2011-2015 statements]",
+  "id": 187
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its revenue for FY2014, i.e. Apr 2013 - Mar 2014 (12 months)?",
+  "answer": "RM76,287 thousand (RM76,287,000), Apr 2013 - Mar 2014 (12 months).",
+  "must": [
+   [
+    "76.29 million",
+    "76.3 million",
+    "76287",
+    "76287000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB 2015 Audited Financial Statements.pdf, page 15 - audited statement of profit or loss, Group (as first reported) [fy2011-2015 statements]",
+  "id": 188
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its revenue for FY2015, i.e. Apr 2014 - Mar 2015 (12 months)?",
+  "answer": "RM101,872 thousand (RM101,872,000), Apr 2014 - Mar 2015 (12 months).",
+  "must": [
+   [
+    "101.87 million",
+    "101.9 million",
+    "101872",
+    "101872000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB 2015 Audited Financial Statements.pdf, page 15 - audited statement of profit or loss, Group (as first reported) [fy2011-2015 statements]",
+  "id": 189
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its revenue for FY2018, i.e. Apr 2017 - Mar 2018 (12 months)?",
+  "answer": "RM83,943 thousand (RM83,943,000), Apr 2017 - Mar 2018 (12 months).",
+  "must": [
+   [
+    "83.9 million",
+    "83.94 million",
+    "83943",
+    "83943000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex Bhd_AR 2022.pdf, page 22 - 5-year financial highlights (audited)",
+  "id": 190
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its revenue for FY2019, i.e. Apr 2018 - Jun 2019 (15 months, extended financial period)?",
+  "answer": "RM105,921 thousand (RM105,921,000), Apr 2018 - Jun 2019 (15 months, extended financial period).",
+  "must": [
+   [
+    "105.9 million",
+    "105.92 million",
+    "105921",
+    "105921000"
+   ]
+  ],
+  "source": "divfex.financials: DFX_AR 2023.pdf, page 25 - 5-year financial highlights (audited) - as first reported, incl. operations later discontinued; the audited statements in DGSB_AR20.pdf show continuing operations only: revenue RM14,904k, loss before tax RM2,394k",
+  "id": 191
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its revenue for FY2020, i.e. Jul 2019 - Jun 2020 (12 months)?",
+  "answer": "RM14,467 thousand (RM14,467,000), Jul 2019 - Jun 2020 (12 months).",
+  "must": [
+   [
+    "14.47 million",
+    "14.5 million",
+    "14467",
+    "14467000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex Berhad_AR24.pdf, page 25 - 5-year financial highlights (audited)",
+  "id": 192
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its revenue for FY2021, i.e. Jul 2020 - Jun 2021 (12 months)?",
+  "answer": "RM10,036 thousand (RM10,036,000), Jul 2020 - Jun 2021 (12 months).",
+  "must": [
+   [
+    "10.0 million",
+    "10.04 million",
+    "10036",
+    "10036000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex Bhd_Annual Report 2025.pdf, page 25 - 5-year financial highlights (audited) - restated in later reports (continuing operations); DGSB_AR_2021.pdf originally showed revenue RM14,035k, loss before tax RM18,661k",
+  "id": 193
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its revenue for FY2022, i.e. Jul 2021 - Jun 2022 (12 months)?",
+  "answer": "RM15,931 thousand (RM15,931,000), Jul 2021 - Jun 2022 (12 months).",
+  "must": [
+   [
+    "15.9 million",
+    "15.93 million",
+    "15931",
+    "15931000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex Bhd_Annual Report 2026.pdf, page 37 - 5-year financial highlights (audited)",
+  "id": 194
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its revenue for FY2023, i.e. Jul 2022 - Jun 2023 (12 months)?",
+  "answer": "RM76,424 thousand (RM76,424,000), Jul 2022 - Jun 2023 (12 months).",
+  "must": [
+   [
+    "76.4 million",
+    "76.42 million",
+    "76424",
+    "76424000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex Bhd_Annual Report 2026.pdf, page 37 - 5-year financial highlights (audited)",
+  "id": 195
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its revenue for FY2024, i.e. Jul 2023 - Jun 2024 (12 months)?",
+  "answer": "RM55,009 thousand (RM55,009,000), Jul 2023 - Jun 2024 (12 months).",
+  "must": [
+   [
+    "55.0 million",
+    "55.01 million",
+    "55009",
+    "55009000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex Bhd_Annual Report 2026.pdf, page 37 - 5-year financial highlights (audited)",
+  "id": 196
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its revenue for FY2025, i.e. Jul 2024 - Jun 2025 (12 months)?",
+  "answer": "RM82,002 thousand (RM82,002,000), Jul 2024 - Jun 2025 (12 months).",
+  "must": [
+   [
+    "82.0 million",
+    "82.00 million",
+    "82002",
+    "82002000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex Bhd_Annual Report 2026.pdf, page 37 - 5-year financial highlights (audited)",
+  "id": 197
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its revenue for FY2026, i.e. Jul 2025 - Jun 2026 (12 months)?",
+  "answer": "RM88,327 thousand (RM88,327,000), Jul 2025 - Jun 2026 (12 months).",
+  "must": [
+   [
+    "88.3 million",
+    "88.33 million",
+    "88327",
+    "88327000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex Bhd_Annual Report 2026.pdf, page 37 - 5-year financial highlights (audited)",
+  "id": 198
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its share capital as at 30 Jun 2019?",
+  "answer": "RM60,054 thousand (RM60,054,000), as at 30 Jun 2019.",
+  "must": [
+   [
+    "60.05 million",
+    "60.1 million",
+    "60054",
+    "60054000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB_AR20.pdf, page 47 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 199
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its share capital as at 30 Jun 2020?",
+  "answer": "RM60,054 thousand (RM60,054,000), as at 30 Jun 2020.",
+  "must": [
+   [
+    "60.05 million",
+    "60.1 million",
+    "60054",
+    "60054000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB_AR_2021.pdf, page 50 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 200
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its share capital as at 30 Jun 2021?",
+  "answer": "RM60,054 thousand (RM60,054,000), as at 30 Jun 2021.",
+  "must": [
+   [
+    "60.05 million",
+    "60.1 million",
+    "60054",
+    "60054000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR-2022.pdf, page 52 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 201
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its share capital as at 30 Jun 2023?",
+  "answer": "RM60,054 thousand (RM60,054,000), as at 30 Jun 2023.",
+  "must": [
+   [
+    "60.05 million",
+    "60.1 million",
+    "60054",
+    "60054000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-Berhad_Annual-Report-2024.pdf, page 55 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 202
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its share capital as at 30 Jun 2025?",
+  "answer": "RM60,054 thousand (RM60,054,000), as at 30 Jun 2025.",
+  "must": [
+   [
+    "60.05 million",
+    "60.1 million",
+    "60054",
+    "60054000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR25.pdf, page 54 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 203
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its share capital as at 31 Mar 2016?",
+  "answer": "RM135,588 thousand (RM135,588,000), as at 31 Mar 2016.",
+  "must": [
+   [
+    "135.59 million",
+    "135.6 million",
+    "135588",
+    "135588000"
+   ]
+  ],
+  "source": "divfex.financials: 14_1533564769.pdf, page 77 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 204
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its shareholders' equity as at 30 Jun 2019?",
+  "answer": "RM55,187 thousand (RM55,187,000), as at 30 Jun 2019.",
+  "must": [
+   [
+    "55.19 million",
+    "55.2 million",
+    "55187",
+    "55187000"
+   ]
+  ],
+  "source": "divfex.financials: DFX_AR 2023.pdf, page 25 - 5-year financial highlights (audited)",
+  "id": 205
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its shareholders' equity as at 30 Jun 2020?",
+  "answer": "RM43,711 thousand (RM43,711,000), as at 30 Jun 2020.",
+  "must": [
+   [
+    "43.7 million",
+    "43.71 million",
+    "43711",
+    "43711000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex Berhad_AR24.pdf, page 25 - 5-year financial highlights (audited)",
+  "id": 206
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its shareholders' equity as at 30 Jun 2021?",
+  "answer": "RM25,025 thousand (RM25,025,000), as at 30 Jun 2021.",
+  "must": [
+   [
+    "25.0 million",
+    "25.02 million",
+    "25025",
+    "25025000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex Bhd_Annual Report 2025.pdf, page 25 - 5-year financial highlights (audited)",
+  "id": 207
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its shareholders' equity as at 30 Jun 2024?",
+  "answer": "RM37,184 thousand (RM37,184,000), as at 30 Jun 2024.",
+  "must": [
+   [
+    "37.18 million",
+    "37.2 million",
+    "37184",
+    "37184000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex Bhd_Annual Report 2026.pdf, page 37 - 5-year financial highlights (audited)",
+  "id": 208
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its shareholders' equity as at 30 Jun 2025?",
+  "answer": "RM43,263 thousand (RM43,263,000), as at 30 Jun 2025.",
+  "must": [
+   [
+    "43.26 million",
+    "43.3 million",
+    "43263",
+    "43263000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex Bhd_Annual Report 2026.pdf, page 37 - 5-year financial highlights (audited)",
+  "id": 209
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its shareholders' equity as at 30 Jun 2026?",
+  "answer": "RM45,112 thousand (RM45,112,000), as at 30 Jun 2026.",
+  "must": [
+   [
+    "45.1 million",
+    "45.11 million",
+    "45112",
+    "45112000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex Bhd_Annual Report 2026.pdf, page 37 - 5-year financial highlights (audited)",
+  "id": 210
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its total assets as at 30 Jun 2019?",
+  "answer": "RM102,178 thousand (RM102,178,000), as at 30 Jun 2019.",
+  "must": [
+   [
+    "102.18 million",
+    "102.2 million",
+    "102178",
+    "102178000"
+   ]
+  ],
+  "source": "divfex.financials: DFX_AR 2023.pdf, page 25 - 5-year financial highlights (audited)",
+  "id": 211
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its total assets as at 30 Jun 2020?",
+  "answer": "RM56,461 thousand (RM56,461,000), as at 30 Jun 2020.",
+  "must": [
+   [
+    "56.46 million",
+    "56.5 million",
+    "56461",
+    "56461000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex Berhad_AR24.pdf, page 25 - 5-year financial highlights (audited)",
+  "id": 212
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its total assets as at 30 Jun 2024?",
+  "answer": "RM78,320 thousand (RM78,320,000), as at 30 Jun 2024.",
+  "must": [
+   [
+    "78.3 million",
+    "78.32 million",
+    "78320",
+    "78320000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex Bhd_Annual Report 2026.pdf, page 37 - 5-year financial highlights (audited)",
+  "id": 213
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its total assets as at 31 Mar 2016?",
+  "answer": "RM83,826 thousand (RM83,826,000), as at 31 Mar 2016.",
+  "must": [
+   [
+    "83.8 million",
+    "83.83 million",
+    "83826",
+    "83826000"
+   ]
+  ],
+  "source": "divfex.financials: 14_1533564769.pdf, page 76 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 214
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its total assets as at 31 Mar 2018?",
+  "answer": "RM88,219 thousand (RM88,219,000), as at 31 Mar 2018.",
+  "must": [
+   [
+    "88.2 million",
+    "88.22 million",
+    "88219",
+    "88219000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex Bhd_AR 2022.pdf, page 22 - 5-year financial highlights (audited)",
+  "id": 215
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its total comprehensive income/(loss) for FY2011, i.e. Apr 2010 - Mar 2011 (12 months)?",
+  "answer": "-RM17,869 thousand (a loss of RM17,869,000), Apr 2010 - Mar 2011 (12 months).",
+  "must": [
+   [
+    "17.87 million",
+    "17.9 million",
+    "17869",
+    "17869000"
+   ],
+   [
+    "loss",
+    "-17869",
+    "(17869)",
+    "negative",
+    "deficit",
+    "-rm"
+   ]
+  ],
+  "source": "divfex.financials: DGSB-AnnualReport2012 (991KB).pdf, page 45 - audited statement of profit or loss, Group (as first reported) [fy2011-2015 statements]",
+  "id": 216
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its total comprehensive income/(loss) for FY2012, i.e. Apr 2011 - Mar 2012 (12 months)?",
+  "answer": "-RM7,019 thousand (a loss of RM7,019,000), Apr 2011 - Mar 2012 (12 months).",
+  "must": [
+   [
+    "7.0 million",
+    "7.02 million",
+    "7019",
+    "7019000"
+   ],
+   [
+    "loss",
+    "-7019",
+    "(7019)",
+    "negative",
+    "deficit",
+    "-rm"
+   ]
+  ],
+  "source": "divfex.financials: DGSB-AnnualReport2012 (991KB).pdf, page 45 - audited statement of profit or loss, Group (as first reported) [fy2011-2015 statements]",
+  "id": 217
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its total comprehensive income/(loss) for FY2013, i.e. Apr 2012 - Mar 2013 (12 months)?",
+  "answer": "RM913 thousand (RM913,000), Apr 2012 - Mar 2013 (12 months).",
+  "must": [
+   [
+    "913",
+    "913000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB-AnnualReport2013.pdf, page 43 - audited statement of profit or loss, Group (as first reported) [fy2011-2015 statements]",
+  "id": 218
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its total comprehensive income/(loss) for FY2014, i.e. Apr 2013 - Mar 2014 (12 months)?",
+  "answer": "RM1,092 thousand (RM1,092,000), Apr 2013 - Mar 2014 (12 months).",
+  "must": [
+   [
+    "1.09 million",
+    "1.1 million",
+    "1092",
+    "1092000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB 2015 Audited Financial Statements.pdf, page 15 - audited statement of profit or loss, Group (as first reported) [fy2011-2015 statements]",
+  "id": 219
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its total comprehensive income/(loss) for FY2015, i.e. Apr 2014 - Mar 2015 (12 months)?",
+  "answer": "RM5,241 thousand (RM5,241,000), Apr 2014 - Mar 2015 (12 months).",
+  "must": [
+   [
+    "5.2 million",
+    "5.24 million",
+    "5241",
+    "5241000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB 2015 Audited Financial Statements.pdf, page 15 - audited statement of profit or loss, Group (as first reported) [fy2011-2015 statements]",
+  "id": 220
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its total comprehensive income/(loss) for FY2017, i.e. Apr 2016 - Mar 2017 (12 months, incl. discontinued operations)?",
+  "answer": "RM1,305 thousand (RM1,305,000), Apr 2016 - Mar 2017 (12 months, incl. discontinued operations).",
+  "must": [
+   [
+    "1.3 million",
+    "1.30 million",
+    "1305",
+    "1305000"
+   ]
+  ],
+  "source": "divfex.financials: 15_1533564820.pdf, page 75 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 221
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its total comprehensive income/(loss) for FY2018, i.e. Apr 2017 - Mar 2018 (12 months, incl. discontinued operations)?",
+  "answer": "-RM2,127 thousand (a loss of RM2,127,000), Apr 2017 - Mar 2018 (12 months, incl. discontinued operations).",
+  "must": [
+   [
+    "2.1 million",
+    "2.13 million",
+    "2127",
+    "2127000"
+   ],
+   [
+    "loss",
+    "-2127",
+    "(2127)",
+    "negative",
+    "deficit",
+    "-rm"
+   ]
+  ],
+  "source": "divfex.financials: 15_1533564820.pdf, page 75 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 222
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its total comprehensive income/(loss) for FY2019, i.e. Apr 2018 - Jun 2019 (15 months, extended financial period, incl. discontinued operations)?",
+  "answer": "RM4,336 thousand (RM4,336,000), Apr 2018 - Jun 2019 (15 months, extended financial period, incl. discontinued operations).",
+  "must": [
+   [
+    "4.3 million",
+    "4.34 million",
+    "4336",
+    "4336000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB_AR20.pdf, page 49 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 223
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its total comprehensive income/(loss) for FY2020, i.e. Jul 2019 - Jun 2020 (12 months, incl. discontinued operations)?",
+  "answer": "-RM5,091 thousand (a loss of RM5,091,000), Jul 2019 - Jun 2020 (12 months, incl. discontinued operations).",
+  "must": [
+   [
+    "5.09 million",
+    "5.1 million",
+    "5091",
+    "5091000"
+   ],
+   [
+    "loss",
+    "-5091",
+    "(5091)",
+    "negative",
+    "deficit",
+    "-rm"
+   ]
+  ],
+  "source": "divfex.financials: DGSB_AR_2021.pdf, page 52 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 224
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its total comprehensive income/(loss) for FY2021, i.e. Jul 2020 - Jun 2021 (12 months, incl. discontinued operations)?",
+  "answer": "-RM18,846 thousand (a loss of RM18,846,000), Jul 2020 - Jun 2021 (12 months, incl. discontinued operations).",
+  "must": [
+   [
+    "18.8 million",
+    "18.85 million",
+    "18846",
+    "18846000"
+   ],
+   [
+    "loss",
+    "-18846",
+    "(18846)",
+    "negative",
+    "deficit",
+    "-rm"
+   ]
+  ],
+  "source": "divfex.financials: DGSB_AR_2021.pdf, page 52 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 225
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its total comprehensive income/(loss) for FY2022, i.e. Jul 2021 - Jun 2022 (12 months, incl. discontinued operations)?",
+  "answer": "RM929 thousand (RM929,000), Jul 2021 - Jun 2022 (12 months, incl. discontinued operations).",
+  "must": [
+   [
+    "929",
+    "929000"
+   ]
+  ],
+  "source": "divfex.financials: DFX_AR-2023-normal-res.pdf, page 56 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 226
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its total comprehensive income/(loss) for FY2023, i.e. Jul 2022 - Jun 2023 (12 months)?",
+  "answer": "RM7,018 thousand (RM7,018,000), Jul 2022 - Jun 2023 (12 months).",
+  "must": [
+   [
+    "7.0 million",
+    "7.02 million",
+    "7018",
+    "7018000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-Berhad_Annual-Report-2024.pdf, page 57 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 227
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its total comprehensive income/(loss) for FY2024, i.e. Jul 2023 - Jun 2024 (12 months)?",
+  "answer": "RM7,721 thousand (RM7,721,000), Jul 2023 - Jun 2024 (12 months).",
+  "must": [
+   [
+    "7.7 million",
+    "7.72 million",
+    "7721",
+    "7721000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR25.pdf, page 56 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 228
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its total comprehensive income/(loss) for FY2025, i.e. Jul 2024 - Jun 2025 (12 months)?",
+  "answer": "RM7,862 thousand (RM7,862,000), Jul 2024 - Jun 2025 (12 months).",
+  "must": [
+   [
+    "7.86 million",
+    "7.9 million",
+    "7862",
+    "7862000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR25.pdf, page 56 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 229
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its total equity (incl. non-controlling interests) as at 30 Jun 2019?",
+  "answer": "RM55,708 thousand (RM55,708,000), as at 30 Jun 2019.",
+  "must": [
+   [
+    "55.7 million",
+    "55.71 million",
+    "55708",
+    "55708000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB_AR20.pdf, page 47 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 230
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its total equity (incl. non-controlling interests) as at 30 Jun 2020?",
+  "answer": "RM44,379 thousand (RM44,379,000), as at 30 Jun 2020.",
+  "must": [
+   [
+    "44.38 million",
+    "44.4 million",
+    "44379",
+    "44379000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB_AR_2021.pdf, page 50 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 231
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its total equity (incl. non-controlling interests) as at 30 Jun 2022?",
+  "answer": "RM30,010 thousand (RM30,010,000), as at 30 Jun 2022.",
+  "must": [
+   [
+    "30.0 million",
+    "30.01 million",
+    "30010",
+    "30010000"
+   ]
+  ],
+  "source": "divfex.financials: DFX_AR-2023-normal-res.pdf, page 54 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 232
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its total equity (incl. non-controlling interests) as at 30 Jun 2023?",
+  "answer": "RM36,922 thousand (RM36,922,000), as at 30 Jun 2023.",
+  "must": [
+   [
+    "36.9 million",
+    "36.92 million",
+    "36922",
+    "36922000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-Berhad_Annual-Report-2024.pdf, page 55 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 233
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its total equity (incl. non-controlling interests) as at 30 Jun 2024?",
+  "answer": "RM44,643 thousand (RM44,643,000), as at 30 Jun 2024.",
+  "must": [
+   [
+    "44.6 million",
+    "44.64 million",
+    "44643",
+    "44643000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR25.pdf, page 54 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 234
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its total equity (incl. non-controlling interests) as at 30 Jun 2025?",
+  "answer": "RM52,295 thousand (RM52,295,000), as at 30 Jun 2025.",
+  "must": [
+   [
+    "52.3 million",
+    "52.30 million",
+    "52295",
+    "52295000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR25.pdf, page 54 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 235
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its total liabilities as at 30 Jun 2021?",
+  "answer": "RM16,908 thousand (RM16,908,000), as at 30 Jun 2021.",
+  "must": [
+   [
+    "16.9 million",
+    "16.91 million",
+    "16908",
+    "16908000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR-2022.pdf, page 53 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 236
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its total liabilities as at 30 Jun 2024?",
+  "answer": "RM33,677 thousand (RM33,677,000), as at 30 Jun 2024.",
+  "must": [
+   [
+    "33.68 million",
+    "33.7 million",
+    "33677",
+    "33677000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR25.pdf, page 55 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 237
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its total liabilities as at 30 Jun 2025?",
+  "answer": "RM85,221 thousand (RM85,221,000), as at 30 Jun 2025.",
+  "must": [
+   [
+    "85.2 million",
+    "85.22 million",
+    "85221",
+    "85221000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR25.pdf, page 55 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 238
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its total liabilities as at 31 Mar 2016?",
+  "answer": "RM40,565 thousand (RM40,565,000), as at 31 Mar 2016.",
+  "must": [
+   [
+    "40.56 million",
+    "40.6 million",
+    "40565",
+    "40565000"
+   ]
+  ],
+  "source": "divfex.financials: 14_1533564769.pdf, page 77 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 239
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its total liabilities as at 31 Mar 2017?",
+  "answer": "RM40,884 thousand (RM40,884,000), as at 31 Mar 2017.",
+  "must": [
+   [
+    "40.88 million",
+    "40.9 million",
+    "40884",
+    "40884000"
+   ]
+  ],
+  "source": "divfex.financials: 14_1533564769.pdf, page 77 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 240
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its trade and other payables (current) as at 30 Jun 2022?",
+  "answer": "RM14,728 thousand (RM14,728,000), as at 30 Jun 2022.",
+  "must": [
+   [
+    "14.7 million",
+    "14.73 million",
+    "14728",
+    "14728000"
+   ]
+  ],
+  "source": "divfex.financials: DFX_AR-2023-normal-res.pdf, page 55 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 241
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its trade and other payables (current) as at 30 Jun 2023?",
+  "answer": "RM34,932 thousand (RM34,932,000), as at 30 Jun 2023.",
+  "must": [
+   [
+    "34.9 million",
+    "34.93 million",
+    "34932",
+    "34932000"
+   ]
+  ],
+  "source": "divfex.financials: DFX_AR-2023-normal-res.pdf, page 55 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 242
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its trade and other payables (current) as at 31 Mar 2017?",
+  "answer": "RM35,795 thousand (RM35,795,000), as at 31 Mar 2017.",
+  "must": [
+   [
+    "35.8 million",
+    "35.80 million",
+    "35795",
+    "35795000"
+   ]
+  ],
+  "source": "divfex.financials: 14_1533564769.pdf, page 77 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 243
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its trade and other receivables (current) as at 30 Jun 2019?",
+  "answer": "RM38,683 thousand (RM38,683,000), as at 30 Jun 2019.",
+  "must": [
+   [
+    "38.68 million",
+    "38.7 million",
+    "38683",
+    "38683000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB_AR20.pdf, page 47 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 244
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its trade and other receivables (current) as at 30 Jun 2020?",
+  "answer": "RM18,702 thousand (RM18,702,000), as at 30 Jun 2020.",
+  "must": [
+   [
+    "18.7 million",
+    "18.70 million",
+    "18702",
+    "18702000"
+   ]
+  ],
+  "source": "divfex.financials: DGSB_AR_2021.pdf, page 50 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 245
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its trade and other receivables (current) as at 30 Jun 2023?",
+  "answer": "RM21,154 thousand (RM21,154,000), as at 30 Jun 2023.",
+  "must": [
+   [
+    "21.15 million",
+    "21.2 million",
+    "21154",
+    "21154000"
+   ]
+  ],
+  "source": "divfex.financials: DFX_AR-2023-normal-res.pdf, page 54 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 246
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its trade and other receivables (current) as at 31 Mar 2016?",
+  "answer": "RM38,631 thousand (RM38,631,000), as at 31 Mar 2016.",
+  "must": [
+   [
+    "38.6 million",
+    "38.63 million",
+    "38631",
+    "38631000"
+   ]
+  ],
+  "source": "divfex.financials: 14_1533564769.pdf, page 76 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 247
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its trade and other receivables (current) as at 31 Mar 2017?",
+  "answer": "RM39,792 thousand (RM39,792,000), as at 31 Mar 2017.",
+  "must": [
+   [
+    "39.79 million",
+    "39.8 million",
+    "39792",
+    "39792000"
+   ]
+  ],
+  "source": "divfex.financials: 15_1533564820.pdf, page 73 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 248
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its trade and other receivables (current) as at 31 Mar 2018?",
+  "answer": "RM36,659 thousand (RM36,659,000), as at 31 Mar 2018.",
+  "must": [
+   [
+    "36.66 million",
+    "36.7 million",
+    "36659",
+    "36659000"
+   ]
+  ],
+  "source": "divfex.financials: 15_1533564820.pdf, page 73 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 249
+ },
+ {
+  "category": "financials_annual",
+  "question": "According to DIVFEX Berhad's audited annual figures, what was its trade receivables as at 30 Jun 2024?",
+  "answer": "RM5,470 thousand (RM5,470,000), as at 30 Jun 2024.",
+  "must": [
+   [
+    "5.47 million",
+    "5.5 million",
+    "5470",
+    "5470000"
+   ]
+  ],
+  "source": "divfex.financials: Divfex-AR25.pdf, page 54 - audited financial statements, Group (via repository_db, machine-extracted)",
+  "id": 250
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's Q2 FY2026 quarterly announcement (unaudited), what was the basic earnings/(loss) per share for the comparative quarter one year earlier (Oct 2024 - Dec 2024 (3 months))?",
+  "answer": "0.05 sen, Oct 2024 - Dec 2024 (3 months).",
+  "must": [
+   [
+    "0.05"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3638263, Q2 FY2026 (unaudited)",
+  "id": 251
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's Q2 FY2026 quarterly announcement (unaudited), what was the basic earnings/(loss) per share for the quarter Oct 2025 - Dec 2025 (3 months)?",
+  "answer": "0.34 sen, Oct 2025 - Dec 2025 (3 months).",
+  "must": [
+   [
+    "0.34"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3638263, Q2 FY2026 (unaudited)",
+  "id": 252
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's Q2 FY2026 quarterly announcement (unaudited), what was the net assets per share as at 31 Dec 2025?",
+  "answer": "RM0.0601, as at 31 Dec 2025.",
+  "must": [
+   [
+    "0.0601",
+    "6.01 sen"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3638263, Q2 FY2026 (unaudited)",
+  "id": 253
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's Q2 FY2026 quarterly announcement (unaudited), what was the profit/(loss) attributable to owners for the comparative year-to-date period one year earlier (Jul 2024 - Dec 2024 (6 months))?",
+  "answer": "-RM476 thousand (a loss of RM476,000), Jul 2024 - Dec 2024 (6 months).",
+  "must": [
+   [
+    "476",
+    "476000"
+   ],
+   [
+    "loss",
+    "-476",
+    "(476)",
+    "negative",
+    "deficit",
+    "-rm"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3638263, Q2 FY2026 (unaudited)",
+  "id": 254
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's Q2 FY2026 quarterly announcement (unaudited), what was the profit/(loss) attributable to owners for the year-to-date period Jul 2025 - Dec 2025 (6 months)?",
+  "answer": "RM3,598 thousand (RM3,598,000), Jul 2025 - Dec 2025 (6 months).",
+  "must": [
+   [
+    "3.6 million",
+    "3.60 million",
+    "3598",
+    "3598000"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3638263, Q2 FY2026 (unaudited)",
+  "id": 255
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's Q2 FY2026 quarterly announcement (unaudited), what was the profit/(loss) before tax for the comparative quarter one year earlier (Oct 2024 - Dec 2024 (3 months))?",
+  "answer": "RM920 thousand (RM920,000), Oct 2024 - Dec 2024 (3 months).",
+  "must": [
+   [
+    "920",
+    "920000"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3638263, Q2 FY2026 (unaudited)",
+  "id": 256
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's Q2 FY2026 quarterly announcement (unaudited), what was the profit/(loss) before tax for the comparative year-to-date period one year earlier (Jul 2024 - Dec 2024 (6 months))?",
+  "answer": "RM530 thousand (RM530,000), Jul 2024 - Dec 2024 (6 months).",
+  "must": [
+   [
+    "530",
+    "530000"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3638263, Q2 FY2026 (unaudited)",
+  "id": 257
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's Q2 FY2026 quarterly announcement (unaudited), what was the profit/(loss) before tax for the quarter Oct 2025 - Dec 2025 (3 months)?",
+  "answer": "RM2,838 thousand (RM2,838,000), Oct 2025 - Dec 2025 (3 months).",
+  "must": [
+   [
+    "2.8 million",
+    "2.84 million",
+    "2838",
+    "2838000"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3638263, Q2 FY2026 (unaudited)",
+  "id": 258
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's Q2 FY2026 quarterly announcement (unaudited), what was the profit/(loss) before tax for the year-to-date period Jul 2025 - Dec 2025 (6 months)?",
+  "answer": "RM5,795 thousand (RM5,795,000), Jul 2025 - Dec 2025 (6 months).",
+  "must": [
+   [
+    "5.8 million",
+    "5.80 million",
+    "5795",
+    "5795000"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3638263, Q2 FY2026 (unaudited)",
+  "id": 259
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's Q2 FY2026 quarterly announcement (unaudited), what was the profit/(loss) for the period for the comparative quarter one year earlier (Oct 2024 - Dec 2024 (3 months))?",
+  "answer": "RM610 thousand (RM610,000), Oct 2024 - Dec 2024 (3 months).",
+  "must": [
+   [
+    "610",
+    "610000"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3638263, Q2 FY2026 (unaudited)",
+  "id": 260
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's Q2 FY2026 quarterly announcement (unaudited), what was the profit/(loss) for the period for the comparative year-to-date period one year earlier (Jul 2024 - Dec 2024 (6 months))?",
+  "answer": "RM22 thousand (RM22,000), Jul 2024 - Dec 2024 (6 months).",
+  "must": [
+   [
+    "22",
+    "22000"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3638263, Q2 FY2026 (unaudited)",
+  "id": 261
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's Q2 FY2026 quarterly announcement (unaudited), what was the profit/(loss) for the period for the quarter Oct 2025 - Dec 2025 (3 months)?",
+  "answer": "RM2,445 thousand (RM2,445,000), Oct 2025 - Dec 2025 (3 months).",
+  "must": [
+   [
+    "2.4 million",
+    "2.44 million",
+    "2445",
+    "2445000"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3638263, Q2 FY2026 (unaudited)",
+  "id": 262
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's Q2 FY2026 quarterly announcement (unaudited), what was the profit/(loss) for the period for the year-to-date period Jul 2025 - Dec 2025 (6 months)?",
+  "answer": "RM4,777 thousand (RM4,777,000), Jul 2025 - Dec 2025 (6 months).",
+  "must": [
+   [
+    "4.78 million",
+    "4.8 million",
+    "4777",
+    "4777000"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3638263, Q2 FY2026 (unaudited)",
+  "id": 263
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's Q2 FY2026 quarterly announcement (unaudited), what was the proposed/declared dividend per share for the comparative quarter one year earlier (Oct 2024 - Dec 2024 (3 months))?",
+  "answer": "0.00 sen, Oct 2024 - Dec 2024 (3 months).",
+  "must": [
+   [
+    "0",
+    "0.00",
+    "nil",
+    "zero",
+    "no dividend",
+    "none",
+    "not declare",
+    "did not declare"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3638263, Q2 FY2026 (unaudited)",
+  "id": 264
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's Q2 FY2026 quarterly announcement (unaudited), what was the proposed/declared dividend per share for the comparative year-to-date period one year earlier (Jul 2024 - Dec 2024 (6 months))?",
+  "answer": "0.00 sen, Jul 2024 - Dec 2024 (6 months).",
+  "must": [
+   [
+    "0",
+    "0.00",
+    "nil",
+    "zero",
+    "no dividend",
+    "none",
+    "not declare",
+    "did not declare"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3638263, Q2 FY2026 (unaudited)",
+  "id": 265
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's Q2 FY2026 quarterly announcement (unaudited), what was the proposed/declared dividend per share for the quarter Oct 2025 - Dec 2025 (3 months)?",
+  "answer": "0.00 sen, Oct 2025 - Dec 2025 (3 months).",
+  "must": [
+   [
+    "0",
+    "0.00",
+    "nil",
+    "zero",
+    "no dividend",
+    "none",
+    "not declare",
+    "did not declare"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3638263, Q2 FY2026 (unaudited)",
+  "id": 266
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's Q2 FY2026 quarterly announcement (unaudited), what was the revenue for the comparative quarter one year earlier (Oct 2024 - Dec 2024 (3 months))?",
+  "answer": "RM15,256 thousand (RM15,256,000), Oct 2024 - Dec 2024 (3 months).",
+  "must": [
+   [
+    "15.26 million",
+    "15.3 million",
+    "15256",
+    "15256000"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3638263, Q2 FY2026 (unaudited)",
+  "id": 267
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's Q2 FY2026 quarterly announcement (unaudited), what was the revenue for the comparative year-to-date period one year earlier (Jul 2024 - Dec 2024 (6 months))?",
+  "answer": "RM27,050 thousand (RM27,050,000), Jul 2024 - Dec 2024 (6 months).",
+  "must": [
+   [
+    "27.0 million",
+    "27.05 million",
+    "27050",
+    "27050000"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3638263, Q2 FY2026 (unaudited)",
+  "id": 268
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's Q2 FY2026 quarterly announcement (unaudited), what was the revenue for the quarter Oct 2025 - Dec 2025 (3 months)?",
+  "answer": "RM23,687 thousand (RM23,687,000), Oct 2025 - Dec 2025 (3 months).",
+  "must": [
+   [
+    "23.69 million",
+    "23.7 million",
+    "23687",
+    "23687000"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3638263, Q2 FY2026 (unaudited)",
+  "id": 269
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's Q2 FY2026 quarterly announcement (unaudited), what was the revenue for the year-to-date period Jul 2025 - Dec 2025 (6 months)?",
+  "answer": "RM53,524 thousand (RM53,524,000), Jul 2025 - Dec 2025 (6 months).",
+  "must": [
+   [
+    "53.5 million",
+    "53.52 million",
+    "53524",
+    "53524000"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3638263, Q2 FY2026 (unaudited)",
+  "id": 270
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's Q3 FY2026 quarterly announcement (unaudited), what was the basic earnings/(loss) per share for the comparative year-to-date period one year earlier (Jul 2024 - Mar 2025 (9 months))?",
+  "answer": "0.01 sen, Jul 2024 - Mar 2025 (9 months).",
+  "must": [
+   [
+    "0.01"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3668070, Q3 FY2026 (unaudited)",
+  "id": 271
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's Q3 FY2026 quarterly announcement (unaudited), what was the basic earnings/(loss) per share for the quarter Jan 2026 - Mar 2026 (3 months)?",
+  "answer": "-0.01 sen, Jan 2026 - Mar 2026 (3 months).",
+  "must": [
+   [
+    "0.01"
+   ],
+   [
+    "loss",
+    "-0.01",
+    "(0.01)",
+    "negative",
+    "deficit",
+    "-rm"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3668070, Q3 FY2026 (unaudited)",
+  "id": 272
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's Q3 FY2026 quarterly announcement (unaudited), what was the basic earnings/(loss) per share for the year-to-date period Jul 2025 - Mar 2026 (9 months)?",
+  "answer": "0.47 sen, Jul 2025 - Mar 2026 (9 months).",
+  "must": [
+   [
+    "0.47"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3668070, Q3 FY2026 (unaudited)",
+  "id": 273
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's Q3 FY2026 quarterly announcement (unaudited), what was the net assets per share as at 30 Jun 2025?",
+  "answer": "RM0.0580, as at 30 Jun 2025.",
+  "must": [
+   [
+    "0.058",
+    "0.0580",
+    "5.8 sen"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3668070, Q3 FY2026 (unaudited)",
+  "id": 274
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's Q3 FY2026 quarterly announcement (unaudited), what was the profit/(loss) attributable to owners for the comparative year-to-date period one year earlier (Jul 2024 - Mar 2025 (9 months))?",
+  "answer": "RM82 thousand (RM82,000), Jul 2024 - Mar 2025 (9 months).",
+  "must": [
+   [
+    "82",
+    "82000"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3668070, Q3 FY2026 (unaudited)",
+  "id": 275
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's Q3 FY2026 quarterly announcement (unaudited), what was the profit/(loss) attributable to owners for the quarter Jan 2026 - Mar 2026 (3 months)?",
+  "answer": "-RM111 thousand (a loss of RM111,000), Jan 2026 - Mar 2026 (3 months).",
+  "must": [
+   [
+    "111",
+    "111000"
+   ],
+   [
+    "loss",
+    "-111",
+    "(111)",
+    "negative",
+    "deficit",
+    "-rm"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3668070, Q3 FY2026 (unaudited)",
+  "id": 276
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's Q3 FY2026 quarterly announcement (unaudited), what was the profit/(loss) before tax for the comparative quarter one year earlier (Jan 2025 - Mar 2025 (3 months))?",
+  "answer": "RM940 thousand (RM940,000), Jan 2025 - Mar 2025 (3 months).",
+  "must": [
+   [
+    "940",
+    "940000"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3668070, Q3 FY2026 (unaudited)",
+  "id": 277
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's Q3 FY2026 quarterly announcement (unaudited), what was the profit/(loss) before tax for the quarter Jan 2026 - Mar 2026 (3 months)?",
+  "answer": "RM995 thousand (RM995,000), Jan 2026 - Mar 2026 (3 months).",
+  "must": [
+   [
+    "995",
+    "995000"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3668070, Q3 FY2026 (unaudited)",
+  "id": 278
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's Q3 FY2026 quarterly announcement (unaudited), what was the profit/(loss) before tax for the year-to-date period Jul 2025 - Mar 2026 (9 months)?",
+  "answer": "RM6,790 thousand (RM6,790,000), Jul 2025 - Mar 2026 (9 months).",
+  "must": [
+   [
+    "6.79 million",
+    "6.8 million",
+    "6790",
+    "6790000"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3668070, Q3 FY2026 (unaudited)",
+  "id": 279
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's Q3 FY2026 quarterly announcement (unaudited), what was the profit/(loss) for the period for the comparative year-to-date period one year earlier (Jul 2024 - Mar 2025 (9 months))?",
+  "answer": "RM523 thousand (RM523,000), Jul 2024 - Mar 2025 (9 months).",
+  "must": [
+   [
+    "523",
+    "523000"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3668070, Q3 FY2026 (unaudited)",
+  "id": 280
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's Q3 FY2026 quarterly announcement (unaudited), what was the profit/(loss) for the period for the quarter Jan 2026 - Mar 2026 (3 months)?",
+  "answer": "RM329 thousand (RM329,000), Jan 2026 - Mar 2026 (3 months).",
+  "must": [
+   [
+    "329",
+    "329000"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3668070, Q3 FY2026 (unaudited)",
+  "id": 281
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's Q3 FY2026 quarterly announcement (unaudited), what was the profit/(loss) for the period for the year-to-date period Jul 2025 - Mar 2026 (9 months)?",
+  "answer": "RM5,106 thousand (RM5,106,000), Jul 2025 - Mar 2026 (9 months).",
+  "must": [
+   [
+    "5.1 million",
+    "5.11 million",
+    "5106",
+    "5106000"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3668070, Q3 FY2026 (unaudited)",
+  "id": 282
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's Q3 FY2026 quarterly announcement (unaudited), what was the proposed/declared dividend per share for the comparative quarter one year earlier (Jan 2025 - Mar 2025 (3 months))?",
+  "answer": "0.00 sen, Jan 2025 - Mar 2025 (3 months).",
+  "must": [
+   [
+    "0",
+    "0.00",
+    "nil",
+    "zero",
+    "no dividend",
+    "none",
+    "not declare",
+    "did not declare"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3668070, Q3 FY2026 (unaudited)",
+  "id": 283
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's Q3 FY2026 quarterly announcement (unaudited), what was the proposed/declared dividend per share for the year-to-date period Jul 2025 - Mar 2026 (9 months)?",
+  "answer": "0.50 sen, Jul 2025 - Mar 2026 (9 months).",
+  "must": [
+   [
+    "0.5",
+    "0.50"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3668070, Q3 FY2026 (unaudited)",
+  "id": 284
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's Q3 FY2026 quarterly announcement (unaudited), what was the revenue for the comparative quarter one year earlier (Jan 2025 - Mar 2025 (3 months))?",
+  "answer": "RM9,070 thousand (RM9,070,000), Jan 2025 - Mar 2025 (3 months).",
+  "must": [
+   [
+    "9.07 million",
+    "9.1 million",
+    "9070",
+    "9070000"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3668070, Q3 FY2026 (unaudited)",
+  "id": 285
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's Q3 FY2026 quarterly announcement (unaudited), what was the revenue for the comparative year-to-date period one year earlier (Jul 2024 - Mar 2025 (9 months))?",
+  "answer": "RM36,120 thousand (RM36,120,000), Jul 2024 - Mar 2025 (9 months).",
+  "must": [
+   [
+    "36.1 million",
+    "36.12 million",
+    "36120",
+    "36120000"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3668070, Q3 FY2026 (unaudited)",
+  "id": 286
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's Q3 FY2026 quarterly announcement (unaudited), what was the revenue for the quarter Jan 2026 - Mar 2026 (3 months)?",
+  "answer": "RM16,814 thousand (RM16,814,000), Jan 2026 - Mar 2026 (3 months).",
+  "must": [
+   [
+    "16.8 million",
+    "16.81 million",
+    "16814",
+    "16814000"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3668070, Q3 FY2026 (unaudited)",
+  "id": 287
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's amended Q4 FY2026 quarterly announcement (unaudited), what was the basic earnings/(loss) per share for the comparative quarter one year earlier (Apr 2025 - Jun 2025 (3 months))?",
+  "answer": "0.72 sen, Apr 2025 - Jun 2025 (3 months).",
+  "must": [
+   [
+    "0.72"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3700712 (amended), Q4 FY2026 (unaudited)",
+  "id": 288
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's amended Q4 FY2026 quarterly announcement (unaudited), what was the basic earnings/(loss) per share for the quarter Apr 2026 - Jun 2026 (3 months)?",
+  "answer": "0.18 sen, Apr 2026 - Jun 2026 (3 months).",
+  "must": [
+   [
+    "0.18"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3700712 (amended), Q4 FY2026 (unaudited)",
+  "id": 289
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's amended Q4 FY2026 quarterly announcement (unaudited), what was the basic earnings/(loss) per share for the year-to-date period Jul 2025 - Jun 2026 (12 months)?",
+  "answer": "0.65 sen, Jul 2025 - Jun 2026 (12 months).",
+  "must": [
+   [
+    "0.65"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3700712 (amended), Q4 FY2026 (unaudited)",
+  "id": 290
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's amended Q4 FY2026 quarterly announcement (unaudited), what was the net assets per share as at 30 Jun 2025?",
+  "answer": "RM0.0580, as at 30 Jun 2025.",
+  "must": [
+   [
+    "0.058",
+    "0.0580",
+    "5.8 sen"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3700712 (amended), Q4 FY2026 (unaudited)",
+  "id": 291
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's amended Q4 FY2026 quarterly announcement (unaudited), what was the net assets per share as at 30 Jun 2026?",
+  "answer": "RM0.0603, as at 30 Jun 2026.",
+  "must": [
+   [
+    "0.0603",
+    "6.03 sen"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3700712 (amended), Q4 FY2026 (unaudited)",
+  "id": 292
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's amended Q4 FY2026 quarterly announcement (unaudited), what was the profit/(loss) attributable to owners for the comparative quarter one year earlier (Apr 2025 - Jun 2025 (3 months))?",
+  "answer": "RM5,332 thousand (RM5,332,000), Apr 2025 - Jun 2025 (3 months).",
+  "must": [
+   [
+    "5.3 million",
+    "5.33 million",
+    "5332",
+    "5332000"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3700712 (amended), Q4 FY2026 (unaudited)",
+  "id": 293
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's amended Q4 FY2026 quarterly announcement (unaudited), what was the profit/(loss) attributable to owners for the quarter Apr 2026 - Jun 2026 (3 months)?",
+  "answer": "RM1,338 thousand (RM1,338,000), Apr 2026 - Jun 2026 (3 months).",
+  "must": [
+   [
+    "1.3 million",
+    "1.34 million",
+    "1338",
+    "1338000"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3700712 (amended), Q4 FY2026 (unaudited)",
+  "id": 294
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's amended Q4 FY2026 quarterly announcement (unaudited), what was the profit/(loss) before tax for the comparative quarter one year earlier (Apr 2025 - Jun 2025 (3 months))?",
+  "answer": "RM8,242 thousand (RM8,242,000), Apr 2025 - Jun 2025 (3 months).",
+  "must": [
+   [
+    "8.2 million",
+    "8.24 million",
+    "8242",
+    "8242000"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3700712 (amended), Q4 FY2026 (unaudited)",
+  "id": 295
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's amended Q4 FY2026 quarterly announcement (unaudited), what was the profit/(loss) for the period for the comparative quarter one year earlier (Apr 2025 - Jun 2025 (3 months))?",
+  "answer": "RM6,283 thousand (RM6,283,000), Apr 2025 - Jun 2025 (3 months).",
+  "must": [
+   [
+    "6.28 million",
+    "6.3 million",
+    "6283",
+    "6283000"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3700712 (amended), Q4 FY2026 (unaudited)",
+  "id": 296
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's amended Q4 FY2026 quarterly announcement (unaudited), what was the profit/(loss) for the period for the comparative year-to-date period one year earlier (Jul 2024 - Jun 2025 (12 months))?",
+  "answer": "RM6,806 thousand (RM6,806,000), Jul 2024 - Jun 2025 (12 months).",
+  "must": [
+   [
+    "6.8 million",
+    "6.81 million",
+    "6806",
+    "6806000"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3700712 (amended), Q4 FY2026 (unaudited)",
+  "id": 297
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's amended Q4 FY2026 quarterly announcement (unaudited), what was the profit/(loss) for the period for the quarter Apr 2026 - Jun 2026 (3 months)?",
+  "answer": "RM1,991 thousand (RM1,991,000), Apr 2026 - Jun 2026 (3 months).",
+  "must": [
+   [
+    "1.99 million",
+    "1991",
+    "1991000",
+    "2.0 million"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3700712 (amended), Q4 FY2026 (unaudited)",
+  "id": 298
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's amended Q4 FY2026 quarterly announcement (unaudited), what was the proposed/declared dividend per share for the quarter Apr 2026 - Jun 2026 (3 months)?",
+  "answer": "0.00 sen, Apr 2026 - Jun 2026 (3 months).",
+  "must": [
+   [
+    "0",
+    "0.00",
+    "nil",
+    "zero",
+    "no dividend",
+    "none",
+    "not declare",
+    "did not declare"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3700712 (amended), Q4 FY2026 (unaudited)",
+  "id": 299
+ },
+ {
+  "category": "financials_quarterly",
+  "question": "In DIVFEX Berhad's amended Q4 FY2026 quarterly announcement (unaudited), what was the proposed/declared dividend per share for the year-to-date period Jul 2025 - Jun 2026 (12 months)?",
+  "answer": "0.50 sen, Jul 2025 - Jun 2026 (12 months).",
+  "must": [
+   [
+    "0.5",
+    "0.50"
+   ]
+  ],
+  "source": "divfex.financials: Bursa quarterly announcement 3700712 (amended), Q4 FY2026 (unaudited)",
+  "id": 300
+ }
+]
