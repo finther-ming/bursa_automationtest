@@ -15,6 +15,7 @@ from tkinter import filedialog, messagebox, ttk
 import db
 import run_test
 import tool_report
+from run_test import load_review, review_path, verdict
 
 APP_DIR = Path(__file__).resolve().parent
 HEADINGS = {"expected": "Right answer", "reply": "Chatbot reply"}
@@ -38,27 +39,6 @@ def parse_ids(text):
             a, _, b = part.partition("-")
             ids.update(range(int(a), int(b or a) + 1))
     return ids
-
-
-def review_path(results):
-    return Path(f"{results}.review.json")
-
-
-def load_review(results):
-    path = review_path(results)
-    return {int(k): v for k, v in json.loads(path.read_text(encoding="utf-8")).items()} if path.exists() else {}
-
-
-def verdict(row, review):
-    if row["reply"].startswith("ERROR"):
-        return "ERROR"
-    auto = row["auto_pass"] == "True"
-    mark = review.get(int(row["id"]))
-    if mark == "correct":
-        return "PASS" if auto else "PASS*"
-    if mark == "wrong":
-        return "FAIL*" if auto else "FAIL"
-    return "PASS" if auto else "FAIL"
 
 
 def results_name(set_path, host, port):
@@ -484,7 +464,7 @@ class App:
                 self.review[int(i)] = value
             else:
                 self.review.pop(int(i), None)
-        review_path(self.compare_path).write_text(json.dumps(self.review, indent=1), encoding="utf-8")
+        run_test.save_review(self.compare_path, self.review)
         self.fill_compare()
         for i in sel:
             if self.ctree.exists(i):

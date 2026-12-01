@@ -54,6 +54,18 @@ as plain text:
 - database: `%APPDATA%\postgresql\pgpass.conf`
 - chatbot API keys (one per port): `%APPDATA%\librechat_qa\`
 
+## Web version (for a server)
+
+```
+python3 -m pip install -r requirements.txt
+python3 web_app.py --set-password
+python3 web_app.py --port 8080
+```
+
+Everyone on the network then opens `http://<server>:8080` and logs in with that password. The database
+login and API keys are entered once on the page and saved on the server (`~/.pgpass`, `~/.config/librechat_qa/`).
+Reports open as a page with a "Print / Save as PDF" button.
+
 ## Command line
 
 ```

@@ -1,0 +1,564 @@
+const $ = (selector) => document.querySelector(selector);
+
+const state = {
+  items: [],
+  shown: [],
+  picked: new Set(),
+  view: null,
+  marked: new Set(),
+  open: new Set(),
+  jobs: new Map(),
+  mine: new Set(JSON.parse(localStorage.getItem("qa.mine") || "[]")),
+  lastRun: localStorage.getItem("qa.lastRun") || "",
+  poll: null,
+};
+
+function el(tag, props = {}, ...kids) {
+  const node = document.createElement(tag);
+  for (const [key, value] of Object.entries(props)) {
+    if (value === undefined || value === null || value === false) continue;
+    if (key === "class") node.className = value;
+    else if (key === "text") node.textContent = value;
+    else if (key.startsWith("on")) node.addEventListener(key.slice(2), value);
+    else node.setAttribute(key, value === true ? "" : value);
+  }
+  node.append(...kids.filter((kid) => kid !== null && kid !== undefined && kid !== false));
+  return node;
+}
+
+async function api(path, body) {
+  const options = body === undefined ? {} : {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(body),
+  };
+  const response = await fetch(path, options);
+  const data = await response.json().catch(() => ({}));
+  if (response.status === 401 && path !== "/api/login") {
+    showLogin();
+    throw new Error(data.error || "Please log in.");
+  }
+  if (!response.ok) throw new Error(data.error || `Request failed (${response.status})`);
+  return data;
+}
+
+function toast(message, kind = "") {
+  const box = $("#toast");
+  box.textContent = message;
+  box.className = `toast clay show ${kind}`;
+  clearTimeout(toast.timer);
+  toast.timer = setTimeout(() => box.classList.remove("show"), 4500);
+}
+
+function say(id, message, kind = "") {
+  const box = $(id);
+  box.textContent = message;
+  box.className = `result ${kind}`;
+}
+
+function chip(id, text, kind) {
+  const box = $(id);
+  box.textContent = text;
+  box.className = `chip ${kind || ""}`;
+}
+
+async function busy(button, work, onError = (e) => toast(e.message, "error")) {
+  if (button.disabled) return;
+  button.disabled = true;
+  button.setAttribute("aria-busy", "true");
+  try {
+    return await work();
+  } catch (e) {
+    onError(e);
+  } finally {
+    button.disabled = false;
+    button.removeAttribute("aria-busy");
+  }
+}
+
+function remember() {
+  localStorage.setItem("qa.mine", JSON.stringify([...state.mine].slice(-30)));
+  localStorage.setItem("qa.lastRun", state.lastRun);
+}
+
+function showLogin() {
+  clearInterval(state.poll);
+  $("#app-view").hidden = true;
+  $("#login-view").hidden = false;
+  $("#login-password").focus();
+}
+
+function showTab(name, focus = false) {
+  document.querySelectorAll(".tab").forEach((tab) => {
+    const on = tab.dataset.panel === name;
+    tab.setAttribute("aria-selected", String(on));
+    tab.tabIndex = on ? 0 : -1;
+    $(`#panel-${tab.dataset.panel}`).hidden = !on;
+    if (on && focus) tab.focus();
+  });
+  localStorage.setItem("qa.tab", name);
+  if (name === "compare") loadResults();
+}
+
+async function start() {
+  try {
+    const s = await api("/api/state");
+    $("#login-view").hidden = true;
+    $("#app-view").hidden = false;
+    fillDb(s.db);
+    fillSets(s.sets);
+    $("#bot-host").value = localStorage.getItem("qa.host") || "192.168.100.130";
+    $("#bot-port").value = localStorage.getItem("qa.port") || "9853";
+    loadBot();
+    showTab(localStorage.getItem("qa.tab") || "questions");
+    pollJobs();
+    clearInterval(state.poll);
+    state.poll = setInterval(pollJobs, 2000);
+  } catch (e) {
+    showLogin();
+  }
+}
+
+function fillDb(d) {
+  $("#db-host").value = d.host || "";
+  $("#db-port").value = d.port || "";
+  $("#db-database").value = d.database || "";
+  $("#db-user").value = d.user || "";
+  chip("#db-status", d.saved ? "Password saved" : "No saved password", d.saved ? "ok" : "warn");
+}
+
+function dbBody() {
+  return {
+    host: $("#db-host").value.trim(),
+    port: $("#db-port").value.trim(),
+    database: $("#db-database").value.trim(),
+    user: $("#db-user").value.trim(),
+    password: $("#db-password").value,
+  };
+}
+
+function fillSets(sets) {
+  const body = $("#sets-body");
+  body.replaceChildren();
+  if (!sets.length) body.append(el("tr", {}, el("td", { class: "empty", colspan: 5, text: "No question sets yet. Make one above." })));
+  for (const s of sets) {
+    body.append(el("tr", {},
+      el("td", { text: s.name }),
+      el("td", { text: s.label }),
+      el("td", { class: "num", text: s.count }),
+      el("td", { text: s.updated }),
+      el("td", { class: "num" }, el("button", {
+        class: "btn small", type: "button", text: "Use in tab 2",
+        onclick: () => { $("#q-set").value = s.name; loadSet(s.name); showTab("ask"); },
+      }))));
+  }
+  const select = $("#q-set");
+  const keep = select.value || localStorage.getItem("qa.set");
+  select.replaceChildren(...sets.map((s) => el("option", { value: s.name, text: `${s.label} (${s.count})` })));
+  if (sets.some((s) => s.name === keep)) select.value = keep;
+  if (select.value && !state.items.length) loadSet(select.value);
+}
+
+async function loadSet(name) {
+  if (!name) return;
+  localStorage.setItem("qa.set", name);
+  state.items = await api(`/api/set?name=${encodeURIComponent(name)}`);
+  state.picked.clear();
+  const cats = [...new Set(state.items.map((it) => it.category))].sort();
+  $("#q-cat").replaceChildren(el("option", { value: "", text: "All categories" }), ...cats.map((c) => el("option", { value: c, text: c })));
+  filterQuestions();
+}
+
+function parseIds(text) {
+  const ids = new Set();
+  for (const part of text.split(/[,\s]+/).filter(Boolean)) {
+    const m = part.match(/^(\d+)(?:-(\d+))?$/);
+    if (!m) throw new Error("Write numbers like 1-20, 45");
+    const a = Number(m[1]);
+    const b = Number(m[2] || m[1]);
+    for (let i = Math.min(a, b); i <= Math.max(a, b); i += 1) ids.add(i);
+  }
+  return ids;
+}
+
+function filterQuestions() {
+  let ids;
+  try {
+    ids = parseIds($("#q-ids").value);
+    $("#q-ids-error").textContent = "";
+  } catch (e) {
+    $("#q-ids-error").textContent = e.message;
+    return;
+  }
+  const cat = $("#q-cat").value;
+  const text = $("#q-search").value.trim().toLowerCase();
+  state.shown = state.items.filter((it) => (!cat || it.category === cat)
+    && (!ids.size || ids.has(it.id))
+    && (!text || `${it.question} ${it.answer}`.toLowerCase().includes(text)));
+  const body = $("#q-body");
+  body.replaceChildren();
+  if (!state.shown.length) body.append(el("tr", {}, el("td", { class: "empty", colspan: 5, text: "No questions match these filters." })));
+  for (const it of state.shown) {
+    const box = el("input", { type: "checkbox", "aria-label": `Select question ${it.id}`, checked: state.picked.has(it.id) });
+    const row = el("tr", { class: `clickable ${state.picked.has(it.id) ? "selected" : ""}` },
+      el("td", { class: "check" }, box),
+      el("td", { class: "num", text: it.id }),
+      el("td", { text: it.category }),
+      el("td", { text: it.question }),
+      el("td", { text: it.answer }));
+    const toggle = (on) => {
+      if (on) state.picked.add(it.id); else state.picked.delete(it.id);
+      row.classList.toggle("selected", on);
+      box.checked = on;
+      updateAskButton();
+    };
+    box.addEventListener("change", () => toggle(box.checked));
+    row.addEventListener("click", (e) => { if (e.target !== box) toggle(!state.picked.has(it.id)); });
+    body.append(row);
+  }
+  $("#q-count").textContent = `${state.shown.length} of ${state.items.length} shown`;
+  updateAskButton();
+}
+
+function chosenIds() {
+  return state.picked.size ? [...state.picked] : state.shown.map((it) => it.id);
+}
+
+function updateAskButton() {
+  const n = chosenIds().length;
+  $("#ask-btn").textContent = state.picked.size ? `Ask ${n} selected` : `Ask ${n} shown`;
+  $("#ask-btn").disabled = n === 0;
+  $("#q-selected").textContent = state.picked.size ? `${state.picked.size} selected` : "Tick rows to ask only those.";
+  $("#q-all").checked = state.shown.length > 0 && state.shown.every((it) => state.picked.has(it.id));
+  $("#continue-btn").disabled = !state.lastRun;
+  $("#continue-btn").title = state.lastRun ? `Continue ${state.lastRun}` : "No earlier run from this browser";
+}
+
+function botBody() {
+  return { host: $("#bot-host").value.trim(), port: $("#bot-port").value.trim(), api_key: $("#bot-key").value.trim() };
+}
+
+function setAgents(agents, pick) {
+  $("#bot-agent").replaceChildren(...agents.map((a) => el("option", { value: a, text: a })));
+  if (pick && agents.includes(pick)) $("#bot-agent").value = pick;
+}
+
+async function loadBot() {
+  const { host, port } = botBody();
+  localStorage.setItem("qa.host", host);
+  localStorage.setItem("qa.port", port);
+  if (!port) return;
+  try {
+    const r = await api(`/api/chatbot?port=${encodeURIComponent(port)}`);
+    chip("#bot-status", r.saved ? "Key saved" : "No key for this port", r.saved ? "ok" : "warn");
+    setAgents(r.agent ? [r.agent] : [], r.agent);
+  } catch (e) {
+    chip("#bot-status", e.message, "bad");
+  }
+}
+
+async function startRun(continueRun) {
+  const { host, port } = botBody();
+  const ids = chosenIds();
+  const what = continueRun ? `the unanswered questions of ${state.lastRun}` : `${ids.length} question(s)`;
+  if (!window.confirm(`Ask ${what} to ${host}:${port}?`)) return;
+  const job = await api("/api/run", { set: $("#q-set").value, host, port, ids, continue: continueRun ? state.lastRun : undefined });
+  state.mine.add(job.id);
+  remember();
+  toast(`Started: ${job.label}`, "ok");
+  pollJobs();
+}
+
+async function pollJobs() {
+  let jobs;
+  try {
+    jobs = await api("/api/jobs");
+  } catch (e) {
+    return;
+  }
+  for (const job of jobs) {
+    const before = state.jobs.get(job.id);
+    if (state.mine.has(job.id) && before && before.status === "running" && job.status !== "running") finished(job);
+    if (state.mine.has(job.id) && job.kind === "run" && job.results && job.results !== state.lastRun) {
+      state.lastRun = job.results;
+      remember();
+      updateAskButton();
+    }
+    state.jobs.set(job.id, job);
+  }
+  renderRuns(jobs);
+}
+
+function finished(job) {
+  if (job.status === "failed") {
+    toast(`${job.label}: ${job.error}`, "error");
+    if (job.kind === "make") say("#make-result", job.error, "error");
+    return;
+  }
+  if (job.kind === "make") {
+    say("#make-result", job.log || "Done.", "ok");
+    api("/api/sets").then(fillSets);
+    state.items = [];
+  } else {
+    toast(`Finished: ${job.passed}/${job.done} passed. Open it in tab 3.`, "ok");
+  }
+}
+
+function renderRuns(jobs) {
+  const list = $("#runs");
+  const runs = jobs.filter((j) => j.kind === "run");
+  $("#runs-empty").hidden = runs.length > 0;
+  list.replaceChildren(...runs.map((job) => {
+    const pct = job.total ? Math.round((100 * job.done) / job.total) : 0;
+    const kind = { running: "info", finished: "ok", stopped: "warn", failed: "bad" }[job.status];
+    return el("li", { class: "run" },
+      el("div", { class: "run-top" },
+        el("b", { text: job.label }),
+        el("span", { class: `chip ${kind}`, text: job.status })),
+      el("div", {
+        class: "bar", role: "progressbar", "aria-valuemin": 0, "aria-valuemax": job.total || 1, "aria-valuenow": job.done,
+        "aria-label": `${job.label} progress`,
+      }, el("span", { style: `width:${pct}%` })),
+      el("div", { class: "run-meta" },
+        el("span", { text: `${job.done}/${job.total || "?"} asked, ${job.passed} passed, started ${job.started}` }),
+        job.error ? el("span", { class: "error-text", text: job.error }) : null,
+        job.status === "running" ? el("button", {
+          class: "btn small", type: "button", text: "Stop",
+          onclick: (e) => busy(e.currentTarget, () => api("/api/jobs/stop", { id: job.id })),
+        }) : null,
+        job.results && job.status !== "running" ? el("button", {
+          class: "btn small btn-blue", type: "button", text: "Open results",
+          onclick: () => { localStorage.setItem("qa.results", job.results); showTab("compare"); },
+        }) : null));
+  }));
+}
+
+async function loadResults() {
+  const select = $("#r-file");
+  const list = await api("/api/results").catch(() => []);
+  const want = localStorage.getItem("qa.results") || select.value;
+  select.replaceChildren(...list.map((r) => el("option", {
+    value: r.name, text: r.chatbot ? `${r.when}  |  ${r.set}  |  ${r.chatbot}` : `${r.when}  |  ${r.name}`,
+  })));
+  if (!list.length) select.append(el("option", { value: "", text: "No results yet - ask some questions in tab 2" }));
+  if (list.some((r) => r.name === want)) select.value = want;
+  await openResults(select.value);
+}
+
+async function openResults(name) {
+  localStorage.setItem("qa.results", name || "");
+  state.marked.clear();
+  state.open.clear();
+  state.view = name ? await api(`/api/results/view?name=${encodeURIComponent(name)}`) : null;
+  for (const id of ["#r-report", "#r-download"]) {
+    const link = $(id);
+    if (name) {
+      link.href = `${id === "#r-report" ? "/report" : "/download"}?name=${encodeURIComponent(name)}`;
+      link.removeAttribute("aria-disabled");
+    } else {
+      link.removeAttribute("href");
+      link.setAttribute("aria-disabled", "true");
+    }
+  }
+  renderCompare();
+}
+
+const passed = (r) => r.verdict.startsWith("PASS");
+
+function renderCompare() {
+  const rows = state.view ? state.view.rows : [];
+  const n = rows.length;
+  const auto = rows.filter((r) => r.auto).length;
+  const final = rows.filter(passed).length;
+  const pct = (a) => (n ? ` (${((100 * a) / n).toFixed(1)}%)` : "");
+  const secs = rows.map((r) => r.seconds).sort((a, b) => a - b);
+  $("#k-auto").textContent = n ? `${auto}/${n}${pct(auto)}` : "-";
+  $("#k-final").textContent = n ? `${final}/${n}${pct(final)}` : "-";
+  $("#k-errors").textContent = n ? String(rows.filter((r) => r.verdict === "ERROR").length) : "-";
+  $("#k-time").textContent = n ? `${secs[Math.floor((secs.length - 1) / 2)].toFixed(1)} s` : "-";
+
+  const cats = new Map();
+  for (const r of rows) {
+    const c = cats.get(r.category) || { ok: 0, all: 0 };
+    c.ok += passed(r) ? 1 : 0;
+    c.all += 1;
+    cats.set(r.category, c);
+  }
+  $("#r-cats").replaceChildren(...[...cats.entries()].sort((a, b) => a[1].ok / a[1].all - b[1].ok / b[1].all).map(([name, c]) => {
+    const p = Math.round((100 * c.ok) / c.all);
+    return el("div", { class: "cat" },
+      el("div", { class: "cat-top" }, el("span", { text: name }), el("span", { text: `${c.ok}/${c.all}` })),
+      el("div", { class: `bar ${p >= 90 ? "ok" : p >= 70 ? "mid" : "low"}`, role: "img", "aria-label": `${name}: ${p}% correct` },
+        el("span", { style: `width:${p}%` })));
+  }));
+
+  const show = $("#r-show").value;
+  const text = $("#r-search").value.trim().toLowerCase();
+  const keep = {
+    all: () => true,
+    failed: (r) => !passed(r),
+    passed,
+    errors: (r) => r.verdict === "ERROR",
+    marked: (r) => r.marked,
+  }[show];
+  const shown = rows.filter((r) => keep(r) && (!text || `${r.question} ${r.expected} ${r.reply}`.toLowerCase().includes(text)));
+  $("#r-count").textContent = n ? `${shown.length} of ${n} shown` : "";
+  const body = $("#r-body");
+  body.replaceChildren();
+  if (!shown.length) body.append(el("tr", {}, el("td", { class: "empty", colspan: 8, text: n ? "No answers match these filters." : "Pick a results file above." })));
+  for (const r of shown) {
+    const kind = r.verdict === "ERROR" ? "warn" : passed(r) ? "ok" : "bad";
+    const title = { "PASS*": "Marked correct by hand", "FAIL*": "Marked wrong by hand", ERROR: "No answer came back" }[r.verdict];
+    const box = el("input", { type: "checkbox", "aria-label": `Select answer ${r.id}`, checked: state.marked.has(r.id) });
+    const row = el("tr", {
+      class: `clickable ${state.open.has(r.id) ? "open" : ""} ${state.marked.has(r.id) ? "selected" : ""}`,
+      tabindex: 0, "aria-expanded": String(state.open.has(r.id)),
+    },
+    el("td", { class: "check" }, box),
+    el("td", { class: "num", text: r.id }),
+    el("td", {}, el("span", { class: `chip ${kind}`, text: r.verdict, title })),
+    el("td", { text: r.category }),
+    el("td", {}, el("div", { class: "clamp", text: r.question })),
+    el("td", {}, el("div", { class: "clamp", text: r.expected })),
+    el("td", {}, el("div", { class: "clamp", text: r.reply.replace(/\*/g, "") })),
+    el("td", { class: "num", text: r.seconds.toFixed(1) }));
+    box.addEventListener("click", (e) => e.stopPropagation());
+    box.addEventListener("change", () => {
+      if (box.checked) state.marked.add(r.id); else state.marked.delete(r.id);
+      row.classList.toggle("selected", box.checked);
+      updateBulk();
+    });
+    const expand = () => {
+      if (state.open.has(r.id)) state.open.delete(r.id); else state.open.add(r.id);
+      row.classList.toggle("open");
+      row.setAttribute("aria-expanded", String(state.open.has(r.id)));
+    };
+    row.addEventListener("click", expand);
+    row.addEventListener("keydown", (e) => {
+      if (e.target === row && (e.key === "Enter" || e.key === " ")) {
+        e.preventDefault();
+        expand();
+      }
+    });
+    body.append(row);
+  }
+  $("#r-all").checked = shown.length > 0 && shown.every((r) => state.marked.has(r.id));
+  state.shownAnswers = shown;
+  updateBulk();
+}
+
+function updateBulk() {
+  $("#bulk").hidden = state.marked.size === 0;
+  $("#bulk-count").textContent = `${state.marked.size} selected`;
+}
+
+async function mark(button, value) {
+  const ids = [...state.marked];
+  await busy(button, async () => {
+    state.view = await api("/api/review", { name: state.view.name, ids, mark: value || null });
+    state.marked.clear();
+    renderCompare();
+    toast(value ? `Marked ${ids.length} answer(s) ${value}.` : `Cleared the mark on ${ids.length} answer(s).`, "ok");
+  });
+}
+
+function wire() {
+  $("#login-form").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const button = e.submitter || $("#login-form button");
+    busy(button, async () => {
+      await api("/api/login", { password: $("#login-password").value });
+      $("#login-password").value = "";
+      say("#login-error", "");
+      await start();
+    }, (err) => say("#login-error", err.message, "error"));
+  });
+  $("#logout").addEventListener("click", async () => {
+    await api("/api/logout", {}).catch(() => null);
+    showLogin();
+  });
+
+  const tabs = [...document.querySelectorAll(".tab")];
+  tabs.forEach((tab, i) => {
+    tab.addEventListener("click", () => showTab(tab.dataset.panel));
+    tab.addEventListener("keydown", (e) => {
+      const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+      if (step) showTab(tabs[(i + step + tabs.length) % tabs.length].dataset.panel, true);
+    });
+  });
+
+  $("#db-form").addEventListener("submit", (e) => {
+    e.preventDefault();
+    busy(e.submitter, async () => {
+      say("#db-result", "Connecting...", "info");
+      const r = await api("/api/db/save", dbBody());
+      $("#db-password").value = "";
+      say("#db-result", `Connected: ${r.version.split(" on ")[0]}`, "ok");
+      const s = await api("/api/state");
+      fillDb(s.db);
+    }, (err) => say("#db-result", err.message, "error"));
+  });
+  $("#db-test").addEventListener("click", (e) => busy(e.currentTarget, async () => {
+    say("#db-result", "Connecting...", "info");
+    const r = await api("/api/db/test", {});
+    say("#db-result", `Connected: ${r.version.split(" on ")[0]}`, "ok");
+  }, (err) => say("#db-result", err.message, "error")));
+
+  $("#make-form").addEventListener("submit", (e) => {
+    e.preventDefault();
+    busy(e.submitter, async () => {
+      const kind = new FormData($("#make-form")).get("kind");
+      const job = await api("/api/sets/make", { kind });
+      state.mine.add(job.id);
+      remember();
+      say("#make-result", "Making the questions - this takes about a minute...", "info");
+      pollJobs();
+    }, (err) => say("#make-result", err.message, "error"));
+  });
+
+  $("#bot-port").addEventListener("change", loadBot);
+  $("#bot-host").addEventListener("change", loadBot);
+  $("#bot-check").addEventListener("click", (e) => busy(e.currentTarget, async () => {
+    say("#bot-result", "Checking the key...", "info");
+    const r = await api("/api/chatbot/agents", botBody());
+    setAgents(r.agents, $("#bot-agent").value);
+    say("#bot-result", r.agents.length ? `Key works - ${r.agents.length} agent(s). Pick one and save.` : "This key can see no agents.", r.agents.length ? "ok" : "error");
+  }, (err) => say("#bot-result", err.message, "error")));
+  $("#bot-form").addEventListener("submit", (e) => {
+    e.preventDefault();
+    busy(e.submitter, async () => {
+      await api("/api/chatbot/save", { ...botBody(), agent: $("#bot-agent").value });
+      $("#bot-key").value = "";
+      say("#bot-result", "Saved for this port.", "ok");
+      await loadBot();
+    }, (err) => say("#bot-result", err.message, "error"));
+  });
+
+  $("#q-set").addEventListener("change", () => loadSet($("#q-set").value));
+  for (const id of ["#q-cat", "#q-search", "#q-ids"]) $(id).addEventListener("input", filterQuestions);
+  $("#q-all").addEventListener("change", () => {
+    for (const it of state.shown) {
+      if ($("#q-all").checked) state.picked.add(it.id); else state.picked.delete(it.id);
+    }
+    filterQuestions();
+  });
+  $("#ask-btn").addEventListener("click", (e) => busy(e.currentTarget, () => startRun(false)));
+  $("#continue-btn").addEventListener("click", (e) => busy(e.currentTarget, () => startRun(true)));
+
+  $("#r-file").addEventListener("change", () => openResults($("#r-file").value).catch((err) => toast(err.message, "error")));
+  $("#r-refresh").addEventListener("click", (e) => busy(e.currentTarget, loadResults));
+  $("#r-show").addEventListener("change", renderCompare);
+  $("#r-search").addEventListener("input", renderCompare);
+  $("#r-all").addEventListener("change", () => {
+    for (const r of state.shownAnswers || []) {
+      if ($("#r-all").checked) state.marked.add(r.id); else state.marked.delete(r.id);
+    }
+    renderCompare();
+  });
+  document.querySelectorAll("#bulk [data-mark]").forEach((button) => {
+    button.addEventListener("click", () => mark(button, button.dataset.mark));
+  });
+}
+
+wire();
+start();

@@ -10,7 +10,7 @@ import requests
 
 from score import score
 
-CONFIG_DIR = Path(os.environ["APPDATA"]) / "librechat_qa"
+CONFIG_DIR = Path(os.environ.get("APPDATA") or Path.home() / ".config") / "librechat_qa"
 FIELDS = ["id", "category", "question", "expected", "reply", "auto_pass", "seconds"]
 
 
@@ -31,6 +31,7 @@ def save_config(port, api_key, model):
     path = config_path(port)
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps({"api_key": api_key, "model": model}), encoding="utf-8")
+    os.chmod(path, 0o600)
 
 
 def list_agents(base, api_key):
@@ -90,6 +91,31 @@ def run(base, cfg, items, results, on_result=None, should_stop=lambda: False):
             f.flush()
             if on_result:
                 on_result(n, len(items), row)
+
+
+def review_path(results):
+    return Path(f"{results}.review.json")
+
+
+def load_review(results):
+    path = review_path(results)
+    return {int(k): v for k, v in json.loads(path.read_text(encoding="utf-8")).items()} if path.exists() else {}
+
+
+def save_review(results, review):
+    review_path(results).write_text(json.dumps(review, indent=1), encoding="utf-8")
+
+
+def verdict(row, review):
+    if row["reply"].startswith("ERROR"):
+        return "ERROR"
+    auto = row["auto_pass"] == "True"
+    mark = review.get(int(row["id"]))
+    if mark == "correct":
+        return "PASS" if auto else "PASS*"
+    if mark == "wrong":
+        return "FAIL*" if auto else "FAIL"
+    return "PASS" if auto else "FAIL"
 
 
 def summary(results):

@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chatbot QA Tool</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<section id="login-view" class="login-view" hidden>
+  <form id="login-form" class="clay login-card" novalidate>
+    <span class="brand-mark big" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="12" rx="4"/><path d="M12 3v4M9 13h.01M15 13h.01M9.5 16h5"/></svg>
+    </span>
+    <h1>Chatbot QA Tool</h1>
+    <p class="muted">Enter the team password to continue.</p>
+    <div class="field">
+      <label for="login-password">Password</label>
+      <input id="login-password" type="password" autocomplete="current-password" required>
+    </div>
+    <p id="login-error" class="result error" role="alert"></p>
+    <button class="btn btn-cta wide" type="submit">Log in</button>
+  </form>
+</section>
+
+<div id="app-view" hidden>
+  <header class="topbar clay">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="12" rx="4"/><path d="M12 3v4M9 13h.01M15 13h.01M9.5 16h5"/></svg>
+      </span>
+      <span>Chatbot QA Tool</span>
+    </div>
+    <nav class="tabs" role="tablist" aria-label="Sections">
+      <button class="tab" type="button" role="tab" id="tab-questions" aria-controls="panel-questions" aria-selected="true" data-panel="questions">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="7" ry="2.5"/><path d="M5 5.5v13c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-13M5 12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5"/></svg>
+        <span>1. Questions</span>
+      </button>
+      <button class="tab" type="button" role="tab" id="tab-ask" aria-controls="panel-ask" aria-selected="false" tabindex="-1" data-panel="ask">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>
+        <span>2. Ask the chatbot</span>
+      </button>
+      <button class="tab" type="button" role="tab" id="tab-compare" aria-controls="panel-compare" aria-selected="false" tabindex="-1" data-panel="compare">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/></svg>
+        <span>3. Compare answers</span>
+      </button>
+    </nav>
+    <button id="logout" class="btn btn-ghost" type="button">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3M10 17l5-5-5-5M15 12H4"/></svg>
+      <span>Log out</span>
+    </button>
+  </header>
+
+  <main id="main">
+    <section id="panel-questions" class="panel" role="tabpanel" aria-labelledby="tab-questions">
+      <div class="grid two">
+        <form id="db-form" class="clay card" novalidate>
+          <div class="card-head">
+            <h2>Database connection</h2>
+            <span id="db-status" class="chip"></span>
+          </div>
+          <p class="muted">Saved on the server, so the password is typed only once.</p>
+          <div class="fields db-fields">
+            <div class="field"><label for="db-host">Host</label><input id="db-host" required autocomplete="off"></div>
+            <div class="field"><label for="db-port">Port</label><input id="db-port" inputmode="numeric" required autocomplete="off"></div>
+            <div class="field"><label for="db-database">Database</label><input id="db-database" required autocomplete="off"></div>
+            <div class="field"><label for="db-user">User</label><input id="db-user" required autocomplete="off"></div>
+          </div>
+          <div class="field">
+            <label for="db-password">Password</label>
+            <input id="db-password" type="password" autocomplete="new-password" aria-describedby="db-password-help">
+            <small id="db-password-help" class="help">Only when it is new or has changed.</small>
+          </div>
+          <div class="actions">
+            <button class="btn btn-blue" type="submit">Save and test</button>
+            <button id="db-test" class="btn" type="button">Test connection</button>
+          </div>
+          <p id="db-result" class="result" aria-live="polite"></p>
+        </form>
+
+        <form id="make-form" class="clay card" novalidate>
+          <div class="card-head"><h2>Make a question set</h2></div>
+          <p class="muted">Reads the database and writes 300 questions, each with its right answer.</p>
+          <fieldset class="choices">
+            <legend class="sr-only">Question set</legend>
+            <label class="choice">
+              <input type="radio" name="kind" value="other" checked>
+              <span><b>Non-DIVFEX questions</b><small>Other companies' Bursa announcements</small></span>
+            </label>
+            <label class="choice">
+              <input type="radio" name="kind" value="divfex">
+              <span><b>DIVFEX questions</b><small>DIVFEX figures and annual report facts</small></span>
+            </label>
+          </fieldset>
+          <div class="actions">
+            <button class="btn btn-cta" type="submit">Make questions</button>
+          </div>
+          <p id="make-result" class="result" aria-live="polite"></p>
+        </form>
+      </div>
+
+      <div class="clay card">
+        <div class="card-head"><h2>Question sets on this server</h2></div>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th scope="col">File</th><th scope="col">Set</th><th scope="col" class="num">Questions</th><th scope="col">Updated</th><th scope="col"><span class="sr-only">Action</span></th></tr></thead>
+            <tbody id="sets-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="panel-ask" class="panel" role="tabpanel" aria-labelledby="tab-ask" hidden>
+      <div class="grid ask">
+        <form id="bot-form" class="clay card" novalidate>
+          <div class="card-head">
+            <h2>Chatbot</h2>
+            <span id="bot-status" class="chip"></span>
+          </div>
+          <p class="muted">The API key is saved on the server for each port, so it is pasted only once.</p>
+          <div class="fields bot-fields">
+            <div class="field"><label for="bot-host">Host</label><input id="bot-host" required autocomplete="off"></div>
+            <div class="field"><label for="bot-port">Port</label><input id="bot-port" inputmode="numeric" required autocomplete="off"></div>
+          </div>
+          <div class="field">
+            <label for="bot-key">API key</label>
+            <input id="bot-key" type="password" autocomplete="off" aria-describedby="bot-key-help">
+            <small id="bot-key-help" class="help">Leave empty to use the key already saved for this port.</small>
+          </div>
+          <div class="field">
+            <label for="bot-agent">Agent</label>
+            <select id="bot-agent"></select>
+          </div>
+          <div class="actions">
+            <button id="bot-check" class="btn" type="button">Check key</button>
+            <button class="btn btn-blue" type="submit">Save key and agent</button>
+          </div>
+          <p id="bot-result" class="result" aria-live="polite"></p>
+        </form>
+
+        <div class="clay card">
+          <div class="card-head"><h2>Runs</h2></div>
+          <ul id="runs" class="runs"></ul>
+          <p id="runs-empty" class="muted">No runs yet.</p>
+        </div>
+      </div>
+
+      <div class="clay card">
+        <div class="card-head">
+          <h2>Questions to ask</h2>
+          <span id="q-count" class="muted"></span>
+        </div>
+        <div class="toolbar">
+          <div class="field"><label for="q-set">Question set</label><select id="q-set"></select></div>
+          <div class="field"><label for="q-cat">Category</label><select id="q-cat"></select></div>
+          <div class="field grow"><label for="q-search">Search</label><input id="q-search" type="search" placeholder="Company, figure, word..."></div>
+          <div class="field">
+            <label for="q-ids">Numbers</label>
+            <input id="q-ids" placeholder="e.g. 1-20, 45" aria-describedby="q-ids-error">
+            <small id="q-ids-error" class="help error-text" role="alert"></small>
+          </div>
+        </div>
+        <div class="table-wrap tall">
+          <table class="data">
+            <thead><tr>
+              <th scope="col" class="check"><input type="checkbox" id="q-all" aria-label="Select all shown questions"></th>
+              <th scope="col" class="num">#</th><th scope="col">Category</th><th scope="col">Question</th><th scope="col">Right answer</th>
+            </tr></thead>
+            <tbody id="q-body"></tbody>
+          </table>
+        </div>
+        <div class="action-bar">
+          <span id="q-selected" class="muted"></span>
+          <button id="continue-btn" class="btn" type="button">Continue last run</button>
+          <button id="ask-btn" class="btn btn-cta" type="button">Ask</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="panel-compare" class="panel" role="tabpanel" aria-labelledby="tab-compare" hidden>
+      <div class="clay card">
+        <div class="toolbar">
+          <div class="field grow"><label for="r-file">Results</label><select id="r-file"></select></div>
+          <button id="r-refresh" class="btn" type="button">Refresh</button>
+          <a id="r-report" class="btn btn-blue" target="_blank" rel="noopener">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4v-7h16v7h-2M7 14h10v7H7z"/></svg>
+            <span>Print report</span>
+          </a>
+          <a id="r-download" class="btn">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
+            <span>Download CSV</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="kpis">
+        <div class="clay kpi blue"><span>Automatic checker</span><b id="k-auto">-</b></div>
+        <div class="clay kpi mint"><span>After review</span><b id="k-final">-</b></div>
+        <div class="clay kpi peach"><span>Errors (no answer)</span><b id="k-errors">-</b></div>
+        <div class="clay kpi lilac"><span>Median time per answer</span><b id="k-time">-</b></div>
+      </div>
+
+      <div class="clay card">
+        <div class="card-head"><h2>By category</h2></div>
+        <div id="r-cats" class="cats"></div>
+      </div>
+
+      <div class="clay card">
+        <div class="card-head">
+          <h2>Answers</h2>
+          <span id="r-count" class="muted"></span>
+        </div>
+        <div class="toolbar">
+          <div class="field">
+            <label for="r-show">Show</label>
+            <select id="r-show">
+              <option value="all">All</option>
+              <option value="failed">Failed</option>
+              <option value="passed">Passed</option>
+              <option value="errors">Errors</option>
+              <option value="marked">Marked by hand</option>
+            </select>
+          </div>
+          <div class="field grow"><label for="r-search">Search</label><input id="r-search" type="search" placeholder="Question, right answer or reply..."></div>
+        </div>
+        <div id="bulk" class="bulk clay-soft" hidden>
+          <span id="bulk-count"></span>
+          <button class="btn btn-mint" type="button" data-mark="correct">Mark correct</button>
+          <button class="btn btn-peach" type="button" data-mark="wrong">Mark wrong</button>
+          <button class="btn" type="button" data-mark="">Clear mark</button>
+        </div>
+        <div class="table-wrap tall">
+          <table class="data compare">
+            <thead><tr>
+              <th scope="col" class="check"><input type="checkbox" id="r-all" aria-label="Select all shown answers"></th>
+              <th scope="col" class="num">#</th><th scope="col">Result</th><th scope="col">Category</th>
+              <th scope="col">Question</th><th scope="col">Right answer</th><th scope="col">Chatbot reply</th><th scope="col" class="num">Time (s)</th>
+            </tr></thead>
+            <tbody id="r-body"></tbody>
+          </table>
+        </div>
+        <p class="muted small">Click a row to see the full text. PASS* = marked correct by hand. FAIL* = marked wrong by hand.</p>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast clay" role="status" aria-live="polite"></div>
+</div>
+<script src="/app.js"></script>
+</body>
+</html>

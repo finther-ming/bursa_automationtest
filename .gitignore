@@ -20,5 +20,11 @@
 !test_tool.py
 !results_9853_other.csv
 !dune_comments.py
+!web_app.py
+!test_web.py
+!web/
+!web/index.html
+!web/app.css
+!web/app.js
 !.claude/
 !.claude/settings.json

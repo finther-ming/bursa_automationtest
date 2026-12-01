@@ -6,7 +6,11 @@ import pg8000.native
 
 
 def pgpass_path():
-    return Path(os.environ.get("PGPASSFILE") or Path(os.environ["APPDATA"]) / "postgresql" / "pgpass.conf")
+    if os.environ.get("PGPASSFILE"):
+        return Path(os.environ["PGPASSFILE"])
+    if os.environ.get("APPDATA"):
+        return Path(os.environ["APPDATA"]) / "postgresql" / "pgpass.conf"
+    return Path.home() / ".pgpass"
 
 
 def split_pgpass(line):
@@ -44,6 +48,7 @@ def save_login(host, port, database, user, password):
     old = path.read_text(encoding="utf-8-sig").splitlines() if path.exists() else []
     keep = [ln for ln in old if not ln.startswith(("HOST:5432:DBNAME:USER:", key))]
     path.write_text("\n".join(keep + [key + escape_pgpass(password)]) + "\n", encoding="utf-8")
+    os.chmod(path, 0o600)
     return path
 
 
