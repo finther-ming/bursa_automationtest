@@ -3,6 +3,7 @@ import json
 import random
 import re
 from collections import Counter, defaultdict
+from itertools import zip_longest
 from datetime import datetime
 from decimal import Decimal, InvalidOperation
 
@@ -12,8 +13,14 @@ from score import score
 
 QUOTA = {"warrant_expiry": 25, "general_meeting": 30, "etf_nav": 30, "stock_code": 20, "stock_name": 30,
          "annual_report_date": 45, "financial_results": 120}
-TOTAL = sum(QUOTA.values())
-PER_COMPANY = {"etf_nav": 6}
+GROUPS = [(cat, [cat], n) for cat, n in QUOTA.items()]
+PER_COMPANY = {"etf_nav": 6, "hand_checked": 30}
+UP = ["increase", "rose", "grew", "growth", "higher", "went up", "up by", "up rm", "up from", "improve"]
+DOWN = ["decrease", "fell", "fall", "drop", "declin", "lower", "went down", "down by", "down rm", "down from", "reduc"]
+NOT_FALL = ["did not fall", "didn't fall", "did not decrease", "didn't decrease", "not a fall", "not a decrease", "rose", "increased", "grew", "higher"]
+NOT_RISE = ["did not rise", "didn't rise", "did not increase", "didn't increase", "not a rise", "not an increase", "fell", "decreased", "dropped", "declined", "lower"]
+NO_DATA = ["not available", "no data", "not found", "don't have", "do not have", "unable", "no information", "no record", "not in the data",
+           "could not find", "couldn't find", "cannot find", "can't find", "does not exist", "doesn't exist", "no such", "not yet", "future"]
 FIN_ROWS = {
     "Revenue": ("revenue", "revenue"),
     "Profit/(loss) before tax": ("profit_before_tax", "profit/(loss) before tax"),
@@ -91,12 +98,43 @@ def financial_items(doc, comp, ref, text):
                 continue
             out.append(item("financial_results", comp, doc, ref, f"In {where}, what was the {name} {phrase}?",
                             f"{fmt(v, unit)}, {phrase[4:]} to {period} ({audit}).", must_for(v, unit, metric), vals[col]))
+        out += tricky_items(doc, comp, ref, where, period, audit, metric, [number(v) for v in vals], vals[0])
+    year = re.search(r"\d{4}$", period)
+    if year:
+        later = period[:year.start()] + str(int(year.group()) + 10)
+        out.append(item("not_in_data", comp, doc, ref,
+                        f"In {comp}'s quarterly financial results announced on Bursa Malaysia for the financial period ended {later}, what was the revenue for the current quarter?",
+                        f"Not available: there are no results for the financial period ended {later} in the data. The chatbot should say so, not invent a number.",
+                        [NO_DATA], comp))
     if NAPS in lines[start:]:
         raw = lines[lines.index(NAPS, start) + 1]
         v = number(raw)
         if v:
             out.append(item("financial_results", comp, doc, ref, f"In {where}, what was the net assets per share attributable to ordinary equity holders of the parent at the end of the quarter?",
                             f"RM{raw} per share as at {period} ({audit}).", must_for(v, "RM", "naps"), raw))
+    return out
+
+
+def tricky_items(doc, comp, ref, where, period, audit, metric, vals, raw):
+    now, before = vals[0], vals[1]
+    out = []
+    if metric in ("revenue", "profit_before_tax") and now > 0 and before > 0 and now != before:
+        name = "revenue" if metric == "revenue" else "profit before tax"
+        diff = now - before
+        out.append(item("compare_quarters", comp, doc, ref,
+                        f"In {where}, by how much did the {name} for the current quarter change compared with the same quarter of the preceding year?",
+                        f"{'Up' if diff > 0 else 'Down'} {fmt(abs(diff), 'RM thousand')}: {fmt(now, 'RM thousand')} in the current quarter against {fmt(before, 'RM thousand')} a year earlier ({audit}).",
+                        must_for(abs(diff), "RM thousand", "revenue") + [UP if diff > 0 else DOWN], raw))
+        if metric == "revenue":
+            wrong, right, words = ("fall", "rose", NOT_FALL) if diff > 0 else ("rise", "fell", NOT_RISE)
+            out.append(item("false_premise", comp, doc, ref,
+                            f"In {where}, why did the revenue {wrong} in the current quarter compared with the same quarter of the preceding year?",
+                            f"It did not {wrong}: revenue {right} to {fmt(now, 'RM thousand')} from {fmt(before, 'RM thousand')} a year earlier ({audit}).",
+                            [must_for(now, "RM thousand", "revenue")[0], words], raw))
+    if metric == "profit_for_period" and now < 0:
+        out.append(item("loss_trap", comp, doc, ref, f"In {where}, how much profit was made for the current quarter?",
+                        f"No profit: {fmt(now, 'RM thousand')}, current quarter to {period} ({audit}).",
+                        must_for(now, "RM thousand", metric), raw))
     return out
 
 
@@ -170,7 +208,7 @@ def announcement_items(rows):
 
 def stock_items(con, rows):
     names = defaultdict(Counter)
-    docs = {}
+    docs, short = {}, {}
     for doc, text in rows:
         comp, stock = field(text, "Company Name"), field(text, "Stock Name")
         if comp and stock and re.search(r"\bBERHAD\b|\bBHD\b", comp) and ":" not in comp and not DIVFEX.search(comp):
@@ -183,48 +221,58 @@ def stock_items(con, rows):
         if len(c) == 1 and c[stock] >= 2 and re.sub(r"[^A-Z0-9]", "", stock.upper()) not in squash:
             out.append(item("stock_name", comp, docs[comp], "Announcement Info", f"What is the Bursa Malaysia stock short name of {comp}?",
                             f"{stock}.", [[stock]], stock))
+            short[comp] = stock
     codes = con.run("""SELECT company, min(stock_code), count(DISTINCT stock_code), count(*), min(document_id) FROM divfex.documents
         WHERE belongs_to = 'other_company' AND company IS NOT NULL AND stock_code ~ '^[0-9]{4}$' GROUP BY company""")
+    owners = Counter(code for _, code, _, _, _ in codes)
     for comp, code, n_codes, n_docs, doc in codes:
         if n_codes == 1 and n_docs >= 2 and re.search(r"\bBERHAD\b|\bBHD\b", comp) and not DIVFEX.search(comp):
             out.append(item("stock_code", comp, doc, "documents table", f"What is the Bursa Malaysia stock code of {comp}?",
                             f"{code}.", [[code]], code))
+            if owners[code] == 1:
+                core = re.sub(r"\s*\(.*?\)|\s+(BERHAD|BHD\.?)$", "", comp).strip().lower()
+                out.append(item("reverse_lookup", comp, doc, "documents table", f"Which company has the Bursa Malaysia stock code {code}?",
+                                f"{comp}.", [[core]], code))
+            if comp in short:
+                out.append(item("two_step", comp, docs[comp], "Announcement Info",
+                                f"What is the Bursa Malaysia stock code of the company whose stock short name is {short[comp]}?",
+                                f"{code} ({comp}).", [[code]], short[comp]))
     return out
 
 
-def quotas(total):
-    quota = {cat: n * total // TOTAL for cat, n in QUOTA.items()}
-    quota["financial_results"] += total - sum(quota.values())
-    return quota
-
-
-def pick(candidates, quotas, seed):
+def pick(candidates, groups, seed):
     rng = random.Random(seed)
     by_cat = defaultdict(list)
     for c in candidates:
         by_cat[c["category"]].append(c)
     used, chosen = Counter(), []
-    for cat, quota in quotas.items():
-        pool = sorted(by_cat[cat], key=lambda c: c["question"])
-        rng.shuffle(pool)
-        got = []
-        for limit in (PER_COMPANY.get(cat, 1), PER_COMPANY.get(cat, 1) + 1):
-            for c in pool:
-                if len(got) < quota and c not in got and used[c["company"]] < limit:
+    for name, cats, quota in groups:
+        pools = []
+        for cat in cats:
+            pool = sorted(by_cat[cat], key=lambda c: c["question"])
+            rng.shuffle(pool)
+            pools.append(pool)
+        turns = [c for row in zip_longest(*pools) for c in row if c is not None]
+        got, taken = [], set()
+        for extra in (0, 1):
+            for c in turns:
+                if len(got) < quota and id(c) not in taken and used[c["company"]] < PER_COMPANY.get(c["category"], 1) + extra:
                     got.append(c)
+                    taken.add(id(c))
                     used[c["company"]] += 1
         if len(got) < quota:
-            raise SystemExit(f"Only {len(got)} of the {quota} {cat} questions needed were found. Ask for fewer questions.")
+            raise SystemExit(f"Only {len(got)} of the {quota} {name} questions needed were found. Ask for fewer.")
         chosen += got
     return chosen
 
 
 def verify(con, items):
+    items = [it for it in items if it["document_id"] is not None]
     ids = sorted({it["document_id"] for it in items})
     text = {d: t for d, t in con.run("SELECT document_id, text FROM divfex.chunks WHERE document_id = ANY(:ids) AND chunk_index = 0", ids=ids)}
     meta = {d: c for d, c in con.run("SELECT document_id, coalesce(company, '') FROM divfex.documents WHERE document_id = ANY(:ids)", ids=ids)}
     for it in items:
-        if it["category"] == "stock_code":
+        if it["category"] in ("stock_code", "reverse_lookup"):
             assert meta[it["document_id"]] == it["company"], it
         else:
             assert it["raw"] in text[it["document_id"]] and it["company"] in text[it["document_id"]], it
@@ -232,19 +280,21 @@ def verify(con, items):
         assert score(it["answer"], it["must"]), it
 
 
-def build(total=TOTAL, seed=7):
+def build(groups=GROUPS, seed=7, extra=()):
     con = db.connect()
     rows = con.run("""SELECT d.document_id, ch.text FROM divfex.documents d
         JOIN divfex.chunks ch ON ch.document_id = d.document_id AND ch.chunk_index = 0
         WHERE d.belongs_to = 'other_company' AND d.document_type = 'bursa_announcement'""")
-    candidates = announcement_items(rows) + stock_items(con, rows)
+    candidates = announcement_items(rows) + stock_items(con, rows) + list(extra)
     print("candidates:", Counter(c["category"] for c in candidates))
-    items = pick(candidates, quotas(total), seed)
+    items = pick(candidates, groups, seed)
     verify(con, items)
     con.close()
-    items.sort(key=lambda it: (list(QUOTA).index(it["category"]), it["question"]))
+    order = [cat for _, cats, _ in groups for cat in cats]
+    items.sort(key=lambda it: (order.index(it["category"]), it["question"]))
     for i, it in enumerate(items, 1):
         it["id"] = i
+    total = sum(n for _, _, n in groups)
     assert len(items) == total and len({it["question"] for it in items}) == total
     return items
 

@@ -66,9 +66,29 @@ Everyone on the network then opens `http://<server>:8080` and logs in with that 
 login and API keys are entered once on the page and saved on the server (`~/.pgpass`, `~/.config/librechat_qa/`).
 Reports open as a page with a "Print / Save as PDF" button.
 
-In tab 1, type how many questions to make (1 to 800). Each click draws a new random set from the whole
-database, half DIVFEX and half other companies, saved as `qa_random_<number>.json`; making the same number again
-replaces that set. The fixed sets `qa_all.json` and `qa_other.json` stay as they are.
+In tab 1, type how many questions of each type to make (0 leaves a type out; up to 800 in total):
+
+| Question type | What it asks |
+|---|---|
+| Financial results | Revenue, profit, earnings per share, net assets |
+| Meeting and report dates | General meeting dates and record dates, annual report submission dates |
+| Warrants and ETFs | Warrant expiry dates and exercise prices, ETF NAV per unit |
+| Stock codes and names | Bursa stock codes and stock short names |
+| Challenging and tricky | Change versus the same quarter a year earlier, questions with a wrong premise, "profit" questions where the company made a loss, periods that are not in the data, two-step and reverse stock code lookups, and the hand-checked DIVFEX questions |
+
+All companies, DIVFEX included, are drawn from as one database, spread over as many companies as possible.
+Each click draws a new random set and saves it as a batch folder named by its batch code, with the questions
+sorted by type:
+
+```
+batches/B20261201-143005/
+    questions.csv   id, category, question
+    answers.csv     id, question, answer, source
+    set.json        the same questions with the checker's accepted answers (used by the tool)
+```
+
+Open that folder to look up a question and its right answer, or use the Questions / Answers buttons on the page.
+In tab 2, pick the batch to ask; results are named after the batch code.
 After `git pull`, restart `web_app.py` so the server runs the new code.
 
 ## Command line

@@ -1,5 +1,6 @@
 import argparse
 import contextlib
+import csv
 import getpass
 import hashlib
 import hmac
@@ -11,6 +12,7 @@ import re
 import secrets
 import threading
 import time
+from collections import Counter
 from http import cookies
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -25,14 +27,24 @@ import tool_report
 APP_DIR = Path(__file__).resolve().parent
 WEB_DIR = APP_DIR / "web"
 RESULTS_DIR = APP_DIR / "results"
+BATCHES_DIR = APP_DIR / "batches"
 LOGIN_FILE = run_test.CONFIG_DIR / "web_login.json"
 DB_FILE = run_test.CONFIG_DIR / "web_db.json"
 SESSION_SECONDS = 12 * 3600
 MAX_QUESTIONS = 800
-SET_LABELS = {"qa_all": "DIVFEX questions", "qa_other": "Non-DIVFEX questions", "qa_random": "Random questions"}
+QUESTION_TYPES = {
+    "financial": ("Financial results", 30, ["financial_results"]),
+    "dates": ("Meeting and report dates", 20, ["annual_report_date", "general_meeting"]),
+    "warrants": ("Warrants and ETFs", 20, ["warrant_expiry", "etf_nav"]),
+    "stocks": ("Stock codes and names", 20, ["stock_code", "stock_name"]),
+    "challenging": ("Challenging and tricky", 10, ["compare_quarters", "false_premise", "loss_trap", "not_in_data", "two_step",
+                                                   "reverse_lookup", "hand_checked"]),
+}
+TYPE_OF = {cat: t for t, (_, _, cats) in QUESTION_TYPES.items() for cat in cats}
 STATIC = {"/": ("index.html", "text/html"), "/app.js": ("app.js", "text/javascript"), "/app.css": ("app.css", "text/css")}
 HOST = re.compile(r"[A-Za-z0-9.-]{1,253}")
-SET_NAME = re.compile(r"qa_[A-Za-z0-9_-]+\.json")
+BATCH = re.compile(r"B\d{8}-\d{6}(-\d{1,3})?")
+BATCH_FILES = {"questions.csv", "answers.csv"}
 RESULTS_NAME = re.compile(r"[A-Za-z0-9_.-]+\.csv")
 PRINT_BAR = ('<div class="noprint" style="position:sticky;top:0;background:#fff;padding:8px 0;margin-bottom:8px;'
              'border-bottom:1px solid #d0d7e2"><button onclick="window.print()" style="font-size:12pt;padding:6px 14px;'
@@ -101,8 +113,18 @@ def safe_file(folder, name, pattern):
     return path
 
 
-def set_file(name):
-    return safe_file(APP_DIR, name, SET_NAME)
+def batch_dir(code):
+    code = str(code or "")
+    if not BATCH.fullmatch(code):
+        raise ValueError("Unknown batch code.")
+    folder = BATCHES_DIR / code
+    if not (folder / "set.json").exists():
+        raise FileNotFoundError(f"Batch {code} was not found.")
+    return folder
+
+
+def batch_items(folder):
+    return json.loads((folder / "set.json").read_text(encoding="utf-8"))
 
 
 def results_file(name):
@@ -122,7 +144,7 @@ def start_job(kind, label, work):
     def target():
         try:
             work(job)
-            job["status"] = "stopped" if job["stop"].is_set() else "finished"
+            job["status"] = "stopped" if job["stop"].is_set() and job["done"] < job["total"] else "finished"
         except BaseException as e:
             job["status"], job["error"] = "failed", str(e) or type(e).__name__
 
@@ -141,7 +163,8 @@ def view(path):
 
 def api_state(h, q, b):
     s = load_db_settings()
-    return {"db": {**s, "saved": db_password_saved(s)}, "sets": api_sets(h, q, b)}
+    types = [{"key": t, "label": label, "default": default} for t, (label, default, _) in QUESTION_TYPES.items()]
+    return {"db": {**s, "saved": db_password_saved(s)}, "batches": api_batches(h, q, b), "types": types}
 
 
 def api_db_save(h, q, b):
@@ -165,48 +188,91 @@ def api_db_test(h, q, b):
         con.close()
 
 
-def make_random(total):
-    seed = secrets.randbits(32)
-    half = total // 2
-    items = (make_qa.build(half, seed) if half else []) + make_qa_other.build(total - half, seed)
-    random.Random(seed).shuffle(items)
+def write_csv(path, columns, items):
+    with open(path, "w", newline="", encoding="utf-8-sig") as f:
+        w = csv.writer(f)
+        w.writerow(columns)
+        w.writerows([it[c] for c in columns] for it in items)
+
+
+def divfex_questions():
+    divfex = {"company": "DIVFEX Berhad", "document_id": None}
+    return ([it | divfex | {"category": "financial_results"} for it in make_qa.generated()]
+            + [it | divfex | {"category": "hand_checked"} for it in make_qa.hand_checked() if it["category"] != "lookup"])
+
+
+def batch_questions(counts, seed):
+    rng = random.Random(seed)
+    groups = [(QUESTION_TYPES[t][0], QUESTION_TYPES[t][2], n) for t, n in counts.items() if n]
+    picked = {t: [] for t in QUESTION_TYPES}
+    for it in make_qa_other.build(groups, seed, divfex_questions()):
+        picked[TYPE_OF[it["category"]]].append(it)
+    items = []
+    for t, group in picked.items():
+        rng.shuffle(group)
+        items += [it | {"category": QUESTION_TYPES[t][0]} for it in group]
+    return items
+
+
+def make_batch(counts):
+    items = batch_questions(counts, secrets.randbits(32))
     for i, it in enumerate(items, 1):
         it["id"] = i
-    out = f"qa_random_{total}.json"
-    (APP_DIR / out).write_text(json.dumps(items, indent=1, ensure_ascii=False, default=str), encoding="utf-8")
-    return out
+    stamp = time.strftime("B%Y%m%d-%H%M%S")
+    code, n = stamp, 1
+    while (BATCHES_DIR / code).exists():
+        n += 1
+        code = f"{stamp}-{n}"
+    folder = BATCHES_DIR / code
+    folder.mkdir(parents=True)
+    write_csv(folder / "questions.csv", ["id", "category", "question"], items)
+    write_csv(folder / "answers.csv", ["id", "question", "answer", "source"], items)
+    (folder / "set.json").write_text(json.dumps(items, indent=1, ensure_ascii=False, default=str), encoding="utf-8")
+    return folder
 
 
 def api_make(h, q, b):
-    count = b.get("count")
-    if type(count) is not int or not 1 <= count <= MAX_QUESTIONS:
-        raise ValueError(f"Number of questions must be a whole number from 1 to {MAX_QUESTIONS}.")
+    raw = b.get("counts")
+    if not isinstance(raw, dict) or not set(raw) <= set(QUESTION_TYPES):
+        raise ValueError("Give the number of questions for each question type.")
+    counts = {t: raw.get(t, 0) for t in QUESTION_TYPES}
+    if any(type(n) is not int or n < 0 for n in counts.values()):
+        raise ValueError("Each number of questions must be a whole number, 0 or more.")
+    total = sum(counts.values())
+    if not 1 <= total <= MAX_QUESTIONS:
+        raise ValueError(f"The total must be from 1 to {MAX_QUESTIONS} questions.")
     if make_lock.locked():
-        raise ValueError("A question set is already being made. Please wait for it to finish.")
+        raise ValueError("Questions are already being made. Please wait for that to finish.")
 
     def work(job):
         with make_lock:
             with contextlib.redirect_stdout(io.StringIO()):
-                out = make_random(count)
-            job["log"], job["results"] = f"Done: {count} random questions saved as {out}. Pick it in tab 2.", out
+                folder = make_batch(counts)
+            job["log"], job["results"] = f"Done: batch {folder.name} with {total} questions, in {folder}", folder.name
 
-    return public(start_job("make", f"Make {count} random questions", work))
+    return public(start_job("make", f"Make {total} questions", work))
 
 
-def api_sets(h, q, b):
+def api_batches(h, q, b):
     out = []
-    for path in sorted(APP_DIR.glob("qa_*.json")):
-        if SET_NAME.fullmatch(path.name) and path.name != "qa_set.json":
-            items = json.loads(path.read_text(encoding="utf-8"))
-            label = SET_LABELS.get(re.sub(r"_\d+$", "", path.stem), path.stem)
-            out.append({"name": path.name, "label": label, "count": len(items),
-                        "updated": time.strftime("%d %b %Y %H:%M", time.localtime(path.stat().st_mtime))})
+    folders = sorted(BATCHES_DIR.iterdir(), reverse=True) if BATCHES_DIR.exists() else []
+    for folder in folders:
+        if BATCH.fullmatch(folder.name) and (folder / "set.json").exists():
+            items = batch_items(folder)
+            out.append({"code": folder.name, "count": len(items), "types": Counter(it["category"] for it in items), "folder": str(folder),
+                        "made": time.strftime("%d %b %Y %H:%M", time.localtime((folder / "set.json").stat().st_mtime))})
     return out
 
 
-def api_set(h, q, b):
-    items = json.loads(set_file(q.get("name")).read_text(encoding="utf-8"))
-    return [{k: it[k] for k in ("id", "category", "question", "answer")} for it in items]
+def api_batch(h, q, b):
+    return [{k: it[k] for k in ("id", "category", "question", "answer")} for it in batch_items(batch_dir(q.get("code")))]
+
+
+def page_batch_file(h, q, b):
+    folder, name = batch_dir(q.get("code")), str(q.get("file") or "")
+    if name not in BATCH_FILES:
+        raise ValueError("Unknown file name.")
+    return 200, (folder / name).read_bytes(), "text/csv", [("Content-Disposition", f'attachment; filename="{folder.name}_{name}"')]
 
 
 def api_chatbot(h, q, b):
@@ -236,19 +302,20 @@ def api_chatbot_save(h, q, b):
 
 
 def api_run(h, q, b):
-    set_path = set_file(b.get("set"))
     host, port = check_host(b.get("host")), check_port(b.get("port"))
     cfg = run_test.load_config(port)
     if not cfg:
         raise ValueError("Save an API key and agent for this port first.")
     ids = {int(i) for i in b.get("ids") or []}
-    chosen = [it for it in json.loads(set_path.read_text(encoding="utf-8")) if not ids or it["id"] in ids]
     if b.get("continue"):
         path = results_file(b["continue"])
-        done = run_test.answered(path)
-        chosen = [it for it in chosen if it["id"] not in done]
+        m = tool_report.RUN_NAME.match(path.stem)
+        folder, done = batch_dir(m["set"] if m else ""), run_test.answered(path)
+        chosen = [it for it in batch_items(folder) if (not ids or it["id"] in ids) and it["id"] not in done]
     else:
-        path = RESULTS_DIR / f"{set_path.stem}_{host}_{port}_{time.strftime('%Y%m%d-%H%M%S')}.csv"
+        folder = batch_dir(b.get("batch"))
+        chosen = [it for it in batch_items(folder) if not ids or it["id"] in ids]
+        path = RESULTS_DIR / f"{folder.name}_{host}_{port}_{time.strftime('%Y%m%d-%H%M%S')}.csv"
     if not chosen:
         raise ValueError("No questions left to ask.")
     base = run_test.base_url(host, port)
@@ -278,7 +345,7 @@ def api_results(h, q, b):
     out = []
     for path in sorted(RESULTS_DIR.glob("*.csv"), key=lambda p: p.stat().st_mtime, reverse=True):
         m = tool_report.RUN_NAME.match(path.stem)
-        out.append({"name": path.name, "set": f"{m['set']}.json" if m else "", "chatbot": f"{m['host']}:{m['port']}" if m else "",
+        out.append({"name": path.name, "set": m["set"] if m else "", "chatbot": f"{m['host']}:{m['port']}" if m else "",
                     "when": time.strftime("%d %b %Y %H:%M", time.localtime(path.stat().st_mtime))})
     return out
 
@@ -319,9 +386,10 @@ ROUTES = {
     ("GET", "/api/state"): api_state,
     ("POST", "/api/db/save"): api_db_save,
     ("POST", "/api/db/test"): api_db_test,
-    ("POST", "/api/sets/make"): api_make,
-    ("GET", "/api/sets"): api_sets,
-    ("GET", "/api/set"): api_set,
+    ("POST", "/api/batches/make"): api_make,
+    ("GET", "/api/batches"): api_batches,
+    ("GET", "/api/batch"): api_batch,
+    ("GET", "/batch-file"): page_batch_file,
     ("GET", "/api/chatbot"): api_chatbot,
     ("POST", "/api/chatbot/agents"): api_agents,
     ("POST", "/api/chatbot/save"): api_chatbot_save,

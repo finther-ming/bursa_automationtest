@@ -94,8 +94,12 @@ def generated():
     return out
 
 
+def hand_checked():
+    return [{k: v for k, v in h.items() if k != "id"} for h in json.load(open("qa_set.json", encoding="utf-8"))]
+
+
 def build(total=TOTAL, seed=42):
-    hand = json.load(open("qa_set.json", encoding="utf-8"))
+    hand = hand_checked()
     gen = generated()
     if total > len(hand) + len(gen):
         raise SystemExit(f"The database has {len(hand) + len(gen)} DIVFEX questions. Ask for that many or fewer.")
@@ -103,7 +107,7 @@ def build(total=TOTAL, seed=42):
     hand = [hand[i] for i in sorted(random.Random(seed).sample(range(len(hand)), keep))]
     picked = random.Random(seed).sample(gen, total - len(hand))
     picked.sort(key=lambda x: x["question"])
-    items = [{k: v for k, v in h.items() if k != "id"} for h in hand] + picked
+    items = hand + picked
     for i, it in enumerate(items, 1):
         it["id"] = i
 

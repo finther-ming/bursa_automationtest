@@ -2,6 +2,7 @@ const $ = (selector) => document.querySelector(selector);
 
 const state = {
   items: [],
+  batches: [],
   shown: [],
   picked: new Set(),
   view: null,
@@ -10,6 +11,7 @@ const state = {
   jobs: new Map(),
   mine: new Set(JSON.parse(localStorage.getItem("qa.mine") || "[]")),
   lastRun: localStorage.getItem("qa.lastRun") || "",
+  watch: null,
   poll: null,
 };
 
@@ -36,7 +38,7 @@ async function api(path, body) {
   const data = await response.json().catch(() => ({}));
   if (response.status === 401 && path !== "/api/login") {
     showLogin();
-    throw new Error(data.error || "Please log in.");
+    throw Object.assign(new Error(data.error || "Please log in."), { loggedOut: true });
   }
   if (!response.ok) throw new Error(data.error || `Request failed (${response.status})`);
   return data;
@@ -89,6 +91,7 @@ function showLogin() {
 }
 
 function showTab(name, focus = false) {
+  if ($(`#tab-${name}`).disabled) return;
   document.querySelectorAll(".tab").forEach((tab) => {
     const on = tab.dataset.panel === name;
     tab.setAttribute("aria-selected", String(on));
@@ -106,7 +109,8 @@ async function start() {
     $("#login-view").hidden = true;
     $("#app-view").hidden = false;
     fillDb(s.db);
-    fillSets(s.sets);
+    fillTypes(s.types);
+    fillBatches(s.batches);
     $("#bot-host").value = localStorage.getItem("qa.host") || "192.168.100.130";
     $("#bot-port").value = localStorage.getItem("qa.port") || "9853";
     loadBot();
@@ -116,6 +120,7 @@ async function start() {
     state.poll = setInterval(pollJobs, 2000);
   } catch (e) {
     showLogin();
+    if (!e.loggedOut) say("#login-error", `The page could not load (${e.message}). If web_app.py was updated, restart it and reload this page.`, "error");
   }
 }
 
@@ -137,32 +142,68 @@ function dbBody() {
   };
 }
 
-function fillSets(sets) {
-  const body = $("#sets-body");
-  body.replaceChildren();
-  if (!sets.length) body.append(el("tr", {}, el("td", { class: "empty", colspan: 5, text: "No question sets yet. Make one above." })));
-  for (const s of sets) {
-    body.append(el("tr", {},
-      el("td", { text: s.name }),
-      el("td", { text: s.label }),
-      el("td", { class: "num", text: s.count }),
-      el("td", { text: s.updated }),
-      el("td", { class: "num" }, el("button", {
-        class: "btn small", type: "button", text: "Use in tab 2",
-        onclick: () => { $("#q-set").value = s.name; loadSet(s.name); showTab("ask"); },
-      }))));
-  }
-  const select = $("#q-set");
-  const keep = select.value || localStorage.getItem("qa.set");
-  select.replaceChildren(...sets.map((s) => el("option", { value: s.name, text: `${s.label} (${s.count})` })));
-  if (sets.some((s) => s.name === keep)) select.value = keep;
-  if (select.value && !state.items.length) loadSet(select.value);
+function fillTypes(types) {
+  const saved = JSON.parse(localStorage.getItem("qa.counts") || "{}");
+  $("#make-types").replaceChildren(...types.map((t) => el("div", { class: "type-row" },
+    el("label", { for: `make-${t.key}`, text: t.label }),
+    el("input", { id: `make-${t.key}`, type: "number", min: 0, max: 800, step: 1, inputmode: "numeric",
+      value: saved[t.key] ?? t.default, "data-type": t.key, "aria-describedby": "make-total" }))));
+  updateTotal();
 }
 
-async function loadSet(name) {
-  if (!name) return;
-  localStorage.setItem("qa.set", name);
-  state.items = await api(`/api/set?name=${encodeURIComponent(name)}`);
+function typeCounts() {
+  return Object.fromEntries([...document.querySelectorAll("#make-types input")].map((input) => [input.dataset.type, Number(input.value || 0)]));
+}
+
+function updateTotal() {
+  const total = Object.values(typeCounts()).reduce((a, b) => a + b, 0);
+  $("#make-total").textContent = Number.isInteger(total) ? total : "?";
+}
+
+function batchFile(code, file, text) {
+  return el("a", { class: "btn small", href: `/batch-file?code=${encodeURIComponent(code)}&file=${file}`, text });
+}
+
+function fillBatches(batches, pick) {
+  state.batches = batches;
+  const body = $("#batches-body");
+  body.replaceChildren();
+  if (!batches.length) body.append(el("tr", {}, el("td", { class: "empty", colspan: 6, text: "No batches yet. Make questions above." })));
+  for (const b of batches) {
+    body.append(el("tr", {},
+      el("td", {}, el("b", { text: b.code })),
+      el("td", { class: "num", text: b.count }),
+      el("td", { class: "types" }, ...Object.entries(b.types).map(([label, n]) => el("div", { text: `${n}  ${label}` }))),
+      el("td", { text: b.made }),
+      el("td", { class: "path", text: b.folder }),
+      el("td", {}, el("div", { class: "row-actions" },
+        batchFile(b.code, "questions.csv", "Questions"),
+        batchFile(b.code, "answers.csv", "Answers"),
+        el("button", { class: "btn small", type: "button", text: "Use in tab 2", onclick: () => { loadBatch(b.code); showTab("ask"); } })))));
+  }
+  const select = $("#q-batch");
+  const keep = pick || select.value || localStorage.getItem("qa.batch");
+  select.replaceChildren(...batches.map((b) => el("option", { value: b.code, text: `${b.code}  |  ${b.count} questions  |  ${b.made}` })));
+  if (batches.some((b) => b.code === keep)) select.value = keep;
+  showBatchFiles();
+  if (select.value && (pick || !state.items.length)) loadBatch(select.value);
+}
+
+function showBatchFiles() {
+  const b = state.batches.find((x) => x.code === $("#q-batch").value);
+  $("#q-batch-files").replaceChildren(...(b ? [
+    el("span", { class: "muted small" }, "Folder: ", el("code", { class: "path", text: b.folder })),
+    batchFile(b.code, "questions.csv", "Questions file"),
+    batchFile(b.code, "answers.csv", "Answers file"),
+  ] : [el("span", { class: "muted small", text: "No batch yet. Make questions in tab 1 first." })]));
+}
+
+async function loadBatch(code) {
+  if (!code) return;
+  $("#q-batch").value = code;
+  localStorage.setItem("qa.batch", code);
+  showBatchFiles();
+  state.items = await api(`/api/batch?code=${encodeURIComponent(code)}`);
   state.picked.clear();
   const cats = [...new Set(state.items.map((it) => it.category))].sort();
   $("#q-cat").replaceChildren(el("option", { value: "", text: "All categories" }), ...cats.map((c) => el("option", { value: c, text: c })));
@@ -262,10 +303,12 @@ async function startRun(continueRun) {
   const ids = chosenIds();
   const what = continueRun ? `the unanswered questions of ${state.lastRun}` : `${ids.length} question(s)`;
   if (!window.confirm(`Ask ${what} to ${host}:${port}?`)) return;
-  const job = await api("/api/run", { set: $("#q-set").value, host, port, ids, continue: continueRun ? state.lastRun : undefined });
+  const job = await api("/api/run", { batch: $("#q-batch").value, host, port, ids, continue: continueRun ? state.lastRun : undefined });
   state.mine.add(job.id);
+  state.watch = job.id;
   remember();
-  toast(`Started: ${job.label}`, "ok");
+  renderProgress(job, true);
+  $("#progress").scrollIntoView({ behavior: "smooth", block: "start" });
   pollJobs();
 }
 
@@ -287,6 +330,51 @@ async function pollJobs() {
     state.jobs.set(job.id, job);
   }
   renderRuns(jobs);
+  const mine = jobs.filter((j) => j.kind === "run" && state.mine.has(j.id));
+  const running = mine.find((j) => j.status === "running");
+  renderProgress(running || mine.find((j) => j.id === state.watch), Boolean(running));
+}
+
+function lockCompare(locked) {
+  const tab = $("#tab-compare");
+  tab.disabled = locked;
+  tab.title = locked ? "Opens when the chatbot has answered all the questions" : "";
+  if (locked && !$("#panel-compare").hidden) showTab("ask");
+}
+
+function renderProgress(job, locked) {
+  lockCompare(locked);
+  const box = $("#progress");
+  box.hidden = !job;
+  if (!job) return;
+  state.watch = job.id;
+  const running = job.status === "running";
+  const pct = job.total ? Math.round((100 * job.done) / job.total) : 0;
+  const kind = { running: "info", finished: "ok", stopped: "warn", failed: "bad" }[job.status];
+  const title = { running: "Asking the chatbot...", finished: "All questions done", stopped: "Stopped", failed: "The run failed" }[job.status];
+  box.replaceChildren(...[
+    el("div", { class: "card-head" }, el("h2", { text: title }), el("span", { class: `chip ${kind}`, text: job.label })),
+    el("p", { class: "progress-count" },
+      el("b", { text: `${job.done} / ${job.total || "?"}` }), ` questions done (${pct}%), ${job.passed} passed`),
+    el("div", {
+      class: "bar big", role: "progressbar", "aria-valuemin": 0, "aria-valuemax": job.total || 1, "aria-valuenow": job.done,
+      "aria-label": "Questions done",
+    }, el("span", { style: `width:${pct}%` })),
+    job.error ? el("p", { class: "error-text", text: job.error }) : null,
+    el("div", { class: "actions" },
+      running ? el("button", {
+        class: "btn", type: "button", text: "Stop",
+        onclick: (e) => busy(e.currentTarget, () => api("/api/jobs/stop", { id: job.id })),
+      }) : null,
+      !running && job.results ? el("button", {
+        class: "btn btn-cta", type: "button", text: "See the answers in tab 3",
+        onclick: () => { localStorage.setItem("qa.results", job.results); showTab("compare"); },
+      }) : null,
+      !running ? el("button", {
+        class: "btn btn-ghost", type: "button", text: "Close",
+        onclick: () => { state.watch = null; box.hidden = true; },
+      }) : null),
+  ].filter(Boolean));
 }
 
 function finished(job) {
@@ -297,8 +385,7 @@ function finished(job) {
   }
   if (job.kind === "make") {
     say("#make-result", job.log || "Done.", "ok");
-    api("/api/sets").then(fillSets);
-    state.items = [];
+    api("/api/batches").then((batches) => fillBatches(batches, job.results));
   } else {
     toast(`Finished: ${job.passed}/${job.done} passed. Open it in tab 3.`, "ok");
   }
@@ -507,12 +594,17 @@ function wire() {
   $("#make-form").addEventListener("submit", (e) => {
     e.preventDefault();
     busy(e.submitter, async () => {
-      const count = Number($("#make-count").value);
-      if (!Number.isInteger(count) || count < 1 || count > 800) {
-        $("#make-count").focus();
-        throw new Error("Type a whole number from 1 to 800.");
+      const counts = typeCounts();
+      const bad = [...document.querySelectorAll("#make-types input")].find((input) => !Number.isInteger(Number(input.value || 0))
+        || Number(input.value || 0) < 0 || Number(input.value || 0) > Number(input.max));
+      if (bad) {
+        bad.focus();
+        throw new Error(`Type a whole number from 0 to 800 for ${bad.labels[0].textContent}.`);
       }
-      const job = await api("/api/sets/make", { count });
+      const total = Object.values(counts).reduce((a, b) => a + b, 0);
+      if (total < 1 || total > 800) throw new Error(`The total must be from 1 to 800 questions (now ${total}).`);
+      localStorage.setItem("qa.counts", JSON.stringify(counts));
+      const job = await api("/api/batches/make", { counts });
       state.mine.add(job.id);
       remember();
       say("#make-result", "Making the questions - this takes about a minute...", "info");
@@ -520,6 +612,7 @@ function wire() {
     }, (err) => say("#make-result", err.message, "error"));
   });
 
+  $("#make-types").addEventListener("input", updateTotal);
   $("#bot-port").addEventListener("change", loadBot);
   $("#bot-host").addEventListener("change", loadBot);
   $("#bot-check").addEventListener("click", (e) => busy(e.currentTarget, async () => {
@@ -538,7 +631,7 @@ function wire() {
     }, (err) => say("#bot-result", err.message, "error"));
   });
 
-  $("#q-set").addEventListener("change", () => loadSet($("#q-set").value));
+  $("#q-batch").addEventListener("change", () => loadBatch($("#q-batch").value));
   for (const id of ["#q-cat", "#q-search", "#q-ids"]) $(id).addEventListener("input", filterQuestions);
   $("#q-all").addEventListener("change", () => {
     for (const it of state.shown) {

@@ -64,7 +64,6 @@
             <h2>Database connection</h2>
             <span id="db-status" class="chip"></span>
           </div>
-          <p class="muted">Saved on the server, so the password is typed only once.</p>
           <div class="fields db-fields">
             <div class="field"><label for="db-host">Host</label><input id="db-host" required autocomplete="off"></div>
             <div class="field"><label for="db-port">Port</label><input id="db-port" inputmode="numeric" required autocomplete="off"></div>
@@ -73,8 +72,7 @@
           </div>
           <div class="field">
             <label for="db-password">Password</label>
-            <input id="db-password" type="password" autocomplete="new-password" aria-describedby="db-password-help">
-            <small id="db-password-help" class="help">Only when it is new or has changed.</small>
+            <input id="db-password" type="password" autocomplete="new-password">
           </div>
           <div class="actions">
             <button class="btn btn-blue" type="submit">Save and test</button>
@@ -85,14 +83,8 @@
 
         <form id="make-form" class="clay card" novalidate>
           <div class="card-head"><h2>Make a question set</h2></div>
-          <p class="muted">Picks random questions from the whole database, each with its right answer.</p>
-          <div class="field count-field">
-            <label for="make-count">How many questions</label>
-            <input id="make-count" name="count" type="number" min="1" max="800" step="1" value="100" required
-                   inputmode="numeric" aria-describedby="make-count-help">
-          </div>
-          <small id="make-count-help" class="help">Each click draws a new random set, saved as qa_random_ plus the number
-            (for example qa_random_100.json). Making the same number again replaces that set.</small>
+          <div id="make-types" class="type-list"></div>
+          <p class="type-total"><span>Total</span> <b id="make-total">0</b></p>
           <div class="actions">
             <button class="btn btn-cta" type="submit">Make questions</button>
           </div>
@@ -101,32 +93,31 @@
       </div>
 
       <div class="clay card">
-        <div class="card-head"><h2>Question sets on this server</h2></div>
+        <div class="card-head"><h2>Question batches</h2></div>
         <div class="table-wrap">
           <table class="data">
-            <thead><tr><th scope="col">File</th><th scope="col">Set</th><th scope="col" class="num">Questions</th><th scope="col">Updated</th><th scope="col"><span class="sr-only">Action</span></th></tr></thead>
-            <tbody id="sets-body"></tbody>
+            <thead><tr><th scope="col">Batch code</th><th scope="col" class="num">Questions</th><th scope="col">Question types</th><th scope="col">Made</th><th scope="col">Folder</th><th scope="col"><span class="sr-only">Files and actions</span></th></tr></thead>
+            <tbody id="batches-body"></tbody>
           </table>
         </div>
       </div>
     </section>
 
     <section id="panel-ask" class="panel" role="tabpanel" aria-labelledby="tab-ask" hidden>
+      <div id="progress" class="clay card progress-card" aria-live="polite" hidden></div>
       <div class="grid ask">
         <form id="bot-form" class="clay card" novalidate>
           <div class="card-head">
             <h2>Chatbot</h2>
             <span id="bot-status" class="chip"></span>
           </div>
-          <p class="muted">The API key is saved on the server for each port, so it is pasted only once.</p>
           <div class="fields bot-fields">
             <div class="field"><label for="bot-host">Host</label><input id="bot-host" required autocomplete="off"></div>
             <div class="field"><label for="bot-port">Port</label><input id="bot-port" inputmode="numeric" required autocomplete="off"></div>
           </div>
           <div class="field">
             <label for="bot-key">API key</label>
-            <input id="bot-key" type="password" autocomplete="off" aria-describedby="bot-key-help">
-            <small id="bot-key-help" class="help">Leave empty to use the key already saved for this port.</small>
+            <input id="bot-key" type="password" autocomplete="off">
           </div>
           <div class="field">
             <label for="bot-agent">Agent</label>
@@ -152,7 +143,7 @@
           <span id="q-count" class="muted"></span>
         </div>
         <div class="toolbar">
-          <div class="field"><label for="q-set">Question set</label><select id="q-set"></select></div>
+          <div class="field"><label for="q-batch">Batch</label><select id="q-batch"></select></div>
           <div class="field"><label for="q-cat">Category</label><select id="q-cat"></select></div>
           <div class="field grow"><label for="q-search">Search</label><input id="q-search" type="search" placeholder="Company, figure, word..."></div>
           <div class="field">
@@ -161,6 +152,7 @@
             <small id="q-ids-error" class="help error-text" role="alert"></small>
           </div>
         </div>
+        <div id="q-batch-files" class="batch-files"></div>
         <div class="table-wrap tall">
           <table class="data">
             <thead><tr>
@@ -240,7 +232,6 @@
             <tbody id="r-body"></tbody>
           </table>
         </div>
-        <p class="muted small">Click a row to see the full text. PASS* = marked correct by hand. FAIL* = marked wrong by hand.</p>
       </div>
     </section>
   </main>
