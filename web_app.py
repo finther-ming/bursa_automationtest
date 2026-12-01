@@ -3,10 +3,10 @@ import contextlib
 import getpass
 import hashlib
 import hmac
-import importlib
 import io
 import json
 import os
+import random
 import re
 import secrets
 import threading
@@ -17,6 +17,8 @@ from pathlib import Path
 from urllib.parse import parse_qs, urlparse
 
 import db
+import make_qa
+import make_qa_other
 import run_test
 import tool_report
 
@@ -26,8 +28,8 @@ RESULTS_DIR = APP_DIR / "results"
 LOGIN_FILE = run_test.CONFIG_DIR / "web_login.json"
 DB_FILE = run_test.CONFIG_DIR / "web_db.json"
 SESSION_SECONDS = 12 * 3600
-SETS = {"divfex": ("make_qa", "qa_all.json", "DIVFEX questions"),
-        "other": ("make_qa_other", "qa_other.json", "Non-DIVFEX questions")}
+MAX_QUESTIONS = 800
+SET_LABELS = {"qa_all": "DIVFEX questions", "qa_other": "Non-DIVFEX questions", "qa_random": "Random questions"}
 STATIC = {"/": ("index.html", "text/html"), "/app.js": ("app.js", "text/javascript"), "/app.css": ("app.css", "text/css")}
 HOST = re.compile(r"[A-Za-z0-9.-]{1,253}")
 SET_NAME = re.compile(r"qa_[A-Za-z0-9_-]+\.json")
@@ -163,21 +165,32 @@ def api_db_test(h, q, b):
         con.close()
 
 
+def make_random(total):
+    seed = secrets.randbits(32)
+    half = total // 2
+    items = (make_qa.build(half, seed) if half else []) + make_qa_other.build(total - half, seed)
+    random.Random(seed).shuffle(items)
+    for i, it in enumerate(items, 1):
+        it["id"] = i
+    out = f"qa_random_{total}.json"
+    (APP_DIR / out).write_text(json.dumps(items, indent=1, ensure_ascii=False, default=str), encoding="utf-8")
+    return out
+
+
 def api_make(h, q, b):
-    if b.get("kind") not in SETS:
-        raise ValueError("Pick a question set.")
-    module, out, label = SETS[b["kind"]]
+    count = b.get("count")
+    if type(count) is not int or not 1 <= count <= MAX_QUESTIONS:
+        raise ValueError(f"Number of questions must be a whole number from 1 to {MAX_QUESTIONS}.")
     if make_lock.locked():
         raise ValueError("A question set is already being made. Please wait for it to finish.")
 
     def work(job):
         with make_lock:
-            buf = io.StringIO()
-            with contextlib.redirect_stdout(buf):
-                importlib.import_module(module).main()
-            job["log"], job["results"] = buf.getvalue().strip(), out
+            with contextlib.redirect_stdout(io.StringIO()):
+                out = make_random(count)
+            job["log"], job["results"] = f"Done: {count} random questions saved as {out}. Pick it in tab 2.", out
 
-    return public(start_job("make", f"Make {label}", work))
+    return public(start_job("make", f"Make {count} random questions", work))
 
 
 def api_sets(h, q, b):
@@ -185,7 +198,7 @@ def api_sets(h, q, b):
     for path in sorted(APP_DIR.glob("qa_*.json")):
         if SET_NAME.fullmatch(path.name) and path.name != "qa_set.json":
             items = json.loads(path.read_text(encoding="utf-8"))
-            label = next((lab for _, f, lab in SETS.values() if f == path.name), path.stem)
+            label = SET_LABELS.get(re.sub(r"_\d+$", "", path.stem), path.stem)
             out.append({"name": path.name, "label": label, "count": len(items),
                         "updated": time.strftime("%d %b %Y %H:%M", time.localtime(path.stat().st_mtime))})
     return out

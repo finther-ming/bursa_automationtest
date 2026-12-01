@@ -12,6 +12,7 @@ from score import score
 
 QUOTA = {"warrant_expiry": 25, "general_meeting": 30, "etf_nav": 30, "stock_code": 20, "stock_name": 30,
          "annual_report_date": 45, "financial_results": 120}
+TOTAL = sum(QUOTA.values())
 PER_COMPANY = {"etf_nav": 6}
 FIN_ROWS = {
     "Revenue": ("revenue", "revenue"),
@@ -191,13 +192,19 @@ def stock_items(con, rows):
     return out
 
 
-def pick(candidates):
-    rng = random.Random(7)
+def quotas(total):
+    quota = {cat: n * total // TOTAL for cat, n in QUOTA.items()}
+    quota["financial_results"] += total - sum(quota.values())
+    return quota
+
+
+def pick(candidates, quotas, seed):
+    rng = random.Random(seed)
     by_cat = defaultdict(list)
     for c in candidates:
         by_cat[c["category"]].append(c)
     used, chosen = Counter(), []
-    for cat, quota in QUOTA.items():
+    for cat, quota in quotas.items():
         pool = sorted(by_cat[cat], key=lambda c: c["question"])
         rng.shuffle(pool)
         got = []
@@ -207,7 +214,7 @@ def pick(candidates):
                     got.append(c)
                     used[c["company"]] += 1
         if len(got) < quota:
-            raise SystemExit(f"{cat}: only {len(got)} of {quota}")
+            raise SystemExit(f"Only {len(got)} of the {quota} {cat} questions needed were found. Ask for fewer questions.")
         chosen += got
     return chosen
 
@@ -225,20 +232,25 @@ def verify(con, items):
         assert score(it["answer"], it["must"]), it
 
 
-def main():
+def build(total=TOTAL, seed=7):
     con = db.connect()
     rows = con.run("""SELECT d.document_id, ch.text FROM divfex.documents d
         JOIN divfex.chunks ch ON ch.document_id = d.document_id AND ch.chunk_index = 0
         WHERE d.belongs_to = 'other_company' AND d.document_type = 'bursa_announcement'""")
     candidates = announcement_items(rows) + stock_items(con, rows)
     print("candidates:", Counter(c["category"] for c in candidates))
-    items = pick(candidates)
+    items = pick(candidates, quotas(total), seed)
     verify(con, items)
     con.close()
     items.sort(key=lambda it: (list(QUOTA).index(it["category"]), it["question"]))
     for i, it in enumerate(items, 1):
         it["id"] = i
-    assert len(items) == 300 and len({it["question"] for it in items}) == 300
+    assert len(items) == total and len({it["question"] for it in items}) == total
+    return items
+
+
+def main():
+    items = build()
     json.dump(items, open("qa_other.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False, default=str)
     with open("questions_other.csv", "w", newline="", encoding="utf-8-sig") as f:
         w = csv.writer(f)
@@ -248,7 +260,8 @@ def main():
         w = csv.writer(f)
         w.writerow(["id", "answer", "source"])
         w.writerows([it["id"], it["answer"], it["source"]] for it in items)
-    print(len(items), "questions:", Counter(it["category"] for it in items), "| companies:", len({it["company"] for it in items}))
+    print(len(items), "questions:", Counter(it["category"] for it in items),
+          "| companies:", len({it["company"] for it in items}))
 
 
 if __name__ == "__main__":

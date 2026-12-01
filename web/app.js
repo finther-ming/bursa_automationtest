@@ -507,8 +507,12 @@ function wire() {
   $("#make-form").addEventListener("submit", (e) => {
     e.preventDefault();
     busy(e.submitter, async () => {
-      const kind = new FormData($("#make-form")).get("kind");
-      const job = await api("/api/sets/make", { kind });
+      const count = Number($("#make-count").value);
+      if (!Number.isInteger(count) || count < 1 || count > 800) {
+        $("#make-count").focus();
+        throw new Error("Type a whole number from 1 to 800.");
+      }
+      const job = await api("/api/sets/make", { count });
       state.mine.add(job.id);
       remember();
       say("#make-result", "Making the questions - this takes about a minute...", "info");

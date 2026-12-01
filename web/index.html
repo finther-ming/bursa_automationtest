@@ -85,18 +85,14 @@
 
         <form id="make-form" class="clay card" novalidate>
           <div class="card-head"><h2>Make a question set</h2></div>
-          <p class="muted">Reads the database and writes 300 questions, each with its right answer.</p>
-          <fieldset class="choices">
-            <legend class="sr-only">Question set</legend>
-            <label class="choice">
-              <input type="radio" name="kind" value="other" checked>
-              <span><b>Non-DIVFEX questions</b><small>Other companies' Bursa announcements</small></span>
-            </label>
-            <label class="choice">
-              <input type="radio" name="kind" value="divfex">
-              <span><b>DIVFEX questions</b><small>DIVFEX figures and annual report facts</small></span>
-            </label>
-          </fieldset>
+          <p class="muted">Picks random questions from the whole database, each with its right answer.</p>
+          <div class="field count-field">
+            <label for="make-count">How many questions</label>
+            <input id="make-count" name="count" type="number" min="1" max="800" step="1" value="100" required
+                   inputmode="numeric" aria-describedby="make-count-help">
+          </div>
+          <small id="make-count-help" class="help">Each click draws a new random set, saved as qa_random_ plus the number
+            (for example qa_random_100.json). Making the same number again replaces that set.</small>
           <div class="actions">
             <button class="btn btn-cta" type="submit">Make questions</button>
           </div>

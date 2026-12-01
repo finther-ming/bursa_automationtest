@@ -7,8 +7,13 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
+import make_qa
+import make_qa_other
 import run_test
 import web_app
+
+assert make_qa_other.quotas(300) == make_qa_other.QUOTA
+assert all(sum(make_qa_other.quotas(n).values()) == n for n in (1, 7, 50, 299, 301, 450))
 
 tmp = Path(tempfile.mkdtemp())
 run_test.CONFIG_DIR = tmp
@@ -83,12 +88,43 @@ saved = data("/api/chatbot/save", {"host": "127.0.0.1", "port": "9999", "api_key
 assert saved == {"saved": True, "agent": "agent_x"}
 assert b"secret-key" not in call("/api/chatbot?port=9999")[1]
 
-job = data("/api/run", {"set": "qa_other.json", "host": "127.0.0.1", "port": "9999", "ids": [1, 2, 3]})
-for _ in range(100):
-    job = next(j for j in data("/api/jobs") if j["id"] == job["id"])
-    if job["status"] != "running":
-        break
-    time.sleep(0.05)
+def wait(job):
+    for _ in range(100):
+        job = next(j for j in data("/api/jobs") if j["id"] == job["id"])
+        if job["status"] != "running":
+            return job
+        time.sleep(0.05)
+    raise AssertionError(job)
+
+
+for bad in ({"count": 0}, {"count": "50"}, {"count": 801}, {}):
+    assert call("/api/sets/make", bad)[0] == 400, bad
+asked = []
+make_qa.build = lambda n, seed: asked.append(("divfex", n)) or [{"id": 0, "question": f"d{i}"} for i in range(n)]
+make_qa_other.build = lambda n, seed: asked.append(("other", n)) or [{"id": 0, "question": f"o{i}"} for i in range(n)]
+
+
+def make(count):
+    asked.clear()
+    job = wait(data("/api/sets/make", {"count": count}))
+    path = web_app.APP_DIR / f"qa_random_{count}.json"
+    try:
+        assert job["status"] == "finished" and job["results"] == path.name, job
+        assert job["log"] == f"Done: {count} random questions saved as {path.name}. Pick it in tab 2.", job
+        listed = {s["name"]: (s["label"], s["count"]) for s in data("/api/sets")}
+        assert listed[path.name] == ("Random questions", count), listed
+        return list(asked), json.loads(path.read_text(encoding="utf-8"))
+    finally:
+        path.unlink(missing_ok=True)
+
+
+calls, made = make(5)
+assert calls == [("divfex", 2), ("other", 3)], calls
+assert [it["id"] for it in made] == [1, 2, 3, 4, 5]
+assert sorted(it["question"] for it in made) == ["d0", "d1", "o0", "o1", "o2"]
+assert make(1)[0] == [("other", 1)]
+
+job = wait(data("/api/run", {"set": "qa_other.json", "host": "127.0.0.1", "port": "9999", "ids": [1, 2, 3]}))
 assert job["status"] == "finished" and job["done"] == 3 and job["passed"] == 3, job
 assert len(data("/api/results/view?name=" + job["results"])["rows"]) == 3
 

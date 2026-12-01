@@ -5,7 +5,6 @@ import random
 import db
 
 TOTAL = 300
-QUESTIONS_CSV, ANSWERS_CSV = "questions_divfex.csv", "answers_divfex.csv"
 
 PHRASE = {
     "current_quarter": "for the quarter {label}",
@@ -51,7 +50,7 @@ def must_for(v, unit, metric):
         alts = [plain(a), str(a)]
     groups = [sorted(set(alts))]
     if v < 0:
-        groups.append(["loss", f"-{plain(a)}", f"({plain(a)})", "negative", "deficit", "-rm"])
+        groups.append(["loss", *(f"-{x}" for x in groups[0]), *(f"({x})" for x in groups[0]), "negative", "deficit", "-rm"])
     return groups
 
 
@@ -95,35 +94,40 @@ def generated():
     return out
 
 
-def main():
+def build(total=TOTAL, seed=42):
     hand = json.load(open("qa_set.json", encoding="utf-8"))
     gen = generated()
-    need = TOTAL - len(hand)
-    if len(gen) < need:
-        raise SystemExit(f"Only {len(gen)} generated questions, need {need}")
-    picked = random.Random(42).sample(gen, need)
+    if total > len(hand) + len(gen):
+        raise SystemExit(f"The database has {len(hand) + len(gen)} DIVFEX questions. Ask for that many or fewer.")
+    keep = min(len(hand), round(len(hand) * total / TOTAL))
+    hand = [hand[i] for i in sorted(random.Random(seed).sample(range(len(hand)), keep))]
+    picked = random.Random(seed).sample(gen, total - len(hand))
     picked.sort(key=lambda x: x["question"])
     items = [{k: v for k, v in h.items() if k != "id"} for h in hand] + picked
     for i, it in enumerate(items, 1):
         it["id"] = i
 
-    json.dump(items, open("qa_all.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False, default=str)
-    with open(QUESTIONS_CSV, "w", newline="", encoding="utf-8-sig") as f:
-        w = csv.writer(f)
-        w.writerow(["id", "category", "question"])
-        w.writerows([it["id"], it["category"], it["question"]] for it in items)
-    with open(ANSWERS_CSV, "w", newline="", encoding="utf-8-sig") as f:
-        w = csv.writer(f)
-        w.writerow(["id", "answer", "source"])
-        w.writerows([it["id"], it["answer"], it["source"]] for it in items)
-
     from score import score
     bad = [it["id"] for it in items if not score(it["answer"], it["must"])]
     assert not bad, f"answers failing their own key: {bad}"
+    return items
+
+
+def main():
+    items = build()
+    json.dump(items, open("qa_all.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False, default=str)
+    with open("questions_divfex.csv", "w", newline="", encoding="utf-8-sig") as f:
+        w = csv.writer(f)
+        w.writerow(["id", "category", "question"])
+        w.writerows([it["id"], it["category"], it["question"]] for it in items)
+    with open("answers_divfex.csv", "w", newline="", encoding="utf-8-sig") as f:
+        w = csv.writer(f)
+        w.writerow(["id", "answer", "source"])
+        w.writerows([it["id"], it["answer"], it["source"]] for it in items)
     cats = {}
     for it in items:
         cats[it["category"]] = cats.get(it["category"], 0) + 1
-    print(f"{len(items)} questions ({len(gen)} generated available):", cats)
+    print(f"{len(items)} questions saved as qa_all.json:", cats)
 
 
 if __name__ == "__main__":

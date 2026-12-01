@@ -66,6 +66,11 @@ Everyone on the network then opens `http://<server>:8080` and logs in with that 
 login and API keys are entered once on the page and saved on the server (`~/.pgpass`, `~/.config/librechat_qa/`).
 Reports open as a page with a "Print / Save as PDF" button.
 
+In tab 1, type how many questions to make (1 to 800). Each click draws a new random set from the whole
+database, half DIVFEX and half other companies, saved as `qa_random_<number>.json`; making the same number again
+replaces that set. The fixed sets `qa_all.json` and `qa_other.json` stay as they are.
+After `git pull`, restart `web_app.py` so the server runs the new code.
+
 ## Command line
 
 ```
