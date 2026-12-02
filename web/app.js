@@ -513,10 +513,11 @@ async function openResults(name) {
   state.marked.clear();
   state.open.clear();
   state.view = name ? await api(`/api/results/view?name=${encodeURIComponent(name)}`) : null;
-  for (const id of ["#r-report", "#r-download"]) {
+  const routes = { "#r-report": "/report", "#r-download": "/download", "#r-extras": "/sources-and-follow-ups" };
+  for (const [id, route] of Object.entries(routes)) {
     const link = $(id);
     if (name) {
-      link.href = `${id === "#r-report" ? "/report" : "/download"}?name=${encodeURIComponent(name)}`;
+      link.href = `${route}?name=${encodeURIComponent(name)}`;
       link.removeAttribute("aria-disabled");
     } else {
       link.removeAttribute("href");

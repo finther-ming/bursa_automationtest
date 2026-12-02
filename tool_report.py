@@ -1,3 +1,5 @@
+import csv
+import io
 import os
 import re
 import statistics
@@ -36,6 +38,9 @@ ul { margin: 4px 0 8px 18px; padding: 0; } li { margin: 2px 0; }
 EDGE = [Path(os.environ.get(v, "")) / "Microsoft" / "Edge" / "Application" / "msedge.exe" for v in ("ProgramFiles(x86)", "ProgramFiles")]
 RUN_NAME = re.compile(r"(?P<set>.+)_(?P<host>[^_]+)_(?P<port>\d+)_(?P<stamp>\d{8}-\d{6})$")
 WIDE = 'style="table-layout:fixed"'
+FOLLOW_UPS = re.compile(r"\**[ \t]*You may also ask[ \t]*:?[ \t]*\**[ \t]*:?", re.I)
+SOURCE = re.compile(r"(?m)^[ \t]*\**[ \t]*Sources?[ \t]*\**[ \t]*:\**[ \t]*")
+EXTRAS_COLUMNS = ["id", "category", "question", "source", "follow_up_question"]
 
 
 def pct(a, b):
@@ -49,6 +54,33 @@ def bar(p):
 
 def plain_reply(text):
     return " ".join(text.replace("*", "").split())
+
+
+def split_reply(text):
+    body, *rest = FOLLOW_UPS.split(text, maxsplit=1)
+    starts = list(SOURCE.finditer(body))
+    source = plain_reply(body[starts[-1].end():]) if starts else ""
+    body = body[:starts[-1].start()] if starts else body
+    asks = [line.strip(" \t-*•") for line in (rest[0] if rest else "").splitlines()]
+    return body.strip(), source, [a for a in asks if a]
+
+
+def answer_only(text):
+    return plain_reply(split_reply(text)[0])
+
+
+def extras_csv(rows):
+    out = io.StringIO()
+    w = csv.writer(out)
+    w.writerow(EXTRAS_COLUMNS)
+    for r in sorted(rows, key=lambda r: int(r["id"])):
+        _, source, asks = split_reply(r["reply"])
+        w.writerows([r["id"], r["category"], r["question"], source, ask] for ask in asks or ([""] if source else []))
+    return "﻿" + out.getvalue()
+
+
+def extras_name(results):
+    return Path(results).stem + "_sources_and_follow_ups.csv"
 
 
 def run_info(results):
@@ -101,7 +133,7 @@ def build_html(rows, verdicts, results):
                  "<th style=\"width:22%\">Right answer</th><th style=\"width:38%\">Chatbot reply</th></tr>")
         for r in wrong:
             h.append(f"<tr class=bad><td>{r['id']}</td><td>{verdicts[r['id']]}</td><td>{e(r['question'])}</td>"
-                     f"<td>{e(r['expected'])}</td><td class=reply>{e(plain_reply(r['reply']))}</td></tr>")
+                     f"<td>{e(r['expected'])}</td><td class=reply>{e(answer_only(r['reply']))}</td></tr>")
         h.append("</table>")
     else:
         h.append("<p>None - every answer is correct.</p>")
@@ -112,7 +144,7 @@ def build_html(rows, verdicts, results):
     for r in rows:
         v = verdicts[r["id"]]
         h.append(f"<tr class={'ok' if v.startswith('PASS') else 'bad'}><td>{r['id']}</td><td>{v}</td><td>{e(r['question'])}</td>"
-                 f"<td>{e(r['expected'])}</td><td class=reply>{e(plain_reply(r['reply']))}</td><td class=n>{r['seconds']}</td></tr>")
+                 f"<td>{e(r['expected'])}</td><td class=reply>{e(answer_only(r['reply']))}</td><td class=n>{r['seconds']}</td></tr>")
     h.append("</table>")
     h.append('<p class="small">PASS* = the checker said wrong, marked correct by hand. FAIL* = the checker said right, '
              'marked wrong by hand. ERROR = no answer came back.</p></body></html>')
@@ -127,10 +159,15 @@ def to_pdf(html):
     subprocess.run([str(edge), "--headless", "--disable-gpu", "--no-pdf-header-footer",
                     f"--user-data-dir={Path(tempfile.gettempdir()) / 'qa_tool_edge'}", f"--print-to-pdf={pdf}", html.as_uri()],
                    timeout=180, creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
-    return pdf if pdf.exists() and pdf.stat().st_mtime >= start - 1 else None
+    written = lambda: pdf.exists() and pdf.stat().st_mtime >= start - 1
+    deadline = time.time() + 30
+    while not written() and time.time() < deadline:
+        time.sleep(0.5)
+    return pdf if written() else None
 
 
 def write_report(rows, verdicts, results):
     html = Path(results).with_name(Path(results).stem + "_report.html")
     html.write_text(build_html(rows, verdicts, results), encoding="utf-8")
+    html.with_name(extras_name(results)).write_text(extras_csv(rows), encoding="utf-8", newline="")
     return to_pdf(html) or html

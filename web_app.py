@@ -449,6 +449,12 @@ def page_download(h, q, b):
     return 200, path.read_bytes(), "text/csv", [("Content-Disposition", f'attachment; filename="{path.name}"')]
 
 
+def page_extras(h, q, b):
+    path = results_file(q.get("name"))
+    body = tool_report.extras_csv(run_test.latest_rows(path)).encode("utf-8")
+    return 200, body, "text/csv", [("Content-Disposition", f'attachment; filename="{tool_report.extras_name(path)}"')]
+
+
 ROUTES = {
     ("GET", "/api/state"): api_state,
     ("POST", "/api/db/save"): api_db_save,
@@ -469,6 +475,7 @@ ROUTES = {
     ("POST", "/api/second-opinion"): api_second_opinion,
     ("GET", "/report"): page_report,
     ("GET", "/download"): page_download,
+    ("GET", "/sources-and-follow-ups"): page_extras,
 }
 
 

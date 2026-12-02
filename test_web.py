@@ -12,6 +12,7 @@ from pathlib import Path
 import make_qa_llm
 import make_qa_other
 import run_test
+import tool_report
 import web_app
 from score import score
 
@@ -227,6 +228,7 @@ assert call("/")[0] == 200 and b"Chatbot QA Tool" in call("/")[1]
 assert call("/app.js")[0] == 200 and call("/app.css")[0] == 200
 assert call("/api/batches")[0] == 401
 assert call("/report?name=" + run_name)[0] == 401
+assert call("/sources-and-follow-ups?name=" + run_name)[0] == 401
 assert call("/api/login", {"password": "wrong"})[0] == 401
 status, _, headers = call("/api/login", {"password": "test-password-1"})
 assert status == 200 and "HttpOnly" in headers["Set-Cookie"] and "SameSite=Strict" in headers["Set-Cookie"]
@@ -293,11 +295,20 @@ assert next(r for r in view["rows"] if r["model"])["model"] in ({"verdict": "cor
 status, raw, _ = call("/api/second-opinion", {"name": run_name})
 assert status == 400 and b"No failed answers" in raw
 assert call("/api/second-opinion", {"name": "../web_app.py"})[0] == 400
-status, raw, _ = call("/report?name=" + run_name)
-assert status == 200 and b"238/300" in raw and b"window.print()" in raw
+status, raw_report, _ = call("/report?name=" + run_name)
+assert status == 200 and b"238/300" in raw_report and b"window.print()" in raw_report
 status, raw, headers = call("/download?name=" + run_name)
 assert status == 200 and "attachment" in headers["Content-Disposition"] and raw.startswith(b"\xef\xbb\xbfid,")
 assert call("/download?name=..%2Fweb_app.py")[0] == 400
+assert b"You may also ask" not in raw_report and raw_report.count(b"Source:") == 1
+status, raw, headers = call("/sources-and-follow-ups?name=" + run_name)
+assert status == 200 and headers["Content-Disposition"].endswith('_sources_and_follow_ups.csv"')
+assert raw.startswith(b"\xef\xbb\xbfid,category,question,source,follow_up_question\r\n") and raw.count(b"\r\n") > 100
+assert call("/sources-and-follow-ups?name=..%2Fweb_app.py")[0] == 400
+reply = "The dividend was **5 sen**.\n\nSource: DIVFEX AR2024.pdf, page 12\n\n**You may also ask:**\n- When was it paid?\n- What was the yield?\n"
+assert tool_report.split_reply(reply) == ("The dividend was **5 sen**.", "DIVFEX AR2024.pdf, page 12", ["When was it paid?", "What was the yield?"])
+assert tool_report.answer_only(reply) == "The dividend was 5 sen."
+assert tool_report.split_reply("No extras here.") == ("No extras here.", "", [])
 
 assert call("/api/run", b"x", ctype="text/plain")[0] == 415
 assert call("/api/run", {"batch": code, "host": "a/b", "port": "1"})[0] == 400
