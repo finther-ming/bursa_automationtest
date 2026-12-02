@@ -12,6 +12,7 @@
 !setup_db.py
 !make_qa.py
 !make_qa_other.py
+!make_qa_llm.py
 !qa_set.json
 !qa_all.json
 !qa_other.json

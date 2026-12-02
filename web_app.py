@@ -1,13 +1,10 @@
 import argparse
-import contextlib
 import csv
 import getpass
 import hashlib
 import hmac
-import io
 import json
 import os
-import random
 import re
 import secrets
 import threading
@@ -19,8 +16,7 @@ from pathlib import Path
 from urllib.parse import parse_qs, urlparse
 
 import db
-import make_qa
-import make_qa_other
+import make_qa_llm
 import run_test
 import tool_report
 
@@ -30,17 +26,10 @@ RESULTS_DIR = APP_DIR / "results"
 BATCHES_DIR = APP_DIR / "batches"
 LOGIN_FILE = run_test.CONFIG_DIR / "web_login.json"
 DB_FILE = run_test.CONFIG_DIR / "web_db.json"
+MODEL_FILE = run_test.CONFIG_DIR / "web_model.json"
 SESSION_SECONDS = 12 * 3600
 MAX_QUESTIONS = 800
-QUESTION_TYPES = {
-    "financial": ("Financial results", 30, ["financial_results"]),
-    "dates": ("Meeting and report dates", 20, ["annual_report_date", "general_meeting"]),
-    "warrants": ("Warrants and ETFs", 20, ["warrant_expiry", "etf_nav"]),
-    "stocks": ("Stock codes and names", 20, ["stock_code", "stock_name"]),
-    "challenging": ("Challenging and tricky", 10, ["compare_quarters", "false_premise", "loss_trap", "not_in_data", "two_step",
-                                                   "reverse_lookup", "hand_checked"]),
-}
-TYPE_OF = {cat: t for t, (_, _, cats) in QUESTION_TYPES.items() for cat in cats}
+QUESTION_TYPES = {"factual": 40, "financial": 40, "tricky": 20}
 STATIC = {"/": ("index.html", "text/html"), "/app.js": ("app.js", "text/javascript"), "/app.css": ("app.css", "text/css")}
 HOST = re.compile(r"[A-Za-z0-9.-]{1,253}")
 BATCH = re.compile(r"B\d{8}-\d{6}(-\d{1,3})?")
@@ -54,6 +43,7 @@ sessions = {}
 jobs = {}
 review_lock = threading.Lock()
 make_lock = threading.Lock()
+judge_lock = threading.Lock()
 
 
 def hash_password(password, salt):
@@ -87,6 +77,22 @@ def apply_db(settings):
 def db_password_saved(s):
     want = (s.get("host", ""), str(s.get("port", "")), s.get("database", ""), s.get("user", ""))
     return any(all(f in ("*", v) for f, v in zip(e[:4], want)) for e in db.pgpass_entries())
+
+
+def load_model_settings():
+    saved = json.loads(MODEL_FILE.read_text(encoding="utf-8")) if MODEL_FILE.exists() else {}
+    return make_qa_llm.DEFAULT | saved
+
+
+def check_model(b):
+    url = str(b.get("url") or "").strip().rstrip("/")
+    parts = urlparse(url)
+    if parts.scheme not in ("http", "https") or not HOST.fullmatch(parts.hostname or "") or parts.query or parts.fragment:
+        raise ValueError("The model address must look like http://127.0.0.1:8090/v1.")
+    model = str(b.get("model") or "").strip()
+    if not 0 < len(model) <= 200:
+        raise ValueError("Fill in the model name.")
+    return {"url": url, "model": model}
 
 
 def check_host(value):
@@ -131,6 +137,15 @@ def results_file(name):
     return safe_file(RESULTS_DIR, name, RESULTS_NAME)
 
 
+def opinions_path(results):
+    return Path(f"{results}.model.json")
+
+
+def load_opinions(results):
+    path = opinions_path(results)
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+
+
 def public(job):
     return {k: v for k, v in job.items() if k != "stop"}
 
@@ -154,17 +169,18 @@ def start_job(kind, label, work):
 
 def view(path):
     rows = sorted(run_test.latest_rows(path), key=lambda r: int(r["id"]))
-    review = run_test.load_review(path)
+    review, opinions = run_test.load_review(path), load_opinions(path)
     return {"name": path.name, "rows": [
         {"id": int(r["id"]), "category": r["category"], "question": r["question"], "expected": r["expected"],
          "reply": r["reply"], "seconds": float(r["seconds"] or 0), "auto": r["auto_pass"] == "True",
-         "verdict": run_test.verdict(r, review), "marked": int(r["id"]) in review} for r in rows]}
+         "verdict": run_test.verdict(r, review), "marked": int(r["id"]) in review, "model": opinions.get(r["id"])} for r in rows]}
 
 
 def api_state(h, q, b):
     s = load_db_settings()
-    types = [{"key": t, "label": label, "default": default} for t, (label, default, _) in QUESTION_TYPES.items()]
-    return {"db": {**s, "saved": db_password_saved(s)}, "batches": api_batches(h, q, b), "types": types}
+    types = [{"key": t, "label": make_qa_llm.TYPES[t], "default": default} for t, default in QUESTION_TYPES.items()]
+    return {"db": {**s, "saved": db_password_saved(s)}, "batches": api_batches(h, q, b), "types": types,
+            "model": load_model_settings()}
 
 
 def api_db_save(h, q, b):
@@ -192,30 +208,25 @@ def write_csv(path, columns, items):
     with open(path, "w", newline="", encoding="utf-8-sig") as f:
         w = csv.writer(f)
         w.writerow(columns)
-        w.writerows([it[c] for c in columns] for it in items)
+        w.writerows([it.get(c) for c in columns] for it in items)
 
 
-def divfex_questions():
-    divfex = {"company": "DIVFEX Berhad", "document_id": None}
-    return ([it | divfex | {"category": "financial_results"} for it in make_qa.generated()]
-            + [it | divfex | {"category": "hand_checked"} for it in make_qa.hand_checked() if it["category"] != "lookup"])
+def api_model_test(h, q, b):
+    settings = check_model(b) if b.get("url") else load_model_settings()
+    names = make_qa_llm.models(settings)
+    if settings["model"] not in names:
+        raise ValueError(f"The model server answers, but it has no model named {settings['model']}. It has: {', '.join(names) or 'none'}.")
+    return {"model": settings["model"]}
 
 
-def batch_questions(counts, seed):
-    rng = random.Random(seed)
-    groups = [(QUESTION_TYPES[t][0], QUESTION_TYPES[t][2], n) for t, n in counts.items() if n]
-    picked = {t: [] for t in QUESTION_TYPES}
-    for it in make_qa_other.build(groups, seed, divfex_questions()):
-        picked[TYPE_OF[it["category"]]].append(it)
-    items = []
-    for t, group in picked.items():
-        rng.shuffle(group)
-        items += [it | {"category": QUESTION_TYPES[t][0]} for it in group]
-    return items
+def api_model_save(h, q, b):
+    settings = check_model(b)
+    MODEL_FILE.parent.mkdir(parents=True, exist_ok=True)
+    MODEL_FILE.write_text(json.dumps(settings), encoding="utf-8")
+    return api_model_test(h, q, settings)
 
 
-def make_batch(counts):
-    items = batch_questions(counts, secrets.randbits(32))
+def save_batch(items):
     for i, it in enumerate(items, 1):
         it["id"] = i
     stamp = time.strftime("B%Y%m%d-%H%M%S")
@@ -226,7 +237,7 @@ def make_batch(counts):
     folder = BATCHES_DIR / code
     folder.mkdir(parents=True)
     write_csv(folder / "questions.csv", ["id", "category", "question"], items)
-    write_csv(folder / "answers.csv", ["id", "question", "answer", "source"], items)
+    write_csv(folder / "answers.csv", ["id", "question", "answer", "source", "document_id", "quote"], items)
     (folder / "set.json").write_text(json.dumps(items, indent=1, ensure_ascii=False, default=str), encoding="utf-8")
     return folder
 
@@ -243,12 +254,25 @@ def api_make(h, q, b):
         raise ValueError(f"The total must be from 1 to {MAX_QUESTIONS} questions.")
     if make_lock.locked():
         raise ValueError("Questions are already being made. Please wait for that to finish.")
+    settings = load_model_settings()
 
     def work(job):
         with make_lock:
-            with contextlib.redirect_stdout(io.StringIO()):
-                folder = make_batch(counts)
-            job["log"], job["results"] = f"Done: batch {folder.name} with {total} questions, in {folder}", folder.name
+            job["total"] = total
+
+            def progress(made, thrown):
+                job["done"], job["log"] = made, f"{thrown} thrown away by the checks"
+
+            items, thrown = make_qa_llm.make(counts, settings, secrets.randbits(32), progress, job["stop"].is_set)
+            job["done"] = len(items)
+            if not items:
+                job["log"] = "Stopped before any question was made."
+                return
+            folder = save_batch(items)
+            done = "Done" if len(items) == total else f"Stopped with {len(items)} of {total}"
+            job["results"] = folder.name
+            job["log"] = (f"{done}: batch {folder.name} with {len(items)} questions, in {folder}. "
+                          f"{sum(thrown.values())} model questions were thrown away by the checks.")
 
     return public(start_job("make", f"Make {total} questions", work))
 
@@ -296,7 +320,7 @@ def api_agents(h, q, b):
 def api_chatbot_save(h, q, b):
     port, key = chatbot_key(b)
     if not b.get("agent"):
-        raise ValueError("Pick an agent.")
+        raise ValueError("Press Check key first, then pick an agent.")
     run_test.save_config(port, key, str(b["agent"]))
     return api_chatbot(h, {"port": port}, b)
 
@@ -370,6 +394,36 @@ def api_review(h, q, b):
     return view(path)
 
 
+def api_second_opinion(h, q, b):
+    path = results_file(b.get("name"))
+    if judge_lock.locked():
+        raise ValueError("The model is already checking answers. Please wait for that to finish.")
+    review, opinions = run_test.load_review(path), load_opinions(path)
+    todo = [r for r in run_test.latest_rows(path) if run_test.verdict(r, review) == "FAIL" and r["id"] not in opinions]
+    if not todo:
+        raise ValueError("No failed answers are left for the model to check.")
+    settings = load_model_settings()
+
+    def work(job):
+        with judge_lock:
+            job["total"], job["results"] = len(todo), path.name
+            for n, r in enumerate(todo, 1):
+                if job["stop"].is_set():
+                    break
+                try:
+                    opinion = make_qa_llm.second_opinion(settings, r["question"], r["expected"], r["reply"])
+                    opinion = {"verdict": opinion["verdict"], "reason": str(opinion["reason"])}
+                except (ValueError, KeyError, TypeError):
+                    opinion = {"verdict": "unsure", "reason": "The model gave no clear answer."}
+                with review_lock:
+                    saved = load_opinions(path)
+                    saved[r["id"]] = opinion
+                    opinions_path(path).write_text(json.dumps(saved, indent=1), encoding="utf-8")
+                job["done"], job["passed"] = n, job["passed"] + (opinion["verdict"] == "correct")
+
+    return public(start_job("judge", f"Second opinion on {len(todo)} FAIL(s)", work))
+
+
 def page_report(h, q, b):
     path = results_file(q.get("name"))
     rows, review = run_test.latest_rows(path), run_test.load_review(path)
@@ -399,6 +453,9 @@ ROUTES = {
     ("GET", "/api/results"): api_results,
     ("GET", "/api/results/view"): api_view,
     ("POST", "/api/review"): api_review,
+    ("POST", "/api/second-opinion"): api_second_opinion,
+    ("POST", "/api/model/save"): api_model_save,
+    ("POST", "/api/model/test"): api_model_test,
     ("GET", "/report"): page_report,
     ("GET", "/download"): page_download,
 }

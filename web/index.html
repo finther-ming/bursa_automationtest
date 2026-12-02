@@ -59,6 +59,7 @@
   <main id="main">
     <section id="panel-questions" class="panel" role="tabpanel" aria-labelledby="tab-questions">
       <div class="grid two">
+        <div class="stack">
         <form id="db-form" class="clay card" novalidate>
           <div class="card-head">
             <h2>Database connection</h2>
@@ -81,13 +82,29 @@
           <p id="db-result" class="result" aria-live="polite"></p>
         </form>
 
+        <form id="model-form" class="clay card" novalidate>
+          <div class="card-head">
+            <h2>Question model</h2>
+            <span id="model-status" class="chip"></span>
+          </div>
+          <div class="field"><label for="model-url">Address</label><input id="model-url" required autocomplete="off" spellcheck="false"></div>
+          <div class="field"><label for="model-name">Model</label><input id="model-name" required autocomplete="off" spellcheck="false"></div>
+          <div class="actions">
+            <button class="btn btn-blue" type="submit">Save and test</button>
+            <button id="model-test" class="btn" type="button">Test</button>
+          </div>
+          <p id="model-result" class="result" aria-live="polite"></p>
+        </form>
+        </div>
+
         <form id="make-form" class="clay card" novalidate>
           <div class="card-head"><h2>Make a question set</h2></div>
           <div id="make-types" class="type-list"></div>
           <p class="type-total"><span>Total</span> <b id="make-total">0</b></p>
           <div class="actions">
-            <button class="btn btn-cta" type="submit">Make questions</button>
+            <button id="make-btn" class="btn btn-cta" type="submit">Make questions</button>
           </div>
+          <div id="make-progress" class="make-progress" aria-live="polite" hidden></div>
           <p id="make-result" class="result" aria-live="polite"></p>
         </form>
       </div>
@@ -212,10 +229,13 @@
               <option value="passed">Passed</option>
               <option value="errors">Errors</option>
               <option value="marked">Marked by hand</option>
+              <option value="model">Model says correct</option>
             </select>
           </div>
           <div class="field grow"><label for="r-search">Search</label><input id="r-search" type="search" placeholder="Question, right answer or reply..."></div>
+          <button id="r-judge" class="btn" type="button">Second opinion on FAILs</button>
         </div>
+        <p id="r-judge-status" class="result" aria-live="polite"></p>
         <div id="bulk" class="bulk clay-soft" hidden>
           <span id="bulk-count"></span>
           <button class="btn btn-mint" type="button" data-mark="correct">Mark correct</button>
@@ -227,7 +247,7 @@
             <thead><tr>
               <th scope="col" class="check"><input type="checkbox" id="r-all" aria-label="Select all shown answers"></th>
               <th scope="col" class="num">#</th><th scope="col">Result</th><th scope="col">Category</th>
-              <th scope="col">Question</th><th scope="col">Right answer</th><th scope="col">Chatbot reply</th><th scope="col" class="num">Time (s)</th>
+              <th scope="col">Question</th><th scope="col">Right answer</th><th scope="col">Chatbot reply</th><th scope="col">Model says</th><th scope="col" class="num">Time (s)</th>
             </tr></thead>
             <tbody id="r-body"></tbody>
           </table>

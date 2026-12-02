@@ -1,9 +1,9 @@
 # Chatbot QA Tool
 
 A tool for testing how accurately a LibreChat agent answers factual questions about Bursa Malaysia companies.
-It makes questions, each with a known right answer, from the `xuan_db_repository_db` PostgreSQL database.
-It then asks the chatbot every question, checks each reply automatically, and lets you review the results and
-print a report.
+A language model on the company server (Qwen3-Next-80B) reads documents from the `xuan_db_repository_db`
+PostgreSQL database and writes questions, each with a known right answer. The tool then asks the chatbot every
+question, checks each reply automatically, and lets you review the results and print a report.
 
 There are two versions:
 
@@ -15,12 +15,13 @@ There are two versions:
 ## How it works
 
 ```
-PostgreSQL database ──► questions + right answers ──► LibreChat agent ──► automatic checker ──► your review ──► report
-     (tab 1)                 (batch folder)              (tab 2)            (per question)        (tab 3)        (tab 3)
+PostgreSQL documents ──► question model ──► checks ──► batch folder ──► LibreChat agent ──► automatic checker ──► your review ──► report
+                 (tab 1: writes and checks questions)                       (tab 2)          (per question)     (tab 3, with an optional model second opinion)
 ```
 
-1. **Make questions** (tab 1). You choose how many of each question type you want. The tool draws random
-   questions from the database and saves them, with their right answers, as a *batch* folder.
+1. **Make questions** (tab 1). You choose how many of each question type you want. The question model reads
+   random documents from the database and writes questions with their right answers. The tool checks every
+   question, throws away the doubtful ones, and saves the rest as a *batch* folder.
 2. **Ask the chatbot** (tab 2). The tool sends each question to the LibreChat Agents API as a new chat,
    one question at a time, and saves every reply.
 3. **Compare answers** (tab 3). Each reply is marked PASS or FAIL by the automatic checker. You can overrule
@@ -33,7 +34,8 @@ PostgreSQL database ──► questions + right answers ──► LibreChat agen
 ### Requirements
 
 - Python 3.10 or newer, on Linux or Windows
-- Network access from the server to the PostgreSQL database and to the LibreChat server
+- Network access from the server to the PostgreSQL database, the LibreChat server and the question model
+  (an OpenAI-compatible server such as vLLM; on N2 it is `http://127.0.0.1:8090/v1`)
 - A browser for each user. Nothing needs to be installed on their PCs.
 
 ### Install
@@ -92,48 +94,75 @@ Fill in **Host**, **Port**, **Database** and **User**, type the **Password**, an
 The password is saved on the server, so next time leave the Password box empty. **Test connection** checks
 the saved login. The chip at the top right shows *Password saved* when a login is stored.
 
+#### Question model
+
+The model that writes the questions. **Address** is its OpenAI-compatible address and **Model** is its name.
+The defaults are the Qwen3-Next-80B model on N2: `http://127.0.0.1:8090/v1` and
+`Qwen/Qwen3-Next-80B-A3B-Instruct-FP8`. From a PC, use `http://192.168.100.130:8090/v1` instead.
+
+- **Save and test** saves both on the server and checks that the model answers.
+- **Test** checks what is typed without saving.
+- The chip shows *Ready* when the model answers and has a model with that name.
+
+Do not point this at the chatbot you are testing (for example `finther-bursa-km` on port 9882): a chatbot
+that writes its own test questions proves nothing.
+
 #### Make a question set
 
 Type how many questions of each type you want, then press **Make questions**. Put 0 to leave a type out.
 The total must be between 1 and 800. The numbers you used last are remembered in your browser.
 
-| Question type | Default | What it asks |
-|---|---|---|
-| Financial results | 30 | Revenue, profit before tax, profit for the period, profit attributable to owners, basic earnings per share, and net assets per share, for the current quarter or the year to date. It also includes DIVFEX's audited annual figures and quarterly figures from `divfex.financials`. |
-| Meeting and report dates | 20 | Dates and times of general meetings, record of depositors dates, and dates annual reports were submitted to Bursa |
-| Warrants and ETFs | 20 | Warrant expiry dates and exercise prices, and the NAV per unit that ETFs announced |
-| Stock codes and names | 20 | A company's Bursa stock code or stock short name |
-| Challenging and tricky | 10 | Harder questions that show the level of the model (see below) |
+| Question type | Default | Written from | What it asks |
+|---|---|---|---|
+| Factual | 40 | Bursa announcements, general announcements, notices of meetings | Dates and times of meetings, people, companies, contracts, prices, quantities, warrants and ETFs |
+| Financial | 40 | Quarterly results announcements and quarterly reports | Revenue, profit or loss, earnings per share, dividends, net assets per share, for a stated period |
+| Challenging and tricky | 20 | Quarterly results, the database itself, and the DIVFEX hand-checked set | Harder questions that show the level of the model (see below) |
 
-**Challenging and tricky** mixes seven kinds of question evenly:
+**Challenging and tricky** has two parts. About three in five are written by the model; the rest are made by
+rules from the database, because they need facts that only the database can confirm:
 
-| Kind | Example | A reply passes when it… |
-|---|---|---|
-| Calculation | "…by how much did the revenue for the current quarter change compared with the same quarter of the preceding year?" | gives the change amount **and** says whether it went up or down |
-| Wrong premise | "…why did the revenue **fall**…?" when it actually rose | says it did not fall (or rose) **and** gives the current figure |
-| Loss trap | "…how much profit was made for the current quarter?" when the company made a loss | gives the amount **and** says it was a loss |
-| Not in the data | Asks about a period ten years after the real one, for example 31 Mar 2036 | says the data is not available instead of making up a number |
-| Two-step lookup | "What is the Bursa Malaysia stock code of the company whose stock short name is VERSATL?" | gives the code |
-| Reverse lookup | "Which company has the Bursa Malaysia stock code 5022?" | names the company |
-| Hand-checked DIVFEX | 21 written-by-hand questions: trick questions, calculations, financial periods, facts from the annual report, and questions the data cannot answer | contains what the hand-written key asks for |
+| Kind | Made by | Example | A reply passes when it… |
+|---|---|---|---|
+| Calculation | model | "By what percentage did the revenue of X change in the quarter ended 30 Jun 2026 against a year earlier?" | gives the result. The tool works the result out again from the two figures in the document and keeps the question only if the model's answer matches. |
+| Comparison | model | "Which period had the higher profit before tax for X: the quarter ended 31 Dec 2025 or a year earlier?" | gives the figure of the higher (or lower) one |
+| Wrong premise | rules | "…why did the revenue **fall**…?" when it actually rose | says it did not fall (or rose) **and** gives the current figure |
+| Loss trap | rules | "…how much profit was made for the current quarter?" when the company made a loss | gives the amount **and** says it was a loss |
+| Not in the data | rules | Asks about a period ten years after the real one, for example 31 Mar 2036 | says the data is not available instead of making up a number |
+| Hand-checked DIVFEX | by hand | 21 written-by-hand questions: trick questions, calculations, financial periods and facts from the annual report | contains what the hand-written key asks for |
 
-**How questions are picked**
+Wrong-premise questions are made by rules, not by the model: in tests the model wrote "revenue did not fall"
+for companies whose revenue did fall.
 
-- Every click draws a **new random set**, so two batches rarely share questions.
-- All companies, DIVFEX included, are one pool. Questions are spread over as many companies as possible:
-  one per company first, then a second if more are needed. ETFs allow up to 6–7 per fund, because there are
-  only a few funds.
-- Inside a type, the kinds of question take turns. For example, "Warrants and ETFs" gives about half warrant
-  questions and half ETF questions.
-- Financial results come only from quarterly reports in Ringgit that were not later amended. Questions with
-  conflicting answers in the data are left out.
-- Before a batch is saved, every question taken from a Bursa announcement is checked again: the figure and the
-  company name must appear in the announcement text, and the right answer must pass the checker.
+**How questions are made and checked**
 
-Making questions takes a few seconds to a minute. If the database cannot supply enough questions of one type,
-the job stops with a message such as *"Only 160 of the 400 Warrants and ETFs questions needed were found. Ask
-for fewer."* The Warrants and ETFs type has about 160 questions in total. The other types have hundreds or
-thousands.
+1. The tool picks random documents of the right kind (up to about 20,000 characters each), spread over the
+   sources in the table. Documents whose company label does not match the text are skipped.
+2. The model reads a whole document and writes three draft questions, each with a short answer, 1–3 **keys**
+   (the figures, dates or names a correct reply must contain) and the line of the document it used.
+3. Each draft must pass every check below, or it is thrown away:
+   - It names the company and a year that appears in the document. Questions that say "this announcement" or
+     "the above" are thrown away.
+   - Every key appears in the document. Keys that only repeat the question, single digits, zero, very long
+     decimals and lowercase phrases (such as "current year to date") are not used as keys.
+   - The model's own answer passes the automatic checker.
+   - It is not a repeat of a question already in the batch.
+   - **Blind second answer**: the model answers the question again from the document *without* seeing the
+     answer. If that reply does not pass the checker, the question is unclear and is thrown away.
+4. At most two questions come from one document and two from one company.
+
+About half of the drafts are thrown away. With the 80B model, 10 questions take about 1 minute, so 100 take
+about 8–10 minutes. The progress bar under the button shows how many are made and how many were thrown away.
+**Stop** saves the questions made so far as a smaller batch.
+
+The model on port 8090 answers one request at a time and is shared. While a batch is being made, other users
+of the model (including the chatbot, if it uses the same model) are slower. Avoid making questions while a
+chatbot test is running.
+
+Some wrong questions can still get through. When a chatbot reply looks right but fails, check the question in
+the batch's `answers.csv` (it has the document id and the line used) and mark the reply in tab 3.
+
+If the database runs out of good documents for a type, the job stops with a message such as *"Only 35 of the
+40 Financial questions passed the checks. Ask for fewer."*
 
 #### Batch folders
 
@@ -143,13 +172,14 @@ it was made: `B20261201-143005` means 1 Dec 2026 at 14:30:05.
 ```
 batches/B20261201-143005/
     questions.csv   id, category, question
-    answers.csv     id, question, answer, source
+    answers.csv     id, question, answer, source, document_id, quote
     set.json        the same questions with the checker's accepted answer forms (used by the tool)
 ```
 
 - Questions are sorted by type, and the **category** column holds the type name.
-- `answers.csv` puts each question next to its right answer and its source (the Bursa announcement
-  reference or database table), so you can look anything up in one file. Both CSV files open in Excel.
+- `answers.csv` puts each question next to its right answer, its source (document type, `document_id` and
+  file name), and the **quote**: the line of the document that holds the answer. To check a question, look up
+  the `document_id` in `divfex.documents` / `divfex.chunks`. Both CSV files open in Excel.
 - The **Question batches** list on tab 1 shows every batch: code, number of questions, the mix of types,
   when it was made and the full folder path. Each row has buttons:
   - **Questions** and **Answers** download the CSV files. Use these from another PC.
@@ -222,10 +252,11 @@ Results are saved as `results/<batch code>_<host>_<port>_<date-time>.csv`.
 **By category** shows the pass rate for each question type, so you can see where the model is strong or
 weak.
 
-**Answers** shows every question with its result, the right answer, the chatbot reply and the time taken.
+**Answers** shows every question with its result, the right answer, the chatbot reply, the model's second
+opinion and the time taken.
 
-- **Show** filters by All, Failed, Passed, Errors, or Marked by hand. **Search** looks in the question,
-  the right answer and the reply.
+- **Show** filters by All, Failed, Passed, Errors, Marked by hand, or Model says correct. **Search** looks in
+  the question, the right answer and the reply.
 - Click a row to see the full text.
 - Tick rows, then press **Mark correct**, **Mark wrong** or **Clear mark** to overrule the checker. Marks are
   saved next to the results file and are included in the report.
@@ -237,6 +268,21 @@ weak.
 | PASS* | The checker failed it, but you marked it correct |
 | FAIL* | The checker passed it, but you marked it wrong |
 | ERROR | No answer from the chatbot |
+
+#### Second opinion on FAILs
+
+The automatic checker fails good replies that are worded differently from the keys. **Second opinion on
+FAILs** asks the question model to read each FAIL (only those, not yet marked by hand): the question, the
+right answer and the chatbot reply. It answers *Looks correct*, *Looks wrong* or *Unsure*, with a one-line
+reason, in the **Model says** column. Each check takes about 2 seconds.
+
+The second opinion **never changes the score**. To review quickly, pick **Show: Model says correct**, read
+each one, then tick the ones you agree with and press **Mark correct**. The opinions are saved next to the
+results file, so pressing the button again checks only the FAILs that have no opinion yet.
+
+The model only advises, because a model judge can give different answers on different runs, can be talked
+into passing a confident wrong reply, and rates its own writing too kindly if the chatbot runs on the same
+model.
 
 ---
 
@@ -260,6 +306,8 @@ A reply passes when it contains **at least one form from every group**.
 The checker is strict on purpose, especially for **Challenging and tricky** questions. In the last example
 above, the reply finds both figures but never works out the change, which is what the question asks. When you
 think a reply is good enough anyway, mark it correct in tab 3: it shows as PASS* and counts in *After review*.
+The checker itself uses no model. The model's [second opinion](#second-opinion-on-fails) only helps you find
+replies worth marking.
 
 ---
 
@@ -274,9 +322,11 @@ so `batches/` and `results/` are never uploaded.
 | Database login (plain text, standard libpq password file) | `~/.pgpass` | `%APPDATA%\postgresql\pgpass.conf` |
 | Database host, port, name and user | `~/.config/librechat_qa/web_db.json` | `%APPDATA%\librechat_qa\web_db.json` |
 | Chatbot API keys and agent, one file per port (plain text) | `~/.config/librechat_qa/` | `%APPDATA%\librechat_qa\` |
+| Question model address and name | `~/.config/librechat_qa/web_model.json` | `%APPDATA%\librechat_qa\web_model.json` |
 | Question batches | `batches/` in the tool folder | same |
 | Run results (CSV) | `results/` in the tool folder | same |
 | Hand marks | `results/<results file>.csv.review.json` | same |
+| Model second opinions | `results/<results file>.csv.model.json` | same |
 
 Keep the server on a trusted network: the database password and API keys are plain text in the user profile
 of whoever runs `web_app.py`.
@@ -321,8 +371,9 @@ python run_test.py
 | `web_app.py` | The web version: login, the JSON API behind the page, batch folders, runs, reports |
 | `web/index.html`, `web/app.js`, `web/app.css` | The web page |
 | `qa_tool.py`, `QA Tool.bat` | The desktop app and its starter |
+| `make_qa_llm.py` | The web version's question maker: picks documents, asks the question model, runs the checks, and the second opinion |
 | `make_qa.py`, `qa_set.json` | DIVFEX questions: figures from `divfex.financials`, plus the 26 hand-checked questions |
-| `make_qa_other.py` | Questions from other companies' Bursa announcements, the challenging and tricky kinds, and the random picker |
+| `make_qa_other.py` | Rule-made questions from Bursa announcements (used by the desktop app, and for the wrong-premise, loss-trap and not-in-the-data questions) |
 | `run_test.py` | Sends questions to the LibreChat Agents API, saves replies, and also works as the command line runner |
 | `score.py` | The automatic checker |
 | `tool_report.py` | Builds the report (HTML; the desktop app turns it into a PDF through Edge) |
@@ -342,10 +393,12 @@ python test_tool.py
 python test_web.py
 ```
 
-`test_web.py` starts the web server on a free port with temporary folders and a fake chatbot. It checks login,
-making batches of each type, downloads, blocked file paths, running and continuing a run, marking by hand,
-and the report. It also checks the random picker and the challenging and tricky questions against a sample
-announcement.
+`test_web.py` needs no database or model. It checks every question check in `make_qa_llm.py` against a sample
+announcement (good questions pass; vague, unnamed, made-up and miscalculated ones are thrown away) and the
+making loop with a fake model. Then it starts the web server on a free port with temporary folders, a fake
+model and a fake chatbot, and checks login, the question model settings, making batches of each type,
+downloads, blocked file paths, running and continuing a run, marking by hand, the second opinion and the
+report.
 
 `dune_comments.py` rejects code comments in changed lines. It runs as a Claude Code stop hook
 (`.claude/settings.json`) and as a git pre-commit hook (`python dune_comments.py --commit`).

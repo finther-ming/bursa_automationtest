@@ -109,6 +109,7 @@ async function start() {
     $("#login-view").hidden = true;
     $("#app-view").hidden = false;
     fillDb(s.db);
+    fillModel(s.model);
     fillTypes(s.types);
     fillBatches(s.batches);
     $("#bot-host").value = localStorage.getItem("qa.host") || "192.168.100.130";
@@ -140,6 +141,27 @@ function dbBody() {
     user: $("#db-user").value.trim(),
     password: $("#db-password").value,
   };
+}
+
+function fillModel(m) {
+  $("#model-url").value = m.url || "";
+  $("#model-name").value = m.model || "";
+}
+
+function modelBody() {
+  return { url: $("#model-url").value.trim(), model: $("#model-name").value.trim() };
+}
+
+async function checkModel(button, path) {
+  await busy(button, async () => {
+    say("#model-result", "Checking the model...", "info");
+    const r = await api(path, modelBody());
+    say("#model-result", `Ready: ${r.model}`, "ok");
+    chip("#model-status", "Ready", "ok");
+  }, (err) => {
+    say("#model-result", err.message, "error");
+    chip("#model-status", "Not ready", "bad");
+  });
 }
 
 function fillTypes(types) {
@@ -333,6 +355,37 @@ async function pollJobs() {
   const mine = jobs.filter((j) => j.kind === "run" && state.mine.has(j.id));
   const running = mine.find((j) => j.status === "running");
   renderProgress(running || mine.find((j) => j.id === state.watch), Boolean(running));
+  renderMake(jobs.find((j) => j.kind === "make" && j.status === "running"));
+  renderJudge(jobs.find((j) => j.kind === "judge" && j.status === "running"));
+}
+
+function stopButton(job, small) {
+  return el("button", {
+    class: small ? "btn small" : "btn", type: "button", text: "Stop",
+    onclick: (e) => busy(e.currentTarget, () => api("/api/jobs/stop", { id: job.id })),
+  });
+}
+
+function renderMake(job) {
+  const box = $("#make-progress");
+  $("#make-btn").disabled = Boolean(job);
+  box.hidden = !job;
+  if (!job) return;
+  const pct = job.total ? Math.round((100 * job.done) / job.total) : 0;
+  box.replaceChildren(...[
+    el("p", { class: "progress-count" }, el("b", { text: `${job.done} / ${job.total || "?"}` }), ` questions made (${pct}%)`),
+    el("div", {
+      class: "bar big", role: "progressbar", "aria-valuemin": 0, "aria-valuemax": job.total || 1, "aria-valuenow": job.done,
+      "aria-label": "Questions made",
+    }, el("span", { style: `width:${pct}%` })),
+    job.log ? el("p", { class: "muted small", text: job.log }) : null,
+    el("div", { class: "actions" }, stopButton(job)),
+  ].filter(Boolean));
+}
+
+function renderJudge(job) {
+  $("#r-judge").disabled = Boolean(job);
+  if (job) say("#r-judge-status", `The model is checking the failed answers: ${job.done} / ${job.total || "?"} done`, "info");
 }
 
 function lockCompare(locked) {
@@ -362,10 +415,7 @@ function renderProgress(job, locked) {
     }, el("span", { style: `width:${pct}%` })),
     job.error ? el("p", { class: "error-text", text: job.error }) : null,
     el("div", { class: "actions" },
-      running ? el("button", {
-        class: "btn", type: "button", text: "Stop",
-        onclick: (e) => busy(e.currentTarget, () => api("/api/jobs/stop", { id: job.id })),
-      }) : null,
+      running ? stopButton(job) : null,
       !running && job.results ? el("button", {
         class: "btn btn-cta", type: "button", text: "See the answers in tab 3",
         onclick: () => { localStorage.setItem("qa.results", job.results); showTab("compare"); },
@@ -378,13 +428,19 @@ function renderProgress(job, locked) {
 }
 
 function finished(job) {
+  if (job.kind === "judge") {
+    if (state.view && state.view.name === job.results) openResults(job.results);
+    if (job.status === "failed") say("#r-judge-status", job.error, "error");
+    else say("#r-judge-status", `Done: the model thinks ${job.passed} of the ${job.done} failed answers it checked look correct.`, "ok");
+    return;
+  }
   if (job.status === "failed") {
     toast(`${job.label}: ${job.error}`, "error");
     if (job.kind === "make") say("#make-result", job.error, "error");
     return;
   }
   if (job.kind === "make") {
-    say("#make-result", job.log || "Done.", "ok");
+    say("#make-result", job.log || "Done.", job.status === "finished" ? "ok" : "info");
     api("/api/batches").then((batches) => fillBatches(batches, job.results));
   } else {
     toast(`Finished: ${job.passed}/${job.done} passed. Open it in tab 3.`, "ok");
@@ -409,10 +465,7 @@ function renderRuns(jobs) {
       el("div", { class: "run-meta" },
         el("span", { text: `${job.done}/${job.total || "?"} asked, ${job.passed} passed, started ${job.started}` }),
         job.error ? el("span", { class: "error-text", text: job.error }) : null,
-        job.status === "running" ? el("button", {
-          class: "btn small", type: "button", text: "Stop",
-          onclick: (e) => busy(e.currentTarget, () => api("/api/jobs/stop", { id: job.id })),
-        }) : null,
+        job.status === "running" ? stopButton(job, true) : null,
         job.results && job.status !== "running" ? el("button", {
           class: "btn small btn-blue", type: "button", text: "Open results",
           onclick: () => { localStorage.setItem("qa.results", job.results); showTab("compare"); },
@@ -434,6 +487,7 @@ async function loadResults() {
 
 async function openResults(name) {
   localStorage.setItem("qa.results", name || "");
+  if (!$("#r-judge").disabled) say("#r-judge-status", "");
   state.marked.clear();
   state.open.clear();
   state.view = name ? await api(`/api/results/view?name=${encodeURIComponent(name)}`) : null;
@@ -487,15 +541,22 @@ function renderCompare() {
     passed,
     errors: (r) => r.verdict === "ERROR",
     marked: (r) => r.marked,
+    model: (r) => !passed(r) && r.model && r.model.verdict === "correct",
   }[show];
   const shown = rows.filter((r) => keep(r) && (!text || `${r.question} ${r.expected} ${r.reply}`.toLowerCase().includes(text)));
   $("#r-count").textContent = n ? `${shown.length} of ${n} shown` : "";
   const body = $("#r-body");
   body.replaceChildren();
-  if (!shown.length) body.append(el("tr", {}, el("td", { class: "empty", colspan: 8, text: n ? "No answers match these filters." : "Pick a results file above." })));
+  if (!shown.length) body.append(el("tr", {}, el("td", { class: "empty", colspan: 9, text: n ? "No answers match these filters." : "Pick a results file above." })));
   for (const r of shown) {
     const kind = r.verdict === "ERROR" ? "warn" : passed(r) ? "ok" : "bad";
     const title = { "PASS*": "Marked correct by hand", "FAIL*": "Marked wrong by hand", ERROR: "No answer came back" }[r.verdict];
+    const opinion = r.model ? el("div", { class: "opinion" },
+      el("span", {
+        class: `chip ${{ correct: "ok", wrong: "bad" }[r.model.verdict] || "warn"}`,
+        text: { correct: "Looks correct", wrong: "Looks wrong" }[r.model.verdict] || "Unsure",
+      }),
+      el("div", { class: "clamp small", text: r.model.reason })) : null;
     const box = el("input", { type: "checkbox", "aria-label": `Select answer ${r.id}`, checked: state.marked.has(r.id) });
     const row = el("tr", {
       class: `clickable ${state.open.has(r.id) ? "open" : ""} ${state.marked.has(r.id) ? "selected" : ""}`,
@@ -508,6 +569,7 @@ function renderCompare() {
     el("td", {}, el("div", { class: "clamp", text: r.question })),
     el("td", {}, el("div", { class: "clamp", text: r.expected })),
     el("td", {}, el("div", { class: "clamp", text: r.reply.replace(/\*/g, "") })),
+    el("td", {}, opinion),
     el("td", { class: "num", text: r.seconds.toFixed(1) }));
     box.addEventListener("click", (e) => e.stopPropagation());
     box.addEventListener("change", () => {
@@ -607,10 +669,16 @@ function wire() {
       const job = await api("/api/batches/make", { counts });
       state.mine.add(job.id);
       remember();
-      say("#make-result", "Making the questions - this takes about a minute...", "info");
+      say("#make-result", "");
+      renderMake(job);
       pollJobs();
     }, (err) => say("#make-result", err.message, "error"));
   });
+  $("#model-form").addEventListener("submit", (e) => {
+    e.preventDefault();
+    checkModel(e.submitter, "/api/model/save");
+  });
+  $("#model-test").addEventListener("click", (e) => checkModel(e.currentTarget, "/api/model/test"));
 
   $("#make-types").addEventListener("input", updateTotal);
   $("#bot-port").addEventListener("change", loadBot);
@@ -645,6 +713,14 @@ function wire() {
   $("#r-file").addEventListener("change", () => openResults($("#r-file").value).catch((err) => toast(err.message, "error")));
   $("#r-refresh").addEventListener("click", (e) => busy(e.currentTarget, loadResults));
   $("#r-show").addEventListener("change", renderCompare);
+  $("#r-judge").addEventListener("click", (e) => busy(e.currentTarget, async () => {
+    if (!state.view) throw new Error("Pick a results file first.");
+    const job = await api("/api/second-opinion", { name: state.view.name });
+    state.mine.add(job.id);
+    remember();
+    renderJudge(job);
+    pollJobs();
+  }, (err) => say("#r-judge-status", err.message, "error")));
   $("#r-search").addEventListener("input", renderCompare);
   $("#r-all").addEventListener("change", () => {
     for (const r of state.shownAnswers || []) {

@@ -219,6 +219,10 @@ main { width: min(1440px, calc(100% - 32px)); margin: 24px auto 48px; }
 .grid.two { grid-template-columns: 1fr 1fr; }
 .grid.ask { grid-template-columns: minmax(340px, 5fr) 7fr; }
 .grid > .card { margin-bottom: 22px; }
+.stack { display: grid; gap: 22px; align-content: start; margin-bottom: 22px; }
+.make-progress { margin-top: 16px; }
+.make-progress .actions { margin-top: 0; }
+.opinion { display: grid; gap: 6px; justify-items: start; }
 
 .fields { display: grid; gap: 0 14px; }
 .db-fields { grid-template-columns: 2fr 1fr 3fr 2fr; }
