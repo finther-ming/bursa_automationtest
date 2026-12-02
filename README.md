@@ -112,6 +112,12 @@ that writes its own test questions proves nothing.
 Type how many questions of each type you want, then press **Make questions**. Put 0 to leave a type out.
 The total must be between 1 and 800. The numbers you used last are remembered in your browser.
 
+**Make and run** does the whole test in one go: it makes the batch, asks every question to the chatbot
+(the host and port in tab 2, with its saved API key and agent), and opens the answers in tab 3 when the
+chatbot has answered them all. Save the chatbot in tab 2 once before using it. The run is started by the
+server, so it carries on if you close the page; it shows in tab 2 under **Runs**. Stopping while the
+questions are being made saves the batch but does not ask the chatbot.
+
 | Question type | Default | Written from | What it asks |
 |---|---|---|---|
 | Factual | 40 | Bursa announcements, general announcements, notices of meetings | Dates and times of meetings, people, companies, contracts, prices, quantities, warrants and ETFs |

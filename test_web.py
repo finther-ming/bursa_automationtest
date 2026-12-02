@@ -326,6 +326,20 @@ rest = wait(data("/api/run", {"batch": second, "host": "127.0.0.1", "port": "999
 assert rest["status"] == "finished" and rest["done"] == 4 and rest["results"] == job["results"], rest
 assert len(data("/api/results/view?name=" + job["results"])["rows"]) == 7
 
+make_qa_llm.make = fake_make
+made = len(data("/api/batches"))
+status, raw, _ = call("/api/batches/make", {"counts": {"factual": 2}, "run": {"host": "127.0.0.1", "port": "9998"}})
+assert status == 400 and b"Save an API key and agent for 127.0.0.1:9998 in tab 2 first." in raw
+assert call("/api/batches/make", {"counts": {"factual": 2}, "run": "127.0.0.1:9999"})[0] == 400
+assert len(data("/api/batches")) == made
+both = wait(data("/api/batches/make", {"counts": {"factual": 2, "tricky": 1}, "run": {"host": "127.0.0.1", "port": "9999"}}))
+assert both["status"] == "finished" and both["run"] and both["log"].endswith("Asking all of them to 127.0.0.1:9999 now."), both
+ran = wait({"id": both["run"]})
+assert ran["status"] == "finished" and ran["done"] == ran["total"] == 3, ran
+assert ran["results"].startswith(both["results"] + "_127.0.0.1_9999_")
+assert len(data("/api/results/view?name=" + ran["results"])["rows"]) == 3
+assert "run" not in wait(data("/api/batches/make", {"counts": {"factual": 1}}))
+
 data("/api/logout", {})
 assert call("/api/batches")[0] == 401
 server.shutdown()

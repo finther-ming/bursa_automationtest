@@ -252,6 +252,10 @@ def api_make(h, q, b):
     total = sum(counts.values())
     if not 1 <= total <= MAX_QUESTIONS:
         raise ValueError(f"The total must be from 1 to {MAX_QUESTIONS} questions.")
+    run = b.get("run")
+    if run is not None and not isinstance(run, dict):
+        raise ValueError("Give the chatbot host and port to ask the questions to.")
+    chatbot = chatbot_config(run) if run else None
     if make_lock.locked():
         raise ValueError("Questions are already being made. Please wait for that to finish.")
     settings = load_model_settings()
@@ -273,6 +277,10 @@ def api_make(h, q, b):
             job["results"] = folder.name
             job["log"] = (f"{done}: batch {folder.name} with {len(items)} questions, in {folder}. "
                           f"{sum(thrown.values())} model questions were thrown away by the checks.")
+            if chatbot and not job["stop"].is_set():
+                host, port, cfg = chatbot
+                job["run"] = start_run(host, port, cfg, batch_items(folder), new_results(folder, host, port))["id"]
+                job["log"] += f" Asking all of them to {host}:{port} now."
 
     return public(start_job("make", f"Make {total} questions", work))
 
@@ -325,23 +333,19 @@ def api_chatbot_save(h, q, b):
     return api_chatbot(h, {"port": port}, b)
 
 
-def api_run(h, q, b):
+def chatbot_config(b):
     host, port = check_host(b.get("host")), check_port(b.get("port"))
     cfg = run_test.load_config(port)
     if not cfg:
-        raise ValueError("Save an API key and agent for this port first.")
-    ids = {int(i) for i in b.get("ids") or []}
-    if b.get("continue"):
-        path = results_file(b["continue"])
-        m = tool_report.RUN_NAME.match(path.stem)
-        folder, done = batch_dir(m["set"] if m else ""), run_test.answered(path)
-        chosen = [it for it in batch_items(folder) if (not ids or it["id"] in ids) and it["id"] not in done]
-    else:
-        folder = batch_dir(b.get("batch"))
-        chosen = [it for it in batch_items(folder) if not ids or it["id"] in ids]
-        path = RESULTS_DIR / f"{folder.name}_{host}_{port}_{time.strftime('%Y%m%d-%H%M%S')}.csv"
-    if not chosen:
-        raise ValueError("No questions left to ask.")
+        raise ValueError(f"Save an API key and agent for {host}:{port} in tab 2 first.")
+    return host, port, cfg
+
+
+def new_results(folder, host, port):
+    return RESULTS_DIR / f"{folder.name}_{host}_{port}_{time.strftime('%Y%m%d-%H%M%S')}.csv"
+
+
+def start_run(host, port, cfg, chosen, path):
     base = run_test.base_url(host, port)
 
     def work(job):
@@ -352,7 +356,24 @@ def api_run(h, q, b):
 
         run_test.run(base, cfg, chosen, path, on_result, job["stop"].is_set)
 
-    return public(start_job("run", f"{len(chosen)} question(s) to {host}:{port} ({cfg['model']})", work))
+    return start_job("run", f"{len(chosen)} question(s) to {host}:{port} ({cfg['model']})", work)
+
+
+def api_run(h, q, b):
+    host, port, cfg = chatbot_config(b)
+    ids = {int(i) for i in b.get("ids") or []}
+    if b.get("continue"):
+        path = results_file(b["continue"])
+        m = tool_report.RUN_NAME.match(path.stem)
+        folder, done = batch_dir(m["set"] if m else ""), run_test.answered(path)
+        chosen = [it for it in batch_items(folder) if (not ids or it["id"] in ids) and it["id"] not in done]
+    else:
+        folder = batch_dir(b.get("batch"))
+        chosen = [it for it in batch_items(folder) if not ids or it["id"] in ids]
+        path = new_results(folder, host, port)
+    if not chosen:
+        raise ValueError("No questions left to ask.")
+    return public(start_run(host, port, cfg, chosen, path))
 
 
 def api_jobs(h, q, b):

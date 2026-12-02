@@ -11,6 +11,7 @@ const state = {
   jobs: new Map(),
   mine: new Set(JSON.parse(localStorage.getItem("qa.mine") || "[]")),
   lastRun: localStorage.getItem("qa.lastRun") || "",
+  follow: localStorage.getItem("qa.follow") || "",
   watch: null,
   poll: null,
 };
@@ -81,6 +82,7 @@ async function busy(button, work, onError = (e) => toast(e.message, "error")) {
 function remember() {
   localStorage.setItem("qa.mine", JSON.stringify([...state.mine].slice(-30)));
   localStorage.setItem("qa.lastRun", state.lastRun);
+  localStorage.setItem("qa.follow", state.follow);
 }
 
 function showLogin() {
@@ -369,6 +371,7 @@ function stopButton(job, small) {
 function renderMake(job) {
   const box = $("#make-progress");
   $("#make-btn").disabled = Boolean(job);
+  $("#make-run-btn").disabled = Boolean(job);
   box.hidden = !job;
   if (!job) return;
   const pct = job.total ? Math.round((100 * job.done) / job.total) : 0;
@@ -442,8 +445,21 @@ function finished(job) {
   if (job.kind === "make") {
     say("#make-result", job.log || "Done.", job.status === "finished" ? "ok" : "info");
     api("/api/batches").then((batches) => fillBatches(batches, job.results));
+    if (job.run) {
+      state.mine.add(job.run);
+      state.follow = job.run;
+      remember();
+      showTab("ask");
+    }
   } else {
     toast(`Finished: ${job.passed}/${job.done} passed. Open it in tab 3.`, "ok");
+    if (job.id === state.follow && job.results) {
+      state.follow = "";
+      remember();
+      lockCompare(false);
+      localStorage.setItem("qa.results", job.results);
+      showTab("compare");
+    }
   }
 }
 
@@ -665,8 +681,11 @@ function wire() {
       }
       const total = Object.values(counts).reduce((a, b) => a + b, 0);
       if (total < 1 || total > 800) throw new Error(`The total must be from 1 to 800 questions (now ${total}).`);
+      const run = e.submitter && e.submitter.id === "make-run-btn";
+      const { host, port } = botBody();
+      if (run && !window.confirm(`Make ${total} questions, then ask all of them to ${host}:${port}?`)) return;
       localStorage.setItem("qa.counts", JSON.stringify(counts));
-      const job = await api("/api/batches/make", { counts });
+      const job = await api("/api/batches/make", { counts, run: run ? { host, port } : undefined });
       state.mine.add(job.id);
       remember();
       say("#make-result", "");
