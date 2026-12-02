@@ -336,6 +336,7 @@ tr.open .clamp { display: block; -webkit-line-clamp: unset; white-space: pre-wra
 .progress-card { border: 3px solid var(--blue); scroll-margin-top: 110px; }
 .progress-count { margin: 0 0 12px; font-size: 18px; }
 .progress-count b { font-size: 30px; margin-right: 6px; }
+.eta { margin: 10px 0 0; font-weight: 600; }
 .bar.big { height: 24px; margin-bottom: 14px; }
 .runs { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 12px; max-height: 420px; overflow: auto; }
 .run { padding: 12px 14px; border-radius: var(--radius-sm); background: #F7F6FD; box-shadow: var(--well); }

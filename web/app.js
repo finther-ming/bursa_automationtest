@@ -346,6 +346,30 @@ function stopButton(job, small) {
   });
 }
 
+function howLong(seconds) {
+  const minutes = Math.round(seconds / 60);
+  if (minutes < 1) return "less than a minute";
+  if (minutes < 60) return `about ${minutes} min`;
+  return `about ${Math.floor(minutes / 60)} h ${minutes % 60} min`;
+}
+
+function clockIn(seconds) {
+  return new Date(Date.now() + seconds * 1000).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
+}
+
+function etaText(job, what) {
+  if (job.status !== "running") return "";
+  if (job.eta == null) return "Working out how long this will take...";
+  return `${what} should be done around ${clockIn(job.eta)} (${howLong(job.eta)} left).`;
+}
+
+function askingText(job) {
+  if (!job.asking) return "";
+  if (job.ask_each == null || job.eta == null) return `Then the questions go to ${job.asking}; that time shows once asking starts.`;
+  const ask = job.total * job.ask_each;
+  return `Asking ${job.asking} should then be done around ${clockIn(job.eta + ask)} (${howLong(ask)} more, going by the last run to that port).`;
+}
+
 function renderMake(job) {
   const box = $("#make-progress");
   $("#make-btn").disabled = Boolean(job);
@@ -359,6 +383,8 @@ function renderMake(job) {
       class: "bar big", role: "progressbar", "aria-valuemin": 0, "aria-valuemax": job.total || 1, "aria-valuenow": job.done,
       "aria-label": "Questions made",
     }, el("span", { style: `width:${pct}%` })),
+    el("p", { class: "eta", text: etaText(job, "Making the questions") }),
+    askingText(job) ? el("p", { class: "eta", text: askingText(job) }) : null,
     job.log ? el("p", { class: "muted small", text: job.log }) : null,
     el("div", { class: "actions" }, stopButton(job)),
   ].filter(Boolean));
@@ -366,7 +392,7 @@ function renderMake(job) {
 
 function renderJudge(job) {
   $("#r-judge").disabled = Boolean(job);
-  if (job) say("#r-judge-status", `The model is checking the failed answers: ${job.done} / ${job.total || "?"} done`, "info");
+  if (job) say("#r-judge-status", `The model is checking the failed answers: ${job.done} / ${job.total || "?"} done. ${etaText(job, "The check")}`, "info");
 }
 
 function lockCompare(locked) {
@@ -394,6 +420,7 @@ function renderProgress(job, locked) {
       class: "bar big", role: "progressbar", "aria-valuemin": 0, "aria-valuemax": job.total || 1, "aria-valuenow": job.done,
       "aria-label": "Questions done",
     }, el("span", { style: `width:${pct}%` })),
+    running ? el("p", { class: "eta", text: etaText(job, "Asking the chatbot") }) : null,
     job.error ? el("p", { class: "error-text", text: job.error }) : null,
     el("div", { class: "actions" },
       running ? stopButton(job) : null,
@@ -458,6 +485,7 @@ function renderRuns(jobs) {
       }, el("span", { style: `width:${pct}%` })),
       el("div", { class: "run-meta" },
         el("span", { text: `${job.done}/${job.total || "?"} asked, ${job.passed} passed, started ${job.started}` }),
+        job.status === "running" && job.eta != null ? el("span", { text: `done around ${clockIn(job.eta)}` }) : null,
         job.error ? el("span", { class: "error-text", text: job.error }) : null,
         job.status === "running" ? stopButton(job, true) : null,
         job.results && job.status !== "running" ? el("button", {

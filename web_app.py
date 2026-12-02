@@ -135,14 +135,31 @@ def load_opinions(results):
     return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
 
 
+def seconds_left(job):
+    left = job["total"] - job["done"]
+    if job["status"] != "running" or not job["total"] or left <= 0:
+        return None
+    each = (time.time() - job["t0"]) / job["done"] if job["done"] else job.get("each")
+    return round(each * left) if each else None
+
+
 def public(job):
-    return {k: v for k, v in job.items() if k != "stop"}
+    return {**{k: v for k, v in job.items() if k not in ("stop", "t0")}, "eta": seconds_left(job)}
 
 
-def start_job(kind, label, work):
+def seconds_per_question(host, port):
+    runs = sorted(RESULTS_DIR.glob(f"*_{host}_{port}_*.csv"), key=lambda p: p.stat().st_mtime, reverse=True)
+    for path in runs:
+        times = [float(r["seconds"]) for r in run_test.latest_rows(path) if r.get("seconds")]
+        if times:
+            return sum(times) / len(times)
+    return None
+
+
+def start_job(kind, label, work, **extra):
     job = {"id": secrets.token_hex(4), "kind": kind, "label": label, "status": "running", "done": 0, "total": 0,
            "passed": 0, "results": None, "error": None, "log": "", "started": time.strftime("%d %b %H:%M"),
-           "stop": threading.Event()}
+           "t0": time.time(), "stop": threading.Event(), **extra}
     jobs[job["id"]] = job
 
     def target():
@@ -255,7 +272,8 @@ def api_make(h, q, b):
                 job["run"] = start_run(host, port, cfg, batch_items(folder), new_results(folder, host, port))["id"]
                 job["log"] += f" Asking all of them to {host}:{port} now."
 
-    return public(start_job("make", f"Make {total} questions", work))
+    asking = {"asking": f"{chatbot[0]}:{chatbot[1]}", "ask_each": seconds_per_question(*chatbot[:2])} if chatbot else {}
+    return public(start_job("make", f"Make {total} questions", work, **asking))
 
 
 def api_batches(h, q, b):
@@ -329,7 +347,8 @@ def start_run(host, port, cfg, chosen, path):
 
         run_test.run(base, cfg, chosen, path, on_result, job["stop"].is_set)
 
-    return start_job("run", f"{len(chosen)} question(s) to {host}:{port} ({cfg['model']})", work)
+    return start_job("run", f"{len(chosen)} question(s) to {host}:{port} ({cfg['model']})", work,
+                     each=seconds_per_question(host, port))
 
 
 def api_run(h, q, b):
