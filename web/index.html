@@ -59,7 +59,6 @@
   <main id="main">
     <section id="panel-questions" class="panel" role="tabpanel" aria-labelledby="tab-questions">
       <div class="grid two">
-        <div class="stack">
         <form id="db-form" class="clay card" novalidate>
           <div class="card-head">
             <h2>Database connection</h2>
@@ -81,21 +80,6 @@
           </div>
           <p id="db-result" class="result" aria-live="polite"></p>
         </form>
-
-        <form id="model-form" class="clay card" novalidate>
-          <div class="card-head">
-            <h2>Question model</h2>
-            <span id="model-status" class="chip"></span>
-          </div>
-          <div class="field"><label for="model-url">Address</label><input id="model-url" required autocomplete="off" spellcheck="false"></div>
-          <div class="field"><label for="model-name">Model</label><input id="model-name" required autocomplete="off" spellcheck="false"></div>
-          <div class="actions">
-            <button class="btn btn-blue" type="submit">Save and test</button>
-            <button id="model-test" class="btn" type="button">Test</button>
-          </div>
-          <p id="model-result" class="result" aria-live="polite"></p>
-        </form>
-        </div>
 
         <form id="make-form" class="clay card" novalidate>
           <div class="card-head"><h2>Make a question set</h2></div>

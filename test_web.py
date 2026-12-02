@@ -179,7 +179,6 @@ def fake_make(counts, settings, seed, progress, should_stop):
 
 
 make_qa_llm.make = fake_make
-make_qa_llm.models = lambda s: ["m1", "m2"] if s["url"] == "http://model.test/v1" else []
 opinions = []
 make_qa_llm.second_opinion = lambda s, q, e, r: opinions.append(q) or {"verdict": "correct" if len(opinions) % 2 else "wrong", "reason": "r"}
 
@@ -228,7 +227,6 @@ assert call("/")[0] == 200 and b"Chatbot QA Tool" in call("/")[1]
 assert call("/app.js")[0] == 200 and call("/app.css")[0] == 200
 assert call("/api/batches")[0] == 401
 assert call("/report?name=" + run_name)[0] == 401
-assert call("/api/model/test", {})[0] == 401
 assert call("/api/login", {"password": "wrong"})[0] == 401
 status, _, headers = call("/api/login", {"password": "test-password-1"})
 assert status == 200 and "HttpOnly" in headers["Set-Cookie"] and "SameSite=Strict" in headers["Set-Cookie"]
@@ -238,16 +236,9 @@ state = data("/api/state")
 assert state["batches"] == [] and data("/api/batches") == []
 assert state["types"] == [{"key": "factual", "label": "Factual", "default": 40}, {"key": "financial", "label": "Financial", "default": 40},
                           {"key": "tricky", "label": "Challenging and tricky", "default": 20}]
-assert state["model"] == make_qa_llm.DEFAULT
-for bad in ({"url": "ftp://x/v1", "model": "m1"}, {"url": "http://a b/v1", "model": "m1"}, {"url": "http://model.test/v1", "model": ""},
-            {"url": "http://model.test/v1?x=1", "model": "m1"}):
-    assert call("/api/model/save", bad)[0] == 400, bad
-status, raw, _ = call("/api/model/test", {"url": "http://model.test/v1", "model": "m3"})
-assert status == 400 and b"no model named m3" in raw and b"m1, m2" in raw
-assert not web_app.MODEL_FILE.exists()
-assert data("/api/model/save", {"url": "http://model.test/v1/", "model": "m1"}) == {"model": "m1"}
-assert data("/api/state")["model"] == {"url": "http://model.test/v1", "model": "m1"}
-assert data("/api/model/test", {}) == {"model": "m1"}
+assert "model" not in state and web_app.load_model_settings() == make_qa_llm.DEFAULT
+assert call("/api/model/save", {"url": "http://model.test/v1", "model": "m1"})[0] == 404
+web_app.MODEL_FILE.write_text(json.dumps({"url": "http://model.test/v1", "model": "m1"}), encoding="utf-8")
 
 for bad in ({"counts": {"factual": 0}}, {"counts": {"factual": "50"}}, {"counts": {"factual": 801}}, {"counts": {"other": 5}},
             {"counts": {"dates": 2}}, {"counts": {"factual": -1, "tricky": 5}}, {"counts": {"tricky": True}}, {"counts": 5}, {}):

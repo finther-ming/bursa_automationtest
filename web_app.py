@@ -84,17 +84,6 @@ def load_model_settings():
     return make_qa_llm.DEFAULT | saved
 
 
-def check_model(b):
-    url = str(b.get("url") or "").strip().rstrip("/")
-    parts = urlparse(url)
-    if parts.scheme not in ("http", "https") or not HOST.fullmatch(parts.hostname or "") or parts.query or parts.fragment:
-        raise ValueError("The model address must look like http://127.0.0.1:8090/v1.")
-    model = str(b.get("model") or "").strip()
-    if not 0 < len(model) <= 200:
-        raise ValueError("Fill in the model name.")
-    return {"url": url, "model": model}
-
-
 def check_host(value):
     value = str(value or "").strip()
     if not HOST.fullmatch(value):
@@ -179,8 +168,7 @@ def view(path):
 def api_state(h, q, b):
     s = load_db_settings()
     types = [{"key": t, "label": make_qa_llm.TYPES[t], "default": default} for t, default in QUESTION_TYPES.items()]
-    return {"db": {**s, "saved": db_password_saved(s)}, "batches": api_batches(h, q, b), "types": types,
-            "model": load_model_settings()}
+    return {"db": {**s, "saved": db_password_saved(s)}, "batches": api_batches(h, q, b), "types": types}
 
 
 def api_db_save(h, q, b):
@@ -209,21 +197,6 @@ def write_csv(path, columns, items):
         w = csv.writer(f)
         w.writerow(columns)
         w.writerows([it.get(c) for c in columns] for it in items)
-
-
-def api_model_test(h, q, b):
-    settings = check_model(b) if b.get("url") else load_model_settings()
-    names = make_qa_llm.models(settings)
-    if settings["model"] not in names:
-        raise ValueError(f"The model server answers, but it has no model named {settings['model']}. It has: {', '.join(names) or 'none'}.")
-    return {"model": settings["model"]}
-
-
-def api_model_save(h, q, b):
-    settings = check_model(b)
-    MODEL_FILE.parent.mkdir(parents=True, exist_ok=True)
-    MODEL_FILE.write_text(json.dumps(settings), encoding="utf-8")
-    return api_model_test(h, q, settings)
 
 
 def save_batch(items):
@@ -475,8 +448,6 @@ ROUTES = {
     ("GET", "/api/results/view"): api_view,
     ("POST", "/api/review"): api_review,
     ("POST", "/api/second-opinion"): api_second_opinion,
-    ("POST", "/api/model/save"): api_model_save,
-    ("POST", "/api/model/test"): api_model_test,
     ("GET", "/report"): page_report,
     ("GET", "/download"): page_download,
 }

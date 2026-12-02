@@ -111,7 +111,6 @@ async function start() {
     $("#login-view").hidden = true;
     $("#app-view").hidden = false;
     fillDb(s.db);
-    fillModel(s.model);
     fillTypes(s.types);
     fillBatches(s.batches);
     $("#bot-host").value = localStorage.getItem("qa.host") || "192.168.100.130";
@@ -143,27 +142,6 @@ function dbBody() {
     user: $("#db-user").value.trim(),
     password: $("#db-password").value,
   };
-}
-
-function fillModel(m) {
-  $("#model-url").value = m.url || "";
-  $("#model-name").value = m.model || "";
-}
-
-function modelBody() {
-  return { url: $("#model-url").value.trim(), model: $("#model-name").value.trim() };
-}
-
-async function checkModel(button, path) {
-  await busy(button, async () => {
-    say("#model-result", "Checking the model...", "info");
-    const r = await api(path, modelBody());
-    say("#model-result", `Ready: ${r.model}`, "ok");
-    chip("#model-status", "Ready", "ok");
-  }, (err) => {
-    say("#model-result", err.message, "error");
-    chip("#model-status", "Not ready", "bad");
-  });
 }
 
 function fillTypes(types) {
@@ -693,11 +671,6 @@ function wire() {
       pollJobs();
     }, (err) => say("#make-result", err.message, "error"));
   });
-  $("#model-form").addEventListener("submit", (e) => {
-    e.preventDefault();
-    checkModel(e.submitter, "/api/model/save");
-  });
-  $("#model-test").addEventListener("click", (e) => checkModel(e.currentTarget, "/api/model/test"));
 
   $("#make-types").addEventListener("input", updateTotal);
   $("#bot-port").addEventListener("change", loadBot);

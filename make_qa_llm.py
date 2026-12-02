@@ -106,15 +106,6 @@ def chat(settings, messages, out_schema=None, max_tokens=1500):
     return json.loads(content) if out_schema else content
 
 
-def models(settings):
-    try:
-        r = requests.get(settings["url"].rstrip("/") + "/models", timeout=15)
-        r.raise_for_status()
-    except requests.RequestException as e:
-        raise RuntimeError(f"Could not reach the model at {settings['url']}: {why_failed(e)}.") from e
-    return [m["id"] for m in r.json().get("data", [])]
-
-
 def document_prompt(doc, task):
     return [{"role": "system", "content": SYSTEM},
             {"role": "user", "content": f"DOCUMENT from {doc['company']} ({doc['doctype']}):\n{doc['text']}\n\n---\n{task}"}]

@@ -34,8 +34,12 @@ PostgreSQL documents ──► question model ──► checks ──► batch f
 ### Requirements
 
 - Python 3.10 or newer, on Linux or Windows
-- Network access from the server to the PostgreSQL database, the LibreChat server and the question model
-  (an OpenAI-compatible server such as vLLM; on N2 it is `http://127.0.0.1:8090/v1`)
+- Network access from the server to the PostgreSQL database, the LibreChat server and the question model.
+  The question model is fixed to Qwen3-Next-80B on N2, `http://127.0.0.1:8090/v1`, so the web version is meant
+  to run on N2. To use another OpenAI-compatible model (for example when running it on a PC, where the address
+  is `http://192.168.100.130:8090/v1`), put `{"url": "<address>", "model": "<model name>"}` in `web_model.json`
+  (see [Where things are saved](#where-things-are-saved)) and restart the server. Never use the chatbot you are
+  testing: a chatbot that writes its own test questions proves nothing.
 - A browser for each user. Nothing needs to be installed on their PCs.
 
 ### Install
@@ -93,19 +97,6 @@ Logins are kept in the server's memory, so after a restart everyone logs in agai
 Fill in **Host**, **Port**, **Database** and **User**, type the **Password**, and press **Save and test**.
 The password is saved on the server, so next time leave the Password box empty. **Test connection** checks
 the saved login. The chip at the top right shows *Password saved* when a login is stored.
-
-#### Question model
-
-The model that writes the questions. **Address** is its OpenAI-compatible address and **Model** is its name.
-The defaults are the Qwen3-Next-80B model on N2: `http://127.0.0.1:8090/v1` and
-`Qwen/Qwen3-Next-80B-A3B-Instruct-FP8`. From a PC, use `http://192.168.100.130:8090/v1` instead.
-
-- **Save and test** saves both on the server and checks that the model answers.
-- **Test** checks what is typed without saving.
-- The chip shows *Ready* when the model answers and has a model with that name.
-
-Do not point this at the chatbot you are testing (for example `finther-bursa-km` on port 9882): a chatbot
-that writes its own test questions proves nothing.
 
 #### Make a question set
 
@@ -328,7 +319,7 @@ so `batches/` and `results/` are never uploaded.
 | Database login (plain text, standard libpq password file) | `~/.pgpass` | `%APPDATA%\postgresql\pgpass.conf` |
 | Database host, port, name and user | `~/.config/librechat_qa/web_db.json` | `%APPDATA%\librechat_qa\web_db.json` |
 | Chatbot API keys and agent, one file per port (plain text) | `~/.config/librechat_qa/` | `%APPDATA%\librechat_qa\` |
-| Question model address and name | `~/.config/librechat_qa/web_model.json` | `%APPDATA%\librechat_qa\web_model.json` |
+| Another question model (optional, written by hand) | `~/.config/librechat_qa/web_model.json` | `%APPDATA%\librechat_qa\web_model.json` |
 | Question batches | `batches/` in the tool folder | same |
 | Run results (CSV) | `results/` in the tool folder | same |
 | Hand marks | `results/<results file>.csv.review.json` | same |
@@ -402,7 +393,7 @@ python test_web.py
 `test_web.py` needs no database or model. It checks every question check in `make_qa_llm.py` against a sample
 announcement (good questions pass; vague, unnamed, made-up and miscalculated ones are thrown away) and the
 making loop with a fake model. Then it starts the web server on a free port with temporary folders, a fake
-model and a fake chatbot, and checks login, the question model settings, making batches of each type,
+model and a fake chatbot, and checks login, the question model setting, making batches of each type,
 downloads, blocked file paths, running and continuing a run, marking by hand, the second opinion and the
 report.
 
